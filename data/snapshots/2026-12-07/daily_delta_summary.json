@@ -1,0 +1,23 @@
+{
+  "generated_at": "2026-12-07T07:14:51",
+  "snapshot_date": "2026-12-07",
+  "mode": "daily_delta",
+  "linkedin": {
+    "status": "completed",
+    "jobs_before": 504308,
+    "jobs_after": 505705,
+    "net_new_jobs": 1397,
+    "jobs_seen_in_snapshot": 2428,
+    "new_jobs_in_snapshot": 1397,
+    "summary_generated_at": "2026-12-07T07:05:41"
+  },
+  "company_careers": {
+    "status": "completed",
+    "jobs_before": 4930,
+    "jobs_after": 4932,
+    "net_new_jobs": 2,
+    "jobs_seen_in_snapshot": 998,
+    "new_jobs_in_snapshot": 2,
+    "summary_generated_at": "2026-12-07T07:14:33"
+  }
+}

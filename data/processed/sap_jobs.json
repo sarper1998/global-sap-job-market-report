@@ -185,37 +185,6 @@
     ]
   },
   {
-    "id": "8c4c4b2d8b6bdbbe",
-    "source": "jobicy",
-    "title": "Clinical Data Manager II",
-    "company": "Precision Medicine Group",
-    "url": "https://jobicy.com/jobs/165152-clinical-data-manager-ii",
-    "posted_at": "2026-12-01T08:27:38+00:00",
-    "locations": [
-      "United States"
-    ],
-    "primary_location": "United States",
-    "remote": true,
-    "salary_status": "Disclosed",
-    "salary_min": 100700,
-    "salary_max": 166100,
-    "salary_currency": "USD",
-    "salary_period": "annual",
-    "sap_focus": "SAP mentioned",
-    "role_family": "Data / Analytics",
-    "seniority": "Lead / Manager",
-    "modules": [
-      "Unspecified SAP"
-    ],
-    "skills": [
-      "English"
-    ],
-    "description_excerpt": "Position Summary: The Clinical Data Manager II manages all aspects of the clinical trial data management process from study start up to post database lock for assigned projects under some supervision. Standard Operating Procedures / Work Instructions (SOPs/WIs); regulatory directives; study specific plans and guidelines will be followed. This position will also oversee and/or perform database development and testing.",
-    "match_terms": [
-      "SAP"
-    ]
-  },
-  {
     "id": "cccf0e9417714477",
     "source": "jobicy",
     "title": "Senior Clinical Data Manager",
@@ -242,35 +211,6 @@
       "English"
     ],
     "description_excerpt": "We’re expanding across Mexico, Brazil, Argentina, Colombia, Chile , and Peru , and we’re looking for an experienced Clinical Data Manager to help build the foundation of our growing LATAM Data Management team, ensuring the delivery of high-quality clinical data that drives successful clinical trials and accelerates innovative therapies to patients. Position Summary: The Senior Clinical Data Manager/Principal Clinical",
-    "match_terms": [
-      "SAP"
-    ]
-  },
-  {
-    "id": "77c4480e4bd8913d",
-    "source": "jobicy",
-    "title": "Corporate FP&A Manager",
-    "company": "Thumbtack",
-    "url": "https://jobicy.com/jobs/158254-corporate-fpa-manager",
-    "posted_at": "2026-12-01T02:55:54+00:00",
-    "locations": [
-      "United States"
-    ],
-    "primary_location": "United States",
-    "remote": true,
-    "salary_status": "Disclosed",
-    "salary_min": 137700,
-    "salary_max": 209000,
-    "salary_currency": "USD",
-    "salary_period": "annual",
-    "sap_focus": "SAP mentioned",
-    "role_family": "Data / Analytics",
-    "seniority": "Lead / Manager",
-    "modules": [
-      "Unspecified SAP"
-    ],
-    "skills": [],
-    "description_excerpt": "Thumbtack helps millions of people confidently care for their homes. Thumbtack is the one app you need to take care of and improve your home — from personalized guidance to AI tools and a best-in-class hiring experience. Every day in every county of the U.S., people turn to Thumbtack to complete urgent repairs, seasonal maintenance and bigger improvements. We help homeowners know which projects to do, when to do them",
     "match_terms": [
       "SAP"
     ]
@@ -1271,6 +1211,48 @@
     ]
   },
   {
+    "id": "f2d208efcb905448",
+    "source": "remotefirst",
+    "title": "SAP FI-AA Consultant (Asset Accounting) (f/m)",
+    "company": "Bosch",
+    "url": "https://remotefirstjobs.com/companies/bosch/jobs/sap-fiaa-consultant-asset-accounting-fm-894703",
+    "posted_at": null,
+    "locations": [
+      "Poland"
+    ],
+    "primary_location": "Poland",
+    "remote": true,
+    "salary_status": "Not disclosed",
+    "salary_min": null,
+    "salary_max": null,
+    "salary_currency": null,
+    "salary_period": null,
+    "sap_focus": "Core SAP delivery role",
+    "role_family": "Technical / Development",
+    "seniority": "Mid / Unspecified",
+    "modules": [
+      "S/4HANA",
+      "BTP / Integration",
+      "Fiori / UI5",
+      "FI / CO / FICO"
+    ],
+    "skills": [
+      "S/4HANA",
+      "SAP BTP",
+      "SAP Fiori",
+      "FICO",
+      "Agile / Scrum",
+      "English"
+    ],
+    "description_excerpt": "Company Description At Bosch, we shape the future by inventing high-quality technologies and services that spark enthusiasm and enrich people’s lives. Our promise to our associates is rock-solid: we grow together, we enjoy our work, and we inspire each other. Job Description Tasks: Responsible for the implementation, development and maintenance of SAP Asset Accounting (FI-AA) solutions in SAP S/4HANA and SAP R/3 envi",
+    "match_terms": [
+      "SAP",
+      "S/4HANA",
+      "Fiori",
+      "BTP"
+    ]
+  },
+  {
     "id": "5eb0848a4ddb4243",
     "source": "remotefirst",
     "title": "SAP Process Expert - Source to Pay",
@@ -1335,11 +1317,11 @@
     ]
   },
   {
-    "id": "d0a0b7428ef0f4c4",
+    "id": "9e4bd3fa3882606f",
     "source": "remotefirst",
     "title": "SENIOR TECHNICAL CONSULTANT - HCM (ABAP & FIORI) - 36512",
     "company": "Bosch",
-    "url": "https://remotefirstjobs.com/companies/bosch/jobs/senior-technical-consultant-hcm-abap-fiori-36512-891281",
+    "url": "https://remotefirstjobs.com/companies/bosch/jobs/senior-technical-consultant-hcm-abap-fiori-36512-894696",
     "posted_at": null,
     "locations": [
       "Brazil"
@@ -1382,11 +1364,11 @@
     ]
   },
   {
-    "id": "882f45522e3a9a37",
+    "id": "cbbe503d1af4e689",
     "source": "remotefirst",
     "title": "SENIOR TECHNICAL CONSULTANT - HCM (TIME) - 36515",
     "company": "Bosch",
-    "url": "https://remotefirstjobs.com/companies/bosch/jobs/senior-technical-consultant-hcm-time-36515-891279",
+    "url": "https://remotefirstjobs.com/companies/bosch/jobs/senior-technical-consultant-hcm-time-36515-894705",
     "posted_at": null,
     "locations": [
       "Brazil"
@@ -1464,11 +1446,11 @@
     ]
   },
   {
-    "id": "78f55e2910aa9098",
+    "id": "d214c09ce356e850",
     "source": "remotefirst",
     "title": "SR FUNCTIONAL CONSULTANT – HCM – TIME MANAGEMENT - 36510 / 36775",
     "company": "Bosch",
-    "url": "https://remotefirstjobs.com/companies/bosch/jobs/sr-functional-consultant-hcm-time-management-36510-36775-891290",
+    "url": "https://remotefirstjobs.com/companies/bosch/jobs/sr-functional-consultant-hcm-time-management-36510-36775-894709",
     "posted_at": null,
     "locations": [
       "Brazil"
@@ -1505,11 +1487,11 @@
     ]
   },
   {
-    "id": "e5babf3bdeebc597",
+    "id": "cb6a90abd61462d1",
     "source": "remotefirst",
     "title": "SR SAP SUCCESSFACTORS EMPLOYEE CENTRAL (EC) ANALYST - 36517",
     "company": "Bosch",
-    "url": "https://remotefirstjobs.com/companies/bosch/jobs/sr-sap-successfactors-employee-central-ec-analyst-36517-891277",
+    "url": "https://remotefirstjobs.com/companies/bosch/jobs/sr-sap-successfactors-employee-central-ec-analyst-36517-894697",
     "posted_at": null,
     "locations": [
       "Brazil"
@@ -1537,6 +1519,49 @@
     "match_terms": [
       "SAP",
       "SuccessFactors"
+    ]
+  },
+  {
+    "id": "f60dbbb290c8d94a",
+    "source": "remotefirst",
+    "title": "SR TECHNICAL CONSULTANT - HCM (FIORI) -36513",
+    "company": "Bosch",
+    "url": "https://remotefirstjobs.com/companies/bosch/jobs/sr-technical-consultant-hcm-fiori-36513-894708",
+    "posted_at": null,
+    "locations": [
+      "Brazil"
+    ],
+    "primary_location": "Brazil",
+    "remote": true,
+    "salary_status": "Not disclosed",
+    "salary_min": null,
+    "salary_max": null,
+    "salary_currency": null,
+    "salary_period": null,
+    "sap_focus": "Core SAP delivery role",
+    "role_family": "Technical / Development",
+    "seniority": "Senior",
+    "modules": [
+      "ABAP / Development",
+      "BTP / Integration",
+      "Fiori / UI5",
+      "HCM / SuccessFactors"
+    ],
+    "skills": [
+      "ABAP",
+      "SAP BTP",
+      "SAP Fiori",
+      "SAPUI5 / UI5",
+      "OData",
+      "English"
+    ],
+    "description_excerpt": "Descrição da empresa Na Bosch, moldamos o futuro por meio das inovações tecnológicas de alta qualidade e de serviços que despertam entusiasmo e melhoram a vida das pessoas. Temos uma promessa sólida para nossos colaboradores: crescemos juntos, gostamos do nosso trabalho e inspiramos uns aos outros. Junte-se a nós e sinta a diferença. Descrição do emprego Develop and maintain SAP HR applications, focusing on Change Re",
+    "match_terms": [
+      "SAP",
+      "ABAP",
+      "Fiori",
+      "UI5",
+      "BTP"
     ]
   },
   {
@@ -1635,6 +1660,37 @@
       "English"
     ],
     "description_excerpt": "Company Description For over a decade, the Bosch Cluj Plant has become a strategic hub for innovation and production, making a significant impact on the technological landscape in Romania. Through our constant commitment to excellence in quality and innovation, we develop a diverse range of modern products for the mobility industry, focusing on delivering cutting-edge solutions to our international customers. Inspire",
+    "match_terms": [
+      "SAP"
+    ]
+  },
+  {
+    "id": "86066a15f2fac6ad",
+    "source": "remotefirst",
+    "title": "Project Owner/Manager - (Full-time)",
+    "company": "Bounteous",
+    "url": "https://remotefirstjobs.com/companies/bounteous/jobs/project-ownermanager-fulltime-894820",
+    "posted_at": null,
+    "locations": [
+      "United States"
+    ],
+    "primary_location": "United States",
+    "remote": true,
+    "salary_status": "Disclosed",
+    "salary_min": 180000,
+    "salary_max": 190000,
+    "salary_currency": null,
+    "salary_period": null,
+    "sap_focus": "SAP mentioned",
+    "role_family": "Technical / Development",
+    "seniority": "Lead / Manager",
+    "modules": [
+      "Unspecified SAP"
+    ],
+    "skills": [
+      "Agile / Scrum"
+    ],
+    "description_excerpt": "Bounteous is a global AI Services firm where agentic engineering and human experience converge to deliver transformative business outcomes for the enterprise. We help organizations design, build, and scale AI-driven products, platforms, and processes. With more than 5,000 team members worldwide, Bounteous delivers AI that sticks, powering adoption and outcomes that move organizations from experimentation to true tran",
     "match_terms": [
       "SAP"
     ]
@@ -1884,155 +1940,6 @@
       "Agile / Scrum"
     ],
     "description_excerpt": "Company Description CapTech is an award-winning consulting firm that collaborates with clients to achieve what’s possible through the power of technology. At CapTech, we’re passionate about the work we do and the results we achieve for our clients. From the outset, our founders shared a collective passion to create a consultancy centered on strong relationships that would stand the test of time. Today we work alongsi",
-    "match_terms": [
-      "SAP"
-    ]
-  },
-  {
-    "id": "a6264791828147ef",
-    "source": "remotefirst",
-    "title": "HR Operations Senior Analyst",
-    "company": "Capco",
-    "url": "https://remotefirstjobs.com/companies/capco/jobs/hr-operations-senior-analyst-891216",
-    "posted_at": null,
-    "locations": [
-      "United States"
-    ],
-    "primary_location": "United States",
-    "remote": true,
-    "salary_status": "Not disclosed",
-    "salary_min": null,
-    "salary_max": null,
-    "salary_currency": null,
-    "salary_period": null,
-    "sap_focus": "SAP module/technical requirement",
-    "role_family": "Technical / Development",
-    "seniority": "Junior",
-    "modules": [
-      "HCM / SuccessFactors"
-    ],
-    "skills": [
-      "SuccessFactors"
-    ],
-    "description_excerpt": "HR Operations Senior Analyst Location: Orlando, FL | Department: HR Operations | Type: Permanent Help deliver an exceptional employee experience by supporting every stage of the employee lifecycle across North and South America. The Role Join Capco’s fast-paced Human Resources Operations Shared Services Center in Orlando, supporting employees across North and South America. As a junior member of our HR Operations tea",
-    "match_terms": [
-      "SAP",
-      "SuccessFactors"
-    ]
-  },
-  {
-    "id": "296f41e3be16c5f8",
-    "source": "remotefirst",
-    "title": "Partner Success Manager - Solutions Architect",
-    "company": "CaptivateIQ",
-    "url": "https://remotefirstjobs.com/companies/captivateiq/jobs/partner-success-manager-solutions-architect-881086",
-    "posted_at": null,
-    "locations": [
-      "Canada"
-    ],
-    "primary_location": "Canada",
-    "remote": true,
-    "salary_status": "Disclosed",
-    "salary_min": 109904,
-    "salary_max": 152448,
-    "salary_currency": null,
-    "salary_period": null,
-    "sap_focus": "SAP mentioned",
-    "role_family": "Architecture",
-    "seniority": "Lead / Manager",
-    "modules": [
-      "Unspecified SAP"
-    ],
-    "skills": [],
-    "description_excerpt": "CaptivateIQ is transforming the way companies plan, manage, and optimize sales performance. We started by revolutionizing incentive compensation management, and now we’re expanding our platform to solve broader sales planning challenges. Recognized by industry analysts like Forrester and G2 and backed by top-tier investors, including Sequoia, ICONIQ, Accel, and Sapphire Ventures, we empower high-growth companies like",
-    "match_terms": [
-      "SAP"
-    ]
-  },
-  {
-    "id": "e4b9a3a7dd69695f",
-    "source": "remotefirst",
-    "title": "Principal Professional Services Consultant",
-    "company": "CaptivateIQ",
-    "url": "https://remotefirstjobs.com/companies/captivateiq/jobs/principal-professional-services-consultant-872554",
-    "posted_at": null,
-    "locations": [
-      "Canada"
-    ],
-    "primary_location": "Canada",
-    "remote": true,
-    "salary_status": "Disclosed",
-    "salary_min": 95246,
-    "salary_max": 141105,
-    "salary_currency": null,
-    "salary_period": null,
-    "sap_focus": "SAP mentioned",
-    "role_family": "Data / Analytics",
-    "seniority": "Lead / Manager",
-    "modules": [
-      "Unspecified SAP"
-    ],
-    "skills": [],
-    "description_excerpt": "CaptivateIQ is transforming the way companies plan, manage, and optimize sales performance. We started by revolutionizing incentive compensation management, and now we’re expanding our platform to solve broader sales planning challenges. Recognized by industry analysts like Forrester and G2 and backed by top-tier investors, including Sequoia, ICONIQ, Accel, and Sapphire Ventures, we empower high-growth companies like",
-    "match_terms": [
-      "SAP"
-    ]
-  },
-  {
-    "id": "ddea86d94df27058",
-    "source": "remotefirst",
-    "title": "Senior Professional Services Consultant",
-    "company": "CaptivateIQ",
-    "url": "https://remotefirstjobs.com/companies/captivateiq/jobs/senior-professional-services-consultant-879774",
-    "posted_at": null,
-    "locations": [
-      "United States",
-      "Canada"
-    ],
-    "primary_location": "United States",
-    "remote": true,
-    "salary_status": "Disclosed",
-    "salary_min": 105000,
-    "salary_max": 140000,
-    "salary_currency": null,
-    "salary_period": null,
-    "sap_focus": "SAP mentioned",
-    "role_family": "Data / Analytics",
-    "seniority": "Senior",
-    "modules": [
-      "Unspecified SAP"
-    ],
-    "skills": [],
-    "description_excerpt": "CaptivateIQ is transforming the way companies plan, manage, and optimize sales performance. We started by revolutionizing incentive compensation management, and now we’re expanding our platform to solve broader sales planning challenges. Recognized by industry analysts like Forrester and G2 and backed by top-tier investors, including Sequoia, ICONIQ, Accel, and Sapphire Ventures, we empower high-growth companies like",
-    "match_terms": [
-      "SAP"
-    ]
-  },
-  {
-    "id": "d631ff6502d20790",
-    "source": "remotefirst",
-    "title": "Solutions Architect, ICM",
-    "company": "CaptivateIQ",
-    "url": "https://remotefirstjobs.com/companies/captivateiq/jobs/solutions-architect-icm-847656",
-    "posted_at": null,
-    "locations": [
-      "United States"
-    ],
-    "primary_location": "United States",
-    "remote": true,
-    "salary_status": "Disclosed",
-    "salary_min": 150000,
-    "salary_max": 190000,
-    "salary_currency": null,
-    "salary_period": null,
-    "sap_focus": "SAP mentioned",
-    "role_family": "Architecture",
-    "seniority": "Lead / Manager",
-    "modules": [
-      "Unspecified SAP"
-    ],
-    "skills": [],
-    "description_excerpt": "CaptivateIQ’s Professional Services team builds the highest-impact implementations for our most strategic and complex customers. We are looking for a highly skilled Professional Services Architect who brings deep technical expertise, strong consultative instincts, and the ability to turn sophisticated compensation plans into scalable, high-performance solutions. This is one of the most senior individual-contributor r",
     "match_terms": [
       "SAP"
     ]
@@ -2323,37 +2230,6 @@
     ]
   },
   {
-    "id": "33bf2f68f295cc3a",
-    "source": "remotefirst",
-    "title": "Managing Director, Fleet Reliability",
-    "company": "Clearway Energy Group",
-    "url": "https://remotefirstjobs.com/companies/clearway-energy-group/jobs/managing-director-fleet-reliability-893191",
-    "posted_at": null,
-    "locations": [
-      "United States"
-    ],
-    "primary_location": "United States",
-    "remote": true,
-    "salary_status": "Disclosed",
-    "salary_min": 225000,
-    "salary_max": 250000,
-    "salary_currency": null,
-    "salary_period": null,
-    "sap_focus": "SAP module/technical requirement",
-    "role_family": "Basis / Security",
-    "seniority": "Lead / Manager",
-    "modules": [
-      "Basis / Security"
-    ],
-    "skills": [
-      "GRC / Security"
-    ],
-    "description_excerpt": "What The Role Is The Managing Director of Fleet Reliability will lead Clearway’s response to major plant issues and turn what the fleet learns from them into lasting change. Working alongside the General Managers of Wind and Solar, this leader drives significant plant events to closure with the support groups, facilitates root cause deep dives, and converts the findings into lessons learned, policy, and process and s",
-    "match_terms": [
-      "SAP"
-    ]
-  },
-  {
     "id": "3d65fb9d96b2c7f5",
     "source": "remotefirst",
     "title": "Senior Accountant, Solar",
@@ -2531,6 +2407,38 @@
     ],
     "skills": [],
     "description_excerpt": "Company Description Continental is a leading tire manufacturer and industry specialist that develops and produces sustainable, safe and convenient solutions for automotive manufacturers as well as industrial and end customers worldwide. Founded in 1871, the company generated sales of €19.7 billion in 2025, and the Continental team is made up of 92,653 employees at 336 locations for production, research and developmen",
+    "match_terms": [
+      "SAP"
+    ]
+  },
+  {
+    "id": "cd4b7a24fe18bb04",
+    "source": "remotefirst",
+    "title": "General Internal Auditor",
+    "company": "Continental",
+    "url": "https://remotefirstjobs.com/companies/continental/jobs/general-internal-auditor-894644",
+    "posted_at": null,
+    "locations": [
+      "United States"
+    ],
+    "primary_location": "United States",
+    "remote": true,
+    "salary_status": "Not disclosed",
+    "salary_min": null,
+    "salary_max": null,
+    "salary_currency": null,
+    "salary_period": null,
+    "sap_focus": "SAP module/technical requirement",
+    "role_family": "Basis / Security",
+    "seniority": "Mid / Unspecified",
+    "modules": [
+      "Basis / Security"
+    ],
+    "skills": [
+      "GRC / Security",
+      "English"
+    ],
+    "description_excerpt": "Company Description Continental is a leading tire manufacturer and industry specialist. Founded in 1871, the company generated sales of €19.7 billion in 2025 and currently employs around 76,000 people in 54 countries and markets. Tire solutions from the Tires group sector make mobility safer and smarter. Its premium portfolio encompasses car, truck, bus, two-wheel, and specialty tires as well as smart solutions and s",
     "match_terms": [
       "SAP"
     ]
@@ -3810,35 +3718,6 @@
     ]
   },
   {
-    "id": "952432eb8fcef661",
-    "source": "remotefirst",
-    "title": "Solutions Engineer (Presales)",
-    "company": "GAINS",
-    "url": "https://remotefirstjobs.com/companies/gains/jobs/solutions-engineer-presales-844540",
-    "posted_at": null,
-    "locations": [
-      "Worldwide / Not specified"
-    ],
-    "primary_location": "Worldwide / Not specified",
-    "remote": true,
-    "salary_status": "Not disclosed",
-    "salary_min": null,
-    "salary_max": null,
-    "salary_currency": null,
-    "salary_period": null,
-    "sap_focus": "SAP mentioned",
-    "role_family": "Technical / Development",
-    "seniority": "Mid / Unspecified",
-    "modules": [
-      "Unspecified SAP"
-    ],
-    "skills": [],
-    "description_excerpt": "About GAINS GAINS is on a mission to make supply chains smarter, faster, and self-improving, powered by AI. Our Decision Engineering & Orchestration (DEO) platform doesn’t just support decisions, it drives them by aligning strategy, planning, and execution across every level of the supply chain. We serve inventory-intensive industries where the stakes are high and the complexity is real, helping customers move from r",
-    "match_terms": [
-      "SAP"
-    ]
-  },
-  {
     "id": "f5ad7adef0f1d7e3",
     "source": "remotefirst",
     "title": "Accounts Payable Accountant/Auditor",
@@ -4068,6 +3947,35 @@
     ],
     "skills": [],
     "description_excerpt": "At GFiber, we believe that great internet has the power to drive innovation, strengthen communities, enable the impossible, and do all the everyday things that make all of our world go round. And the job of creating better internet is never done - so we’re growing! Our team is committed to building a place where people who want to make a difference can grow their careers and find their spot to belong. GFiber is an Al",
+    "match_terms": [
+      "SAP"
+    ]
+  },
+  {
+    "id": "e5372c224d44195b",
+    "source": "remotefirst",
+    "title": "Manager, Business Operations & Controls",
+    "company": "Google Fiber",
+    "url": "https://remotefirstjobs.com/companies/google-fiber/jobs/manager-business-operations-controls-894501",
+    "posted_at": null,
+    "locations": [
+      "Worldwide / Not specified"
+    ],
+    "primary_location": "Worldwide / Not specified",
+    "remote": true,
+    "salary_status": "Disclosed",
+    "salary_min": 140000,
+    "salary_max": 227000,
+    "salary_currency": null,
+    "salary_period": null,
+    "sap_focus": "SAP mentioned",
+    "role_family": "Data / Analytics",
+    "seniority": "Lead / Manager",
+    "modules": [
+      "Unspecified SAP"
+    ],
+    "skills": [],
+    "description_excerpt": "At gFiber, we believe that great internet has the power to drive innovation, strengthen communities, enable the impossible, and do all the everyday things that make all of our world go round. And the job of creating better internet is never done - so we’re growing! Our team is committed to building a place where people who want to make a difference can grow their careers and find their spot to belong. The application",
     "match_terms": [
       "SAP"
     ]
@@ -4379,6 +4287,40 @@
     "description_excerpt": "Description Bei Instagrid bist du Teil der Clean-Tech-Revolution: Du bringst reine Energie in deine Region, unterstützt professionelle Anwender beim Umstieg von Verbrennungsgeneratoren und ermöglichst ihnen eine sichere, effiziente, saubere und leise Energielösung. Deine Mission Instagrid wächst – und mit uns wächst die Komplexität unserer Finanzprozesse. Wir suchen eine vielseitige Persönlichkeit, die sowohl konzept",
     "match_terms": [
       "SAP"
+    ]
+  },
+  {
+    "id": "6a9219cde28f8397",
+    "source": "remotefirst",
+    "title": "Customer Service Representative (France & United Kingdom)",
+    "company": "Jack Link's Protein Snacks",
+    "url": "https://remotefirstjobs.com/companies/jack-link-s-protein-snacks/jobs/customer-service-representative-france-united-kingdom-894547",
+    "posted_at": null,
+    "locations": [
+      "Netherlands"
+    ],
+    "primary_location": "Netherlands",
+    "remote": true,
+    "salary_status": "Not disclosed",
+    "salary_min": null,
+    "salary_max": null,
+    "salary_currency": null,
+    "salary_period": null,
+    "sap_focus": "SAP module/technical requirement",
+    "role_family": "Data / Analytics",
+    "seniority": "Mid / Unspecified",
+    "modules": [
+      "S/4HANA"
+    ],
+    "skills": [
+      "S/4HANA",
+      "Agile / Scrum",
+      "English"
+    ],
+    "description_excerpt": "Company Description At Link Snacks , we show up hungry, roll up our sleeves, plaid or otherwise, and dive straight into the hard work. We don’t hide from challenges; we hunt them down. We push harder, move faster, and take the kinds of big swings that built this business in the North Woods of Wisconsin four decades ago. We’re everyday people who deliver extraordinary results. Innovation, creativity, and urgency aren’",
+    "match_terms": [
+      "SAP",
+      "S/4HANA"
     ]
   },
   {
@@ -5853,6 +5795,40 @@
     ]
   },
   {
+    "id": "3ce79dc0d43cbed6",
+    "source": "remotefirst",
+    "title": "Analyst, Benefits Systems",
+    "company": "NBCUniversal",
+    "url": "https://remotefirstjobs.com/companies/nbcuniversal/jobs/analyst-benefits-systems-894838",
+    "posted_at": null,
+    "locations": [
+      "United States"
+    ],
+    "primary_location": "United States",
+    "remote": true,
+    "salary_status": "Not disclosed",
+    "salary_min": null,
+    "salary_max": null,
+    "salary_currency": null,
+    "salary_period": null,
+    "sap_focus": "SAP module/technical requirement",
+    "role_family": "Technical / Development",
+    "seniority": "Mid / Unspecified",
+    "modules": [
+      "BTP / Integration",
+      "HCM / SuccessFactors"
+    ],
+    "skills": [
+      "CPI / Integration Suite",
+      "SuccessFactors"
+    ],
+    "description_excerpt": "Company Description NBCUniversal is one of the world’s leading media and entertainment companies. We create world-class content, which we distribute across our portfolio of film, television, and streaming, and bring to life through our global theme park destinations, consumer products, and experiences. We own and operate leading entertainment and news brands, including NBC, NBC News, NBC Sports, Telemundo, NBC Local ",
+    "match_terms": [
+      "SAP",
+      "SuccessFactors"
+    ]
+  },
+  {
     "id": "21f830c2bedd249f",
     "source": "remotefirst",
     "title": "Billing Analyst, Digital Ad Sales and FP&P",
@@ -6041,6 +6017,35 @@
       "SAP",
       "S/4HANA",
       "SAP Analytics Cloud"
+    ]
+  },
+  {
+    "id": "092da76f6e488571",
+    "source": "remotefirst",
+    "title": "Senior Analyst, Benefits Systems & Operations",
+    "company": "NBCUniversal",
+    "url": "https://remotefirstjobs.com/companies/nbcuniversal/jobs/senior-analyst-benefits-systems-operations-894839",
+    "posted_at": null,
+    "locations": [
+      "United States"
+    ],
+    "primary_location": "United States",
+    "remote": true,
+    "salary_status": "Disclosed",
+    "salary_min": 95000,
+    "salary_max": 120000,
+    "salary_currency": null,
+    "salary_period": null,
+    "sap_focus": "SAP module/technical requirement",
+    "role_family": "Data / Analytics",
+    "seniority": "Senior",
+    "modules": [
+      "HCM / SuccessFactors"
+    ],
+    "skills": [],
+    "description_excerpt": "Company Description NBCUniversal is one of the world’s leading media and entertainment companies. We create world-class content, which we distribute across our portfolio of film, television, and streaming, and bring to life through our global theme park destinations, consumer products, and experiences. We own and operate leading entertainment and news brands, including NBC, NBC News, NBC Sports, Telemundo, NBC Local ",
+    "match_terms": [
+      "SAP"
     ]
   },
   {
@@ -8805,6 +8810,38 @@
     ]
   },
   {
+    "id": "d6f92d4ceea2f87c",
+    "source": "remotefirst",
+    "title": "Treasury Manager",
+    "company": "New Era Technology",
+    "url": "https://remotefirstjobs.com/companies/new-era-technology/jobs/treasury-manager-894746",
+    "posted_at": null,
+    "locations": [
+      "Worldwide / Not specified"
+    ],
+    "primary_location": "Worldwide / Not specified",
+    "remote": true,
+    "salary_status": "Disclosed",
+    "salary_min": 150000,
+    "salary_max": 175000,
+    "salary_currency": null,
+    "salary_period": null,
+    "sap_focus": "SAP module/technical requirement",
+    "role_family": "Basis / Security",
+    "seniority": "Lead / Manager",
+    "modules": [
+      "Basis / Security"
+    ],
+    "skills": [
+      "GRC / Security",
+      "English"
+    ],
+    "description_excerpt": "Join New Era Technology, where People First is at the heart of everything we do. With a global team of over 3,000 professionals, we’re committed to creating a workplace where everyone feels valued, empowered, and inspired to grow. Our mission is to securely connect people, places, and information with end-to-end technology solutions at scale. At New Era, you’ll join a team-oriented culture that prioritizes your perso",
+    "match_terms": [
+      "SAP"
+    ]
+  },
+  {
     "id": "6ba43b0b0e554bfe",
     "source": "remotefirst",
     "title": "Director of AI and Enterprise Architecture",
@@ -8895,37 +8932,6 @@
     ],
     "skills": [],
     "description_excerpt": "ABOUT OLIPOP At OLIPOP, we’re on a mission to positively impact consumer health at scale. And we’re doing it through something simple: soda. But not just any soda, a new kind of soda: one that’s delicious, refreshing, and actually good for you. This mission is deeply personal for our CEO, Co-Founder, and Formulator, Ben Goodwin. Like many of us, Ben grew up consuming the Standard American Diet: lots of soda and proce",
-    "match_terms": [
-      "SAP"
-    ]
-  },
-  {
-    "id": "cad3efff9baca4bd",
-    "source": "remotefirst",
-    "title": "Practice Lead, Payments & Financial Infrastructure",
-    "company": "Orium",
-    "url": "https://remotefirstjobs.com/companies/orium/jobs/practice-lead-payments-financial-infrastructure-878425",
-    "posted_at": null,
-    "locations": [
-      "Canada"
-    ],
-    "primary_location": "Canada",
-    "remote": true,
-    "salary_status": "Disclosed",
-    "salary_min": 100218,
-    "salary_max": 114535,
-    "salary_currency": null,
-    "salary_period": null,
-    "sap_focus": "SAP module/technical requirement",
-    "role_family": "Basis / Security",
-    "seniority": "Lead / Manager",
-    "modules": [
-      "Basis / Security"
-    ],
-    "skills": [
-      "GRC / Security"
-    ],
-    "description_excerpt": "About Orium Orium builds smart, modern commerce solutions that help enterprise brands move faster and stay ahead. By bringing together AI, data, and composable systems, we create experiences designed for collaboration between people and intelligent agents, helping our clients work more efficiently, adapt quickly, and gain a long-term competitive edge. With more composable launches than any firm in the Americas and de",
     "match_terms": [
       "SAP"
     ]
@@ -10617,35 +10623,6 @@
     ]
   },
   {
-    "id": "c5d28443c014a581",
-    "source": "remotefirst",
-    "title": "Specialist, Customs",
-    "company": "Scout Motors Inc.",
-    "url": "https://remotefirstjobs.com/companies/scout-motors-inc/jobs/specialist-customs-873946",
-    "posted_at": null,
-    "locations": [
-      "United States"
-    ],
-    "primary_location": "United States",
-    "remote": true,
-    "salary_status": "Disclosed",
-    "salary_min": 90000,
-    "salary_max": 112500,
-    "salary_currency": null,
-    "salary_period": null,
-    "sap_focus": "SAP mentioned",
-    "role_family": "Functional Consulting",
-    "seniority": "Mid / Unspecified",
-    "modules": [
-      "Unspecified SAP"
-    ],
-    "skills": [],
-    "description_excerpt": "Here at Scout Motors, we’re carrying forward the heritage of one of the most iconic American vehicles in history. A vehicle dating back to 1960. One that forged the path for future generations of rugged SUVs and trucks and will do so once again. But Scout is more than just a brand, it’s a legacy steeped in a culture of exploration, caretaking, and hard work. The Scout brand is all about respect. Respect for the past ",
-    "match_terms": [
-      "SAP"
-    ]
-  },
-  {
     "id": "35b8e0f24b2a9c9d",
     "source": "remotefirst",
     "title": "Specialist, Information Process Planner - Logistics",
@@ -10788,6 +10765,35 @@
     "salary_period": null,
     "sap_focus": "SAP mentioned",
     "role_family": "Functional Consulting",
+    "seniority": "Senior",
+    "modules": [
+      "Unspecified SAP"
+    ],
+    "skills": [],
+    "description_excerpt": "Here at Scout Motors, we’re carrying forward the heritage of one of the most iconic American vehicles in history. A vehicle dating back to 1960. One that forged the path for future generations of rugged SUVs and trucks and will do so once again. But Scout is more than just a brand, it’s a legacy steeped in a culture of exploration, caretaking, and hard work. The Scout brand is all about respect. Respect for the past ",
+    "match_terms": [
+      "SAP"
+    ]
+  },
+  {
+    "id": "74bd100255306d09",
+    "source": "remotefirst",
+    "title": "Sr. Specialist, Packaging & Container Engineering",
+    "company": "Scout Motors Inc.",
+    "url": "https://remotefirstjobs.com/companies/scout-motors-inc/jobs/sr-specialist-packaging-container-engineering-894681",
+    "posted_at": null,
+    "locations": [
+      "United States"
+    ],
+    "primary_location": "United States",
+    "remote": true,
+    "salary_status": "Disclosed",
+    "salary_min": 95000,
+    "salary_max": 120000,
+    "salary_currency": null,
+    "salary_period": null,
+    "sap_focus": "SAP mentioned",
+    "role_family": "Data / Analytics",
     "seniority": "Senior",
     "modules": [
       "Unspecified SAP"
@@ -12491,6 +12497,35 @@
     ],
     "skills": [],
     "description_excerpt": "Tines is the intelligent workflow company that powers some of the world’s most important workflows. Tines has been supporting IT and security teams from a diverse range of customers, including Canva, Reddit, SAP, Coinbase, Mars, Fin (Intercom), and McKesson. Tines 3B, launched in 2026, is the next generation of Tines – a single, secure environment for every team’s apps, agents and automations. As an integrator across",
+    "match_terms": [
+      "SAP"
+    ]
+  },
+  {
+    "id": "ac5b6033b95258d9",
+    "source": "remotefirst",
+    "title": "Strategic Account Executive - Chicago",
+    "company": "Tines",
+    "url": "https://remotefirstjobs.com/companies/tines/jobs/strategic-account-executive-chicago-894828",
+    "posted_at": null,
+    "locations": [
+      "United States"
+    ],
+    "primary_location": "United States",
+    "remote": true,
+    "salary_status": "Disclosed",
+    "salary_min": 340000,
+    "salary_max": 340000,
+    "salary_currency": null,
+    "salary_period": null,
+    "sap_focus": "SAP mentioned",
+    "role_family": "Support / Operations",
+    "seniority": "Mid / Unspecified",
+    "modules": [
+      "Unspecified SAP"
+    ],
+    "skills": [],
+    "description_excerpt": "Tines is the complete environment for enterprise AI, trusted by organizations like Reddit, SAP, Mars, Fin, and Headspace. Tines gives all teams a safe, scalable way to turn their expertise into software, whatever their technical background. Since its founding in 2018, Tines has enabled over 600 enterprise customers to run their most important work, where reliability and security aren’t optional. From IT and business ",
     "match_terms": [
       "SAP"
     ]
@@ -14232,6 +14267,45 @@
     ]
   },
   {
+    "id": "814462f8140a3069",
+    "source": "remoteok",
+    "title": "Associate Distinguished Engineer - SAP Architect (S/4HANA Transformations)",
+    "company": "Nagarro",
+    "url": "https://remoteOK.com/remote-jobs/remote-associate-distinguished-engineer-sap-architect-s-4hana-transformations-nagarro-1138616",
+    "posted_at": "2026-12-05T11:20:04+00:00",
+    "locations": [
+      "Canada Only"
+    ],
+    "primary_location": "Canada Only",
+    "remote": true,
+    "salary_status": "Not disclosed",
+    "salary_min": null,
+    "salary_max": null,
+    "salary_currency": null,
+    "salary_period": null,
+    "sap_focus": "Core SAP delivery role",
+    "role_family": "Architecture",
+    "seniority": "Junior",
+    "modules": [
+      "S/4HANA",
+      "BTP / Integration",
+      "HANA / Data"
+    ],
+    "skills": [
+      "S/4HANA",
+      "SAP BTP",
+      "Datasphere",
+      "English",
+      "German"
+    ],
+    "description_excerpt": "Company Description We are a Digital Product Engineering company that is scaling in a big way! We build products, services, and experiences that inspire, excite, and delight. We work on a scale across all devices and digital mediums, and our people exist everywhere in the world (18000 plus experts across 40 countries, to be exact). Our work culture is dynamic and non-hierarchical. We are looking for great new colleag",
+    "match_terms": [
+      "SAP",
+      "S/4HANA",
+      "BTP"
+    ]
+  },
+  {
     "id": "85c67a2a93bccfb4",
     "source": "remoteok",
     "title": "Technical Consultant S 4HANA Enterprise",
@@ -14262,37 +14336,6 @@
     "match_terms": [
       "SAP",
       "S/4HANA"
-    ]
-  },
-  {
-    "id": "f538c6c9816c93a9",
-    "source": "remotive",
-    "title": "US Remote Patient Care Advocate (Customer Service)",
-    "company": "VXI Global Solutions",
-    "url": "https://remotive.com/remote-jobs/customer-service/us-remote-patient-care-advocate-customer-service-2091168",
-    "posted_at": "2026-11-06T08:51:01",
-    "locations": [
-      "United States"
-    ],
-    "primary_location": "United States",
-    "remote": true,
-    "salary_status": "Mentioned in text",
-    "salary_min": null,
-    "salary_max": null,
-    "salary_currency": null,
-    "salary_period": null,
-    "sap_focus": "SAP module/technical requirement",
-    "role_family": "Data / Analytics",
-    "seniority": "Mid / Unspecified",
-    "modules": [
-      "HCM / SuccessFactors"
-    ],
-    "skills": [
-      "SuccessFactors"
-    ],
-    "description_excerpt": "Job Title: Patient Care Advocate Job Location: Remote About Us: We are a dedicated team focused on improving access to affordable prescription medications for patients. By partnering with insurance companies, healthcare providers, and pharmacies, we work to reduce the financial burden of medications, ensuring that patients can access the treatments they need without excessive costs. Role Overview: As a key member of ",
-    "match_terms": [
-      "SuccessFactors"
     ]
   }
 ]

@@ -1,32 +1,32 @@
 {
-  "generated_at": "2026-12-06T07:17:02",
+  "generated_at": "2026-12-07T07:14:33",
   "raw_source_counts": {
     "SAP Careers": 0,
     "Capgemini Careers": 0,
-    "Celonis Greenhouse": 234,
+    "Celonis Greenhouse": 237,
     "Workato Greenhouse": 50,
     "Atos Careers": 90,
-    "MongoDB Greenhouse": 432,
-    "Datadog Greenhouse": 392,
     "Databricks Greenhouse": 846,
-    "Ripple Greenhouse": 106,
-    "Stripe Greenhouse": 750,
-    "adesso Careers": 162,
+    "MongoDB Greenhouse": 432,
+    "Ripple Greenhouse": 104,
+    "Datadog Greenhouse": 391,
     "Adobe Workday": 0,
-    "Western Digital SmartRecruiters": 96,
+    "Stripe Greenhouse": 750,
+    "adesso Careers": 163,
+    "Western Digital SmartRecruiters": 97,
     "Salesforce Workday": 30,
     "Devoteam SmartRecruiters": 190,
-    "Bosch SmartRecruiters": 1133
+    "Bosch SmartRecruiters": 1132
   },
-  "sap_jobs_after_filter": 4930,
+  "sap_jobs_after_filter": 4932,
   "salary_disclosure": {
-    "Not disclosed": 4740,
+    "Not disclosed": 4742,
     "Mentioned in text": 190
   },
   "sources": {
     "SAP Careers": 2049,
-    "Bosch SmartRecruiters": 1762,
-    "Celonis Greenhouse": 305,
+    "Bosch SmartRecruiters": 1763,
+    "Celonis Greenhouse": 306,
     "Atos Careers": 204,
     "adesso Careers": 203,
     "Salesforce Workday": 115,
@@ -42,8 +42,8 @@
   },
   "sap_focus": {
     "SAP mentioned": 2048,
-    "SAP module/technical requirement": 1191,
-    "Core SAP delivery role": 1078,
+    "SAP module/technical requirement": 1192,
+    "Core SAP delivery role": 1079,
     "SAP-titled role": 613
   },
   "primary_locations": {
@@ -81,7 +81,7 @@
     "San Jose": 31,
     "Sao Paulo": 31,
     "Timișoara": 31,
-    "Ho Chi Minh": 29,
+    "Ho Chi Minh": 30,
     "Gunzenhausen": 28,
     "Lisboa": 27,
     "Aachen": 26,
@@ -149,13 +149,13 @@
     "Frankfurt": 12,
     "Lincolnshire": 12,
     "Newport Beach": 12,
+    "Raleigh": 12,
     "Tempe": 12,
     "'s-Hertogenbosch": 11,
     "Jakarta": 11,
     "Mechelen": 11,
     "Milano": 11,
     "North Sydney": 11,
-    "Raleigh": 11,
     "Taipei": 11,
     "Wuxi": 11,
     "Bannikuppe (Bidadi)": 10,
@@ -535,7 +535,7 @@
     "苏州": 1
   },
   "role_families": {
-    "Technical / Development": 1992,
+    "Technical / Development": 1994,
     "Other SAP-Related": 985,
     "Data / Analytics": 807,
     "Functional Consulting": 362,
@@ -545,8 +545,8 @@
     "Project / Program": 84
   },
   "seniority": {
-    "Mid / Unspecified": 1976,
-    "Senior": 1208,
+    "Mid / Unspecified": 1977,
+    "Senior": 1209,
     "Lead / Manager": 1034,
     "Entry / Intern": 496,
     "Junior": 216
@@ -555,36 +555,36 @@
     "Unspecified SAP": 2576,
     "HCM / SuccessFactors": 981,
     "S/4HANA": 910,
-    "BTP / Integration": 515,
+    "BTP / Integration": 516,
     "HANA / Data": 432,
-    "FI / CO / FICO": 377,
-    "ABAP / Development": 296,
+    "FI / CO / FICO": 378,
+    "ABAP / Development": 297,
     "Basis / Security": 270,
     "Fiori / UI5": 194,
     "EWM / WM / Logistics": 174,
     "TM / GTS / Supply Chain": 153,
     "MM / Procurement": 151,
-    "SD / Sales": 118,
+    "SD / Sales": 119,
     "PM / Asset Management": 72,
     "PP / QM / Manufacturing": 66,
     "CRM / CX / Commerce": 56,
     "MDG / Master Data": 47
   },
   "skills": {
-    "English": 1789,
+    "English": 1791,
     "SuccessFactors": 922,
     "S/4HANA": 910,
     "German": 834,
     "Agile / Scrum": 443,
     "SAP BTP": 389,
     "SAP HANA": 373,
-    "ABAP": 263,
+    "ABAP": 264,
     "GRC / Security": 223,
-    "FICO": 186,
+    "FICO": 187,
     "SAP Fiori": 180,
     "OData": 115,
     "CPI / Integration Suite": 110,
-    "IDoc": 106,
+    "IDoc": 107,
     "SAP Analytics Cloud": 90,
     "SAP SD": 79,
     "SAPUI5 / UI5": 78,
@@ -604,7 +604,7 @@
     "SAP QM": 6
   },
   "soft_skills": {
-    "Consulting mindset": 688,
+    "Consulting mindset": 689,
     "Change management": 332,
     "Leadership": 231,
     "Presentation": 115,
@@ -627,21 +627,21 @@
   },
   "degree_fields": {
     "Computer Science / Informatics": 1434,
-    "Engineering": 1069,
+    "Engineering": 1070,
     "Finance / Accounting": 256,
-    "Logistics / Supply Chain": 205,
+    "Logistics / Supply Chain": 206,
     "Information Systems": 4,
     "Business / Economics": 1
   },
   "description_terms": {
-    "global": 1785,
-    "bosch": 1722,
+    "global": 1787,
+    "bosch": 1723,
     "work": 1258,
     "over": 1195,
-    "business": 1141,
+    "business": 1143,
     "solutions": 1029,
-    "senior": 1002,
-    "technology": 985,
+    "senior": 1003,
+    "technology": 986,
     "where": 964,
     "shape": 961,
     "best": 939,
@@ -649,7 +649,7 @@
     "next": 834,
     "what": 825,
     "help": 822,
-    "leading": 815,
+    "leading": 817,
     "need": 814,
     "industries": 813,
     "place": 813,
@@ -662,23 +662,23 @@
     "keep": 779,
     "matters": 777,
     "learn": 775,
-    "touching": 774,
-    "truly": 774
+    "simple": 774,
+    "talents": 774
   },
   "methodology": "Public company career pages and ATS endpoints only. No logged-in sessions, proxy rotation, CAPTCHA bypass, or private candidate data are used.",
-  "jobs_collected": 4930,
-  "jobs_seen_in_snapshot": 1001,
-  "new_jobs_in_snapshot": 14,
+  "jobs_collected": 4932,
+  "jobs_seen_in_snapshot": 998,
+  "new_jobs_in_snapshot": 2,
   "providers": {
     "jobs2web": 2456,
-    "smartrecruiters": 1903,
-    "greenhouse": 416,
+    "smartrecruiters": 1904,
+    "greenhouse": 417,
     "workday": 155
   },
   "companies": {
     "SAP": 2049,
-    "Bosch": 1762,
-    "Celonis": 305,
+    "Bosch": 1763,
+    "Celonis": 306,
     "Atos": 204,
     "adesso": 203,
     "Salesforce": 115,
@@ -699,15 +699,15 @@
       "source_label": "Atos Careers",
       "raw_count": 90,
       "sap_count": 65,
-      "duration_seconds": 7.3
+      "duration_seconds": 5.87
     },
     {
       "provider": "smartrecruiters",
       "source_key": "bosch_smartrecruiters",
       "source_label": "Bosch SmartRecruiters",
-      "raw_count": 1133,
-      "sap_count": 548,
-      "duration_seconds": 505.33
+      "raw_count": 1132,
+      "sap_count": 544,
+      "duration_seconds": 504.44
     },
     {
       "provider": "jobs2web",
@@ -715,15 +715,15 @@
       "source_label": "Capgemini Careers",
       "raw_count": 0,
       "sap_count": 0,
-      "duration_seconds": 1.76
+      "duration_seconds": 0.49
     },
     {
       "provider": "greenhouse",
       "source_key": "celonis_greenhouse",
       "source_label": "Celonis Greenhouse",
-      "raw_count": 234,
-      "sap_count": 114,
-      "duration_seconds": 3.56
+      "raw_count": 237,
+      "sap_count": 115,
+      "duration_seconds": 2.79
     },
     {
       "provider": "greenhouse",
@@ -731,15 +731,15 @@
       "source_label": "Databricks Greenhouse",
       "raw_count": 846,
       "sap_count": 17,
-      "duration_seconds": 7.28
+      "duration_seconds": 3.23
     },
     {
       "provider": "greenhouse",
       "source_key": "datadog_greenhouse",
       "source_label": "Datadog Greenhouse",
-      "raw_count": 392,
+      "raw_count": 391,
       "sap_count": 0,
-      "duration_seconds": 2.19
+      "duration_seconds": 3.34
     },
     {
       "provider": "smartrecruiters",
@@ -747,7 +747,7 @@
       "source_label": "Devoteam SmartRecruiters",
       "raw_count": 190,
       "sap_count": 54,
-      "duration_seconds": 90.31
+      "duration_seconds": 90.68
     },
     {
       "provider": "greenhouse",
@@ -755,15 +755,15 @@
       "source_label": "MongoDB Greenhouse",
       "raw_count": 432,
       "sap_count": 16,
-      "duration_seconds": 2.03
+      "duration_seconds": 2.52
     },
     {
       "provider": "greenhouse",
       "source_key": "ripple_greenhouse",
       "source_label": "Ripple Greenhouse",
-      "raw_count": 106,
+      "raw_count": 104,
       "sap_count": 2,
-      "duration_seconds": 2.16
+      "duration_seconds": 0.73
     },
     {
       "provider": "workday",
@@ -771,7 +771,7 @@
       "source_label": "Salesforce Workday",
       "raw_count": 30,
       "sap_count": 30,
-      "duration_seconds": 41.78
+      "duration_seconds": 41.59
     },
     {
       "provider": "greenhouse",
@@ -779,15 +779,15 @@
       "source_label": "Stripe Greenhouse",
       "raw_count": 750,
       "sap_count": 3,
-      "duration_seconds": 2.72
+      "duration_seconds": 2.86
     },
     {
       "provider": "smartrecruiters",
       "source_key": "western_digital_smartrecruiters",
       "source_label": "Western Digital SmartRecruiters",
-      "raw_count": 96,
+      "raw_count": 97,
       "sap_count": 4,
-      "duration_seconds": 48.87
+      "duration_seconds": 47.87
     },
     {
       "provider": "greenhouse",
@@ -795,15 +795,15 @@
       "source_label": "Workato Greenhouse",
       "raw_count": 50,
       "sap_count": 4,
-      "duration_seconds": 0.47
+      "duration_seconds": 0.43
     },
     {
       "provider": "jobs2web",
       "source_key": "adesso_careers",
       "source_label": "adesso Careers",
-      "raw_count": 162,
+      "raw_count": 163,
       "sap_count": 144,
-      "duration_seconds": 15.82
+      "duration_seconds": 14.78
     }
   ],
   "errors": {
