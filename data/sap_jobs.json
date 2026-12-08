@@ -216,32 +216,35 @@
     ]
   },
   {
-    "id": "6878aa10a0e8133f",
+    "id": "79feccb6bd6eb701",
     "source": "jobicy",
-    "title": "Senior Manager, Professional Services Engineering",
-    "company": "Tines",
-    "url": "https://jobicy.com/jobs/158388-senior-manager-professional-services-engineering",
-    "posted_at": "2026-12-02T03:25:44+00:00",
+    "title": "Technical Consultant, Mid-Market",
+    "company": "Ramp",
+    "url": "https://jobicy.com/jobs/152517-technical-consultant-mid-market",
+    "posted_at": "2026-12-07T04:01:26+00:00",
     "locations": [
       "United States"
     ],
     "primary_location": "United States",
     "remote": true,
     "salary_status": "Disclosed",
-    "salary_min": 195000,
-    "salary_max": 210000,
+    "salary_min": 168000,
+    "salary_max": 231000,
     "salary_currency": "USD",
     "salary_period": "annual",
-    "sap_focus": "SAP mentioned",
-    "role_family": "Data / Analytics",
-    "seniority": "Lead / Manager",
+    "sap_focus": "SAP module/technical requirement",
+    "role_family": "Technical / Development",
+    "seniority": "Mid / Unspecified",
     "modules": [
-      "Unspecified SAP"
+      "S/4HANA"
     ],
-    "skills": [],
-    "description_excerpt": "Tines is the intelligent workflow company that powers some of the world's most important workflows. Tines has been supporting IT and security teams from a diverse range of customers, including Canva, Reddit, SAP, Coinbase, Mars, Fin (Intercom), and McKesson. Tines 3B, launched in 2026, is the next generation of Tines – a single, secure environment for every team’s apps, agents and automations. As an integrator across",
+    "skills": [
+      "S/4HANA"
+    ],
+    "description_excerpt": "About Ramp Ramp is building the smart infrastructure for finance teams, embedded in the transaction flow of every dollar a business spends. We automate how over $200B in annualized spend flows in and out of 70,000+ companies: authorizing payments, flagging risk, categorizing spend, and closing books. The problems are high-stakes, data-dense, and unforgiving. We hire people with high agency and high urgency. We look f",
     "match_terms": [
-      "SAP"
+      "SAP",
+      "S/4HANA"
     ]
   },
   {
@@ -310,6 +313,48 @@
       "SAP",
       "S/4HANA",
       "Ariba"
+    ]
+  },
+  {
+    "id": "771e48247f2748c3",
+    "source": "jobicy",
+    "title": "Solutions Engineer - EDI/e-invoicing (f/m/d) - with German or Spanish",
+    "company": "ecosio",
+    "url": "https://jobicy.com/jobs/167888-solutions-engineer-edi-e-invoicing-f-m-d-with-german-or-spanish",
+    "posted_at": "2026-12-07T12:30:36+00:00",
+    "locations": [
+      "Austria",
+      "Croatia",
+      "France",
+      "Germany",
+      "Hungary",
+      "Italy",
+      "Portugal",
+      "Spain",
+      "United Kingdom"
+    ],
+    "primary_location": "Austria",
+    "remote": true,
+    "salary_status": "Not disclosed",
+    "salary_min": null,
+    "salary_max": null,
+    "salary_currency": null,
+    "salary_period": null,
+    "sap_focus": "SAP module/technical requirement",
+    "role_family": "Technical / Development",
+    "seniority": "Senior",
+    "modules": [
+      "S/4HANA"
+    ],
+    "skills": [
+      "S/4HANA",
+      "English",
+      "German"
+    ],
+    "description_excerpt": "Company Description ecosio is a fast-growing, innovative service company and a leading provider of B2B integration, specialising in electronic data interchange (EDI), Web EDI and e-invoicing. ecosio is part of Vertex, Inc., a leading global provider of indirect tax solutions listed on Nasdaq (VERX). Our brand slogan is Connections That Work as we believe strong connections are central to successful business relations",
+    "match_terms": [
+      "SAP",
+      "S/4HANA"
     ]
   },
   {
@@ -14306,36 +14351,92 @@
     ]
   },
   {
-    "id": "85c67a2a93bccfb4",
+    "id": "cb7831da4b1a8ee6",
     "source": "remoteok",
-    "title": "Technical Consultant S 4HANA Enterprise",
-    "company": "Ramp",
-    "url": "https://remoteOK.com/remote-jobs/remote-technical-consultant-s-4hana-enterprise-ramp-1138529",
-    "posted_at": "2026-12-04T00:00:09+00:00",
+    "title": "Senior Integration Engineer",
+    "company": "ÅURA",
+    "url": "https://remoteOK.com/remote-jobs/remote-senior-integration-engineer-oura-1138684",
+    "posted_at": "2026-12-07T00:40:04+00:00",
     "locations": [
-      "Worldwide / Not specified"
+      "US Only"
     ],
-    "primary_location": "Worldwide / Not specified",
+    "primary_location": "US Only",
     "remote": true,
-    "salary_status": "Disclosed",
-    "salary_min": 217000,
-    "salary_max": 220000,
-    "salary_currency": "USD",
-    "salary_period": "annual",
-    "sap_focus": "SAP module/technical requirement",
+    "salary_status": "Not disclosed",
+    "salary_min": null,
+    "salary_max": null,
+    "salary_currency": null,
+    "salary_period": null,
+    "sap_focus": "SAP mentioned",
     "role_family": "Technical / Development",
+    "seniority": "Senior",
+    "modules": [
+      "Unspecified SAP"
+    ],
+    "skills": [],
+    "description_excerpt": "Our mission at ÅURA is to empower every person to own their inner potential. Our award-winning products help our global community gain a deeper knowledge of their readiness, activity, and sleep quality by using their Oura Ring and its connected app. We've helped millions of people understand and improve their health by providing daily insights and practical steps to inspire healthy lifestyles. Empowering the world s",
+    "match_terms": [
+      "SAP"
+    ]
+  },
+  {
+    "id": "be8bb5487f134366",
+    "source": "remoteok",
+    "title": "Staff Integration Engineer",
+    "company": "ÅURA",
+    "url": "https://remoteOK.com/remote-jobs/remote-staff-integration-engineer-oura-1138685",
+    "posted_at": "2026-12-07T01:00:12+00:00",
+    "locations": [
+      "US Only"
+    ],
+    "primary_location": "US Only",
+    "remote": true,
+    "salary_status": "Not disclosed",
+    "salary_min": null,
+    "salary_max": null,
+    "salary_currency": null,
+    "salary_period": null,
+    "sap_focus": "SAP mentioned",
+    "role_family": "Technical / Development",
+    "seniority": "Lead / Manager",
+    "modules": [
+      "Unspecified SAP"
+    ],
+    "skills": [],
+    "description_excerpt": "Our mission at ÅURA is to empower every person to own their inner potential. Our award-winning products help our global community gain a deeper knowledge of their readiness, activity, and sleep quality by using their Oura Ring and its connected app. We've helped millions of people understand and improve their health by providing daily insights and practical steps to inspire healthy lifestyles. Empowering the world s",
+    "match_terms": [
+      "SAP"
+    ]
+  },
+  {
+    "id": "f538c6c9816c93a9",
+    "source": "remotive",
+    "title": "US Remote Patient Care Advocate (Customer Service)",
+    "company": "VXI Global Solutions",
+    "url": "https://remotive.com/remote-jobs/customer-service/us-remote-patient-care-advocate-customer-service-2091168",
+    "posted_at": "2026-12-05T15:00:35",
+    "locations": [
+      "United States"
+    ],
+    "primary_location": "United States",
+    "remote": true,
+    "salary_status": "Mentioned in text",
+    "salary_min": null,
+    "salary_max": null,
+    "salary_currency": null,
+    "salary_period": null,
+    "sap_focus": "SAP module/technical requirement",
+    "role_family": "Data / Analytics",
     "seniority": "Mid / Unspecified",
     "modules": [
-      "S/4HANA",
-      "FI / CO / FICO"
+      "HCM / SuccessFactors"
     ],
     "skills": [
-      "S/4HANA"
+      "SuccessFactors"
     ],
-    "description_excerpt": "About Ramp Ramp is building the smart infrastructure for finance teams, embedded in the transaction flow of every dollar a business spends. We automate how over $275B in annualized spend flows in and out of 85,000+ companies: authorizing payments, flagging risk, categorizing spend, and closing books. The problems are high-stakes, data-dense, and unforgiving. We hire people with high agency and high urgency. We look f",
+    "description_excerpt": "Job Title: Patient Care Advocate Job Location: Remote About Us: We are a dedicated team focused on improving access to affordable prescription medications for patients. By partnering with insurance companies, healthcare providers, and pharmacies, we work to reduce the financial burden of medications, ensuring that patients can access the treatments they need without excessive costs. Role Overview: As a key member of ",
     "match_terms": [
-      "SAP",
-      "S/4HANA"
+      "SuccessFactors"
     ]
   }
 ]

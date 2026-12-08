@@ -2941,7 +2941,7 @@
   },
   {
     "date": "2026-12-07",
-    "generated_at": "2026-12-07T07:14:51",
+    "generated_at": "2026-12-07T06:16:42",
     "sap_jobs_after_filter": 438,
     "linkedin_global_count": 371000,
     "linkedin_global_count_text": "371,000+",
@@ -2964,7 +2964,35 @@
       "Germany": 36,
       "India": 25,
       "Canada": 20
+    }
+  },
+  {
+    "date": "2026-12-08",
+    "generated_at": "2026-12-08T07:03:56",
+    "sap_jobs_after_filter": 441,
+    "linkedin_global_count": 371000,
+    "linkedin_global_count_text": "371,000+",
+    "linkedin_jobs_collected": 507092,
+    "linkedin_guest_searches": 13109,
+    "salary_disclosure": {
+      "Not disclosed": 310,
+      "Disclosed": 130,
+      "Mentioned in text": 1
     },
-    "company_career_jobs_collected": 4932
+    "top_modules": {
+      "Unspecified SAP": 225,
+      "S/4HANA": 108,
+      "BTP / Integration": 46,
+      "HCM / SuccessFactors": 38,
+      "HANA / Data": 37
+    },
+    "top_locations": {
+      "United States": 130,
+      "Worldwide / Not specified": 67,
+      "Germany": 36,
+      "India": 25,
+      "Canada": 20
+    },
+    "company_career_jobs_collected": 4957
   }
 ]
