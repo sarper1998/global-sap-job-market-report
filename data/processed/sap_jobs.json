@@ -1,31 +1,66 @@
 [
   {
-    "id": "8c654c00f325a79e",
+    "id": "1c4ef1d5191fd485",
     "source": "jobicy",
-    "title": "Associate Director- Business Applications End-to-End Architect",
-    "company": "CrossCountry Consulting",
-    "url": "https://jobicy.com/jobs/166965-associate-director-business-applications-end-to-end-architect",
-    "posted_at": "2026-12-04T05:35:09+00:00",
+    "title": "Integrations Consultant - Americas",
+    "company": "Ashby",
+    "url": "https://jobicy.com/jobs/159556-integrations-consultant-americas",
+    "posted_at": "2026-12-08T03:05:13+00:00",
     "locations": [
       "United States"
     ],
     "primary_location": "United States",
     "remote": true,
-    "salary_status": "Not disclosed",
-    "salary_min": null,
-    "salary_max": null,
-    "salary_currency": null,
-    "salary_period": null,
-    "sap_focus": "SAP mentioned",
-    "role_family": "Architecture",
-    "seniority": "Junior",
+    "salary_status": "Disclosed",
+    "salary_min": 189750,
+    "salary_max": 224000,
+    "salary_currency": "USD",
+    "salary_period": "annual",
+    "sap_focus": "SAP module/technical requirement",
+    "role_family": "Technical / Development",
+    "seniority": "Lead / Manager",
     "modules": [
-      "Unspecified SAP"
+      "HCM / SuccessFactors"
     ],
-    "skills": [],
-    "description_excerpt": "CrossCountry Consulting is the transformation partner for the Office of the CFO. As a trusted advisor to Fortune 500 companies, emerging growth market leaders, and private equity sponsors, we combine deep domain expertise with the power of data, AI, and technology to modernize workflows, drive human-centered change, and maximize transaction value. Grounded in our Core Values, we are committed to solving today's most ",
+    "skills": [
+      "SuccessFactors"
+    ],
+    "description_excerpt": "Hi! I'm John, Ashby 's Head of Professional Services. One of my favorite aspects of Ashby is our operating principle of Continuous Improvement . Coupled with our principle of caring deeply about our customers, we often find ourselves wondering ‘what is a better way to accomplish this’. That’s why I am thrilled to be hiring our next Integrations Consultant! As the third member of our Integrations Consulting team (with",
     "match_terms": [
-      "SAP"
+      "SAP",
+      "SuccessFactors"
+    ]
+  },
+  {
+    "id": "fd60b97bdc2cc6c4",
+    "source": "jobicy",
+    "title": "Partner Engineer",
+    "company": "Contentstack",
+    "url": "https://jobicy.com/jobs/167986-partner-engineer-3",
+    "posted_at": "2026-12-08T03:21:32+00:00",
+    "locations": [
+      "Europe / Middle East / Africa"
+    ],
+    "primary_location": "Europe / Middle East / Africa",
+    "remote": true,
+    "salary_status": "Disclosed",
+    "salary_min": 80000,
+    "salary_max": 100000,
+    "salary_currency": "EUR",
+    "salary_period": "annual",
+    "sap_focus": "SAP module/technical requirement",
+    "role_family": "Technical / Development",
+    "seniority": "Mid / Unspecified",
+    "modules": [
+      "CRM / CX / Commerce"
+    ],
+    "skills": [
+      "English"
+    ],
+    "description_excerpt": "What is Contentstack ? Contentstack is redefining how modern digital experiences are built and managed. As the pioneer of the Agentic Experience Platform (AXP), Contentstack brings together structured content and brand governance (Content Cloud), real-time customer data, omnichannel personalization (Data Cloud) and autonomous AI orchestration (Agent OS) into one unified system. While many organizations adopted headle",
+    "match_terms": [
+      "SAP",
+      "Hybris / Commerce Cloud"
     ]
   },
   {
@@ -61,98 +96,6 @@
     ]
   },
   {
-    "id": "1e073a69a07a9318",
-    "source": "jobicy",
-    "title": "Director - Data Strategy, Enterprise Reporting and Implementation",
-    "company": "CrossCountry Consulting",
-    "url": "https://jobicy.com/jobs/166969-director-data-strategy-enterprise-reporting-and-implementation",
-    "posted_at": "2026-12-04T05:35:35+00:00",
-    "locations": [
-      "United States"
-    ],
-    "primary_location": "United States",
-    "remote": true,
-    "salary_status": "Not disclosed",
-    "salary_min": null,
-    "salary_max": null,
-    "salary_currency": null,
-    "salary_period": null,
-    "sap_focus": "SAP mentioned",
-    "role_family": "Technical / Development",
-    "seniority": "Lead / Manager",
-    "modules": [
-      "Unspecified SAP"
-    ],
-    "skills": [
-      "Agile / Scrum"
-    ],
-    "description_excerpt": "CrossCountry Consulting is the transformation partner for the Office of the CFO. As a trusted advisor to Fortune 500 companies, emerging growth market leaders, and private equity sponsors, we combine deep domain expertise with the power of data, AI, and technology to modernize workflows, drive human-centered change, and maximize transaction value. Grounded in our Core Values, we are committed to solving today's most ",
-    "match_terms": [
-      "SAP"
-    ]
-  },
-  {
-    "id": "149b489b221a0c01",
-    "source": "jobicy",
-    "title": "Director - FP&A Industrial: Manufacturing & Distribution – Private Equity Advisory",
-    "company": "CrossCountry Consulting",
-    "url": "https://jobicy.com/jobs/166971-director-fp-a-industrial-manufacturing-distribution-private-equity-advisory",
-    "posted_at": "2026-12-04T05:35:39+00:00",
-    "locations": [
-      "United States"
-    ],
-    "primary_location": "United States",
-    "remote": true,
-    "salary_status": "Not disclosed",
-    "salary_min": null,
-    "salary_max": null,
-    "salary_currency": null,
-    "salary_period": null,
-    "sap_focus": "SAP mentioned",
-    "role_family": "Data / Analytics",
-    "seniority": "Lead / Manager",
-    "modules": [
-      "Unspecified SAP"
-    ],
-    "skills": [],
-    "description_excerpt": "CrossCountry Consulting is the transformation partner for the Office of the CFO. As a trusted advisor to Fortune 500 companies, emerging growth market leaders, and private equity sponsors, we combine deep domain expertise with the power of data, AI, and technology to modernize workflows, drive human-centered change, and maximize transaction value. Grounded in our Core Values, we are committed to solving today's most ",
-    "match_terms": [
-      "SAP"
-    ]
-  },
-  {
-    "id": "03e9adb7f557058d",
-    "source": "jobicy",
-    "title": "Inside Sales Service Representative",
-    "company": "Distro",
-    "url": "https://jobicy.com/jobs/167397-inside-sales-service-representative",
-    "posted_at": "2026-12-04T09:22:06+00:00",
-    "locations": [
-      "Poland"
-    ],
-    "primary_location": "Poland",
-    "remote": true,
-    "salary_status": "Disclosed",
-    "salary_min": 62000,
-    "salary_max": 62000,
-    "salary_currency": "USD",
-    "salary_period": "annual",
-    "sap_focus": "SAP mentioned",
-    "role_family": "Functional Consulting",
-    "seniority": "Entry / Intern",
-    "modules": [
-      "Unspecified SAP"
-    ],
-    "skills": [
-      "English",
-      "German"
-    ],
-    "description_excerpt": "Job title: Inside Sales Service Representative Company: Future Tech Enterprise, Inc. Location: Poland preferred Workplace type: Remote Employment type: Full-time Seniority: Entry level Salary: $62,000 USD annually, approximately PLN 240,000 Schedule: 8:00 a.m.–5:00 p.m. Central European Time About the Role Future Tech Enterprise, Inc. is seeking an Inside Sales Service Representative to work closely with our account ",
-    "match_terms": [
-      "SAP"
-    ]
-  },
-  {
     "id": "0a03a47140172598",
     "source": "jobicy",
     "title": "Enterprise Account Executive",
@@ -182,37 +125,6 @@
     "match_terms": [
       "SAP",
       "SuccessFactors"
-    ]
-  },
-  {
-    "id": "cccf0e9417714477",
-    "source": "jobicy",
-    "title": "Senior Clinical Data Manager",
-    "company": "Precision Medicine Group",
-    "url": "https://jobicy.com/jobs/158966-senior-clinical-data-manager",
-    "posted_at": "2026-12-05T03:09:03+00:00",
-    "locations": [
-      "Mexico"
-    ],
-    "primary_location": "Mexico",
-    "remote": true,
-    "salary_status": "Not disclosed",
-    "salary_min": null,
-    "salary_max": null,
-    "salary_currency": null,
-    "salary_period": null,
-    "sap_focus": "SAP mentioned",
-    "role_family": "Data / Analytics",
-    "seniority": "Lead / Manager",
-    "modules": [
-      "Unspecified SAP"
-    ],
-    "skills": [
-      "English"
-    ],
-    "description_excerpt": "We’re expanding across Mexico, Brazil, Argentina, Colombia, Chile , and Peru , and we’re looking for an experienced Clinical Data Manager to help build the foundation of our growing LATAM Data Management team, ensuring the delivery of high-quality clinical data that drives successful clinical trials and accelerates innovative therapies to patients. Position Summary: The Senior Clinical Data Manager/Principal Clinical",
-    "match_terms": [
-      "SAP"
     ]
   },
   {
@@ -355,38 +267,6 @@
     "match_terms": [
       "SAP",
       "S/4HANA"
-    ]
-  },
-  {
-    "id": "644df3097338b8f5",
-    "source": "remotefirst",
-    "title": "Sales Director - DACH (Mid-Market)",
-    "company": "360Learning",
-    "url": "https://remotefirstjobs.com/companies/360learning/jobs/sales-director-dach-midmarket-882231",
-    "posted_at": null,
-    "locations": [
-      "Germany"
-    ],
-    "primary_location": "Germany",
-    "remote": true,
-    "salary_status": "Not disclosed",
-    "salary_min": null,
-    "salary_max": null,
-    "salary_currency": null,
-    "salary_period": null,
-    "sap_focus": "SAP mentioned",
-    "role_family": "Data / Analytics",
-    "seniority": "Lead / Manager",
-    "modules": [
-      "Unspecified SAP"
-    ],
-    "skills": [
-      "English",
-      "German"
-    ],
-    "description_excerpt": "Introduction to the Team & Role Our DACH sales team helps mid-sized companies (from 100 to 5,000 employees) in Germany, Austria and Switzerland build a learning culture with 360Learning. As Sales Director DACH, you lead full time the team of Account Executives who win new customers in the region, and you own the growth of this strategic market. You report to the VP Sales Mid-Market EMEA. The role involves hands-on in",
-    "match_terms": [
-      "SAP"
     ]
   },
   {
@@ -1329,11 +1209,11 @@
     ]
   },
   {
-    "id": "3e159a955096e101",
+    "id": "87ec2b0b981cd597",
     "source": "remotefirst",
-    "title": "SAP S/4HANA Plan-to-Fulfill (P2F) Functional Consultant",
+    "title": "SAP S/4HANA Plan-to-Fulfill (P2F) Functional Consultant F/M",
     "company": "Bosch",
-    "url": "https://remotefirstjobs.com/companies/bosch/jobs/sap-s4hana-plantofulfill-p2f-functional-consultant-892179",
+    "url": "https://remotefirstjobs.com/companies/bosch/jobs/sap-s4hana-plantofulfill-p2f-functional-consultant-fm-894953",
     "posted_at": null,
     "locations": [
       "Poland"
@@ -2658,6 +2538,40 @@
     ]
   },
   {
+    "id": "1ac60362a26a2049",
+    "source": "remotefirst",
+    "title": "Accounts Payable Manager",
+    "company": "Cricut",
+    "url": "https://remotefirstjobs.com/companies/cricut/jobs/accounts-payable-manager-895123",
+    "posted_at": null,
+    "locations": [
+      "United States"
+    ],
+    "primary_location": "United States",
+    "remote": true,
+    "salary_status": "Not disclosed",
+    "salary_min": null,
+    "salary_max": null,
+    "salary_currency": null,
+    "salary_period": null,
+    "sap_focus": "SAP module/technical requirement",
+    "role_family": "Data / Analytics",
+    "seniority": "Lead / Manager",
+    "modules": [
+      "S/4HANA",
+      "MM / Procurement",
+      "TM / GTS / Supply Chain"
+    ],
+    "skills": [
+      "S/4HANA"
+    ],
+    "description_excerpt": "Company Description Cricut® empowers people to make and personalize almost anything—from custom cards and apparel to everyday items and home décor. Our smart cutting machines, design apps, and materials make creativity easy and accessible for everyone. We believe everyone is born creative, and our mission is to put the power of handmade into the hands of all. With a passionate community of Makers around the world, Cr",
+    "match_terms": [
+      "SAP",
+      "S/4HANA"
+    ]
+  },
+  {
     "id": "329283629983e6c4",
     "source": "remotefirst",
     "title": "Senior Financial Analyst (Profitability)",
@@ -2684,39 +2598,6 @@
     "description_excerpt": "Company Description Cricut® empowers people to make and personalize almost anything—from custom cards and apparel to everyday items and home décor. Our smart cutting machines, design apps, and materials make creativity easy and accessible for everyone. We believe everyone is born creative, and our mission is to put the power of handmade into the hands of all. With a passionate community of Makers around the world, Cr",
     "match_terms": [
       "SAP"
-    ]
-  },
-  {
-    "id": "4c167e01dcfe1921",
-    "source": "remotefirst",
-    "title": "Sr. Business Process Architect",
-    "company": "Cricut",
-    "url": "https://remotefirstjobs.com/companies/cricut/jobs/sr-business-process-architect-877710",
-    "posted_at": null,
-    "locations": [
-      "United States"
-    ],
-    "primary_location": "United States",
-    "remote": true,
-    "salary_status": "Not disclosed",
-    "salary_min": null,
-    "salary_max": null,
-    "salary_currency": null,
-    "salary_period": null,
-    "sap_focus": "SAP module/technical requirement",
-    "role_family": "Architecture",
-    "seniority": "Senior",
-    "modules": [
-      "S/4HANA"
-    ],
-    "skills": [
-      "S/4HANA",
-      "Agile / Scrum"
-    ],
-    "description_excerpt": "Company Description Cricut® empowers people to make and personalize almost anything—from custom cards and apparel to everyday items and home décor. Our smart cutting machines, design apps, and materials make creativity easy and accessible for everyone. We believe everyone is born creative, and our mission is to put the power of handmade into the hands of all. With a passionate community of Makers around the world, Cr",
-    "match_terms": [
-      "SAP",
-      "S/4HANA"
     ]
   },
   {
@@ -2814,6 +2695,35 @@
       "German"
     ],
     "description_excerpt": "Description About Customs Support Group Customs Support Group (CSG) is the European market leader in customs services, operating across 14 countries. CSG is owned by private equity and a fast-growing, dynamic, data-driven company, dedicated to expanding its presence through strong organic growth and strategic acquisitions. Its key priorities include digital transformation, operational excellence and customer experien",
+    "match_terms": [
+      "SAP"
+    ]
+  },
+  {
+    "id": "23325809bb0f9c9b",
+    "source": "remotefirst",
+    "title": "O2C Specialist Credit Control AR",
+    "company": "Customs Support",
+    "url": "https://remotefirstjobs.com/companies/customs-support/jobs/o2c-specialist-credit-control-ar-894960",
+    "posted_at": null,
+    "locations": [
+      "Worldwide / Not specified"
+    ],
+    "primary_location": "Worldwide / Not specified",
+    "remote": true,
+    "salary_status": "Not disclosed",
+    "salary_min": null,
+    "salary_max": null,
+    "salary_currency": null,
+    "salary_period": null,
+    "sap_focus": "SAP mentioned",
+    "role_family": "Support / Operations",
+    "seniority": "Mid / Unspecified",
+    "modules": [
+      "Unspecified SAP"
+    ],
+    "skills": [],
+    "description_excerpt": "Description Customs Support Netherlands is a growing company operating within an international group structure. We are seeking an experienced credit management employee to support our finance team with executing and optimizing credit management processes. Key Responsibilities: · Primary focus is the collection of receivables from our customers by actively contacting customers by phone, email and via our credit manage",
     "match_terms": [
       "SAP"
     ]
@@ -3528,37 +3438,6 @@
       "English"
     ],
     "description_excerpt": "We are looking for a highly organized and efficient Senior Tax Manager with over 5 years of experience, a proven track record of success, and a passion for providing exceptional tax services for our companies around the world. Our ideal candidate should possess excellent problem-solving and communication skills, with a focus on accuracy and attention to detail, and have a proven ability to work under pressure and con",
-    "match_terms": [
-      "SAP"
-    ]
-  },
-  {
-    "id": "fdaed0765efd2e26",
-    "source": "remotefirst",
-    "title": "Client Engagement Specialist",
-    "company": "Extreme Reach",
-    "url": "https://remotefirstjobs.com/companies/extreme-reach/jobs/client-engagement-specialist-893839",
-    "posted_at": null,
-    "locations": [
-      "Hungary"
-    ],
-    "primary_location": "Hungary",
-    "remote": true,
-    "salary_status": "Not disclosed",
-    "salary_min": null,
-    "salary_max": null,
-    "salary_currency": null,
-    "salary_period": null,
-    "sap_focus": "SAP mentioned",
-    "role_family": "Data / Analytics",
-    "seniority": "Mid / Unspecified",
-    "modules": [
-      "Unspecified SAP"
-    ],
-    "skills": [
-      "English"
-    ],
-    "description_excerpt": "About XR Extreme Reach Extreme Reach provides a Connectivity Suite for the ad industry, combining collaboration tools, digital asset management, a global distribution network and powerful analytics to provide smarter, more collaborative advertising workflows bringing the marketing and production processes together from idea to delivery for greater visibility, productivity, insight, and performance. Brands, agencies, ",
     "match_terms": [
       "SAP"
     ]
@@ -6218,44 +6097,6 @@
     ]
   },
   {
-    "id": "f566556952e6c843",
-    "source": "remotefirst",
-    "title": "Staff Data Engineer, SAP Analytics",
-    "company": "NBCUniversal",
-    "url": "https://remotefirstjobs.com/companies/nbcuniversal/jobs/staff-data-engineer-sap-analytics-884915",
-    "posted_at": null,
-    "locations": [
-      "United States"
-    ],
-    "primary_location": "United States",
-    "remote": true,
-    "salary_status": "Disclosed",
-    "salary_min": 130000,
-    "salary_max": 170000,
-    "salary_currency": null,
-    "salary_period": null,
-    "sap_focus": "Core SAP delivery role",
-    "role_family": "Technical / Development",
-    "seniority": "Lead / Manager",
-    "modules": [
-      "HANA / Data",
-      "EWM / WM / Logistics",
-      "HCM / SuccessFactors"
-    ],
-    "skills": [
-      "SAP HANA",
-      "SAP BW / BI",
-      "SAP Analytics Cloud"
-    ],
-    "description_excerpt": "Company Description NBCUniversal is one of the world’s leading media and entertainment companies. We create world-class content, which we distribute across our portfolio of film, television, and streaming, and bring to life through our global theme park destinations, consumer products, and experiences. We own and operate leading entertainment and news brands, including NBC, NBC News, NBC Sports, Telemundo, NBC Local ",
-    "match_terms": [
-      "SAP",
-      "HANA",
-      "BW/4HANA",
-      "SAP Analytics Cloud"
-    ]
-  },
-  {
     "id": "2dbb43c5f8f7dcf8",
     "source": "remotefirst",
     "title": "SAP HCM Developer & HR IT Specialist (m/f/d)",
@@ -6973,6 +6814,98 @@
     "match_terms": [
       "SAP",
       "S/4HANA"
+    ]
+  },
+  {
+    "id": "0a6c338a005a5557",
+    "source": "remotefirst",
+    "title": "SAP Development Team Lead with German",
+    "company": "Nagarro",
+    "url": "https://remotefirstjobs.com/companies/nagarro/jobs/sap-development-team-lead-with-german-894918",
+    "posted_at": null,
+    "locations": [
+      "Poland"
+    ],
+    "primary_location": "Poland",
+    "remote": true,
+    "salary_status": "Not disclosed",
+    "salary_min": null,
+    "salary_max": null,
+    "salary_currency": null,
+    "salary_period": null,
+    "sap_focus": "Core SAP delivery role",
+    "role_family": "Technical / Development",
+    "seniority": "Lead / Manager",
+    "modules": [
+      "S/4HANA",
+      "ABAP / Development",
+      "BTP / Integration",
+      "Fiori / UI5"
+    ],
+    "skills": [
+      "ABAP",
+      "S/4HANA",
+      "SAP Fiori",
+      "SAPUI5 / UI5",
+      "OData",
+      "CDS Views",
+      "RAP / CAP",
+      "English",
+      "German"
+    ],
+    "description_excerpt": "Company Description People create momentum. Technology changes the world. We engineer the intelligence that makes it possible. We’re Nagarro, a global AI-native engineering and transformation company. We build products and experiences that inspire, excite, and delight. Intelligence isn’t something we adopt. It’s something we engineer, starting with teams small enough that your ideas move, not wait. That’s where you c",
+    "match_terms": [
+      "SAP",
+      "S/4HANA",
+      "ABAP",
+      "Fiori",
+      "UI5"
+    ]
+  },
+  {
+    "id": "e1673c3105df55d9",
+    "source": "remotefirst",
+    "title": "SAP Development Team Lead with German",
+    "company": "Nagarro",
+    "url": "https://remotefirstjobs.com/companies/nagarro/jobs/sap-development-team-lead-with-german-894917",
+    "posted_at": null,
+    "locations": [
+      "Romania"
+    ],
+    "primary_location": "Romania",
+    "remote": true,
+    "salary_status": "Not disclosed",
+    "salary_min": null,
+    "salary_max": null,
+    "salary_currency": null,
+    "salary_period": null,
+    "sap_focus": "Core SAP delivery role",
+    "role_family": "Technical / Development",
+    "seniority": "Lead / Manager",
+    "modules": [
+      "S/4HANA",
+      "ABAP / Development",
+      "BTP / Integration",
+      "Fiori / UI5"
+    ],
+    "skills": [
+      "ABAP",
+      "S/4HANA",
+      "SAP Fiori",
+      "SAPUI5 / UI5",
+      "OData",
+      "CDS Views",
+      "RAP / CAP",
+      "English",
+      "German"
+    ],
+    "description_excerpt": "Company Description People create momentum. Technology changes the world. We engineer the intelligence that makes it possible. We’re Nagarro, a global AI-native engineering and transformation company. We build products and experiences that inspire, excite, and delight. Intelligence isn’t something we adopt. It’s something we engineer, starting with teams small enough that your ideas move, not wait. That’s where you c",
+    "match_terms": [
+      "SAP",
+      "S/4HANA",
+      "ABAP",
+      "Fiori",
+      "UI5"
     ]
   },
   {
@@ -14278,6 +14211,45 @@
     "description_excerpt": "We’re expanding across Mexico, Brazil, Argentina, Colombia, Chile , and Peru , and we’re looking for an experienced Clinical Data Manager to help build the foundation of our growing LATAM Data Management team, ensuring the delivery of high-quality clinical data that drives successful clinical trials and accelerates innovative therapies to patients. Position Summary: The Senior Clinical Data Manager/Principal Clinical",
     "match_terms": [
       "SAP"
+    ]
+  },
+  {
+    "id": "003dc9e54343da89",
+    "source": "remotefirst",
+    "title": "Project Manager SAP (m/w/d) - fully remote",
+    "company": "roadsurfer",
+    "url": "https://remotefirstjobs.com/companies/roadsurfer/jobs/project-manager-sap-mwd-fully-remote-894921",
+    "posted_at": null,
+    "locations": [
+      "Germany"
+    ],
+    "primary_location": "Germany",
+    "remote": true,
+    "salary_status": "Disclosed",
+    "salary_min": 45487,
+    "salary_max": 84476,
+    "salary_currency": null,
+    "salary_period": null,
+    "sap_focus": "Core SAP delivery role",
+    "role_family": "Project / Program",
+    "seniority": "Lead / Manager",
+    "modules": [
+      "S/4HANA",
+      "BTP / Integration",
+      "FI / CO / FICO"
+    ],
+    "skills": [
+      "S/4HANA",
+      "SAP BTP",
+      "FICO",
+      "English",
+      "German"
+    ],
+    "description_excerpt": "Why roadsurfer? TEAM SPIRIT & TEAM EVENTS: Look forward to a collegial atmosphere with flat hierarchies, lots of fun and great team spirit FLEX WORK & WORKATION: You are flexible in terms of working hours. Our Flex Work Policy enables you to work from abroad in Europe for one month per year PERSONAL DEVELOPMENT: We support your personal and professional development through our Inhouse Academy CAMPER BUDGET: You get a",
+    "match_terms": [
+      "SAP",
+      "S/4HANA",
+      "BTP"
     ]
   },
   {
