@@ -192,42 +192,6 @@
     ]
   },
   {
-    "id": "e0cd09459b9904f6",
-    "source": "jobicy",
-    "title": "Solutions Delivery Manager - German Fluency",
-    "company": "Zip",
-    "url": "https://jobicy.com/jobs/165368-solutions-delivery-manager-german-fluency",
-    "posted_at": "2026-12-02T05:11:39+00:00",
-    "locations": [
-      "Germany"
-    ],
-    "primary_location": "Germany",
-    "remote": true,
-    "salary_status": "Not disclosed",
-    "salary_min": null,
-    "salary_max": null,
-    "salary_currency": null,
-    "salary_period": null,
-    "sap_focus": "SAP module/technical requirement",
-    "role_family": "Project / Program",
-    "seniority": "Lead / Manager",
-    "modules": [
-      "S/4HANA",
-      "MM / Procurement"
-    ],
-    "skills": [
-      "S/4HANA",
-      "Ariba",
-      "German"
-    ],
-    "description_excerpt": "About Zip Zip is the AI platform for enterprise procurement — built for humans and agents working together. By orchestrating procurement across teams, tools, and suppliers with the help of AI agents, companies can secure the resources they need to innovate faster than ever before. The world’s most influential enterprises trust Zip, including T-Mobile, OpenAI, AMD, Mars, Dollar Tree, and more. Together they’ve saved o",
-    "match_terms": [
-      "SAP",
-      "S/4HANA",
-      "Ariba"
-    ]
-  },
-  {
     "id": "771e48247f2748c3",
     "source": "jobicy",
     "title": "Solutions Engineer - EDI/e-invoicing (f/m/d) - with German or Spanish",
@@ -652,6 +616,35 @@
     ]
   },
   {
+    "id": "eb43311f9545a431",
+    "source": "remotefirst",
+    "title": "Billing Specialist",
+    "company": "Asset Living",
+    "url": "https://remotefirstjobs.com/companies/asset-living/jobs/billing-specialist-895758",
+    "posted_at": null,
+    "locations": [
+      "United States"
+    ],
+    "primary_location": "United States",
+    "remote": true,
+    "salary_status": "Not disclosed",
+    "salary_min": null,
+    "salary_max": null,
+    "salary_currency": null,
+    "salary_period": null,
+    "sap_focus": "SAP mentioned",
+    "role_family": "Data / Analytics",
+    "seniority": "Lead / Manager",
+    "modules": [
+      "Unspecified SAP"
+    ],
+    "skills": [],
+    "description_excerpt": "Company Overview _Asset Living is a third-party management firm and a proven partner in fostering thriving communities nationwide. Founded in 1986, Asset Living has decades of experience delivering exceptional value to our partners. Since the beginning, our undeniable passion has driven our organic growth from a small property management firm to one of the most trusted allies in real estate. Asset Living’s growing po",
+    "match_terms": [
+      "SAP"
+    ]
+  },
+  {
     "id": "c44f2a20a905bd10",
     "source": "remotefirst",
     "title": "Head of Data Integration Operations - SAP Analytics BI/BW Expert",
@@ -1004,6 +997,37 @@
       "English"
     ],
     "description_excerpt": "Company Description Welcome to a place where your ideas lead to something big. Welcome to Bosch. At Bosch, we shape the future by inventing high-quality technologies and services that spark enthusiasm and enrich people’s lives. Whether in areas of mobility, industrial technology, consumer goods, or energy and building technology: Bosch makes a decisive contribution to improving the quality of life of this generation ",
+    "match_terms": [
+      "SAP"
+    ]
+  },
+  {
+    "id": "43272fad437ecab8",
+    "source": "remotefirst",
+    "title": "Design Engineer (f/m/div.)",
+    "company": "Bosch",
+    "url": "https://remotefirstjobs.com/companies/bosch/jobs/design-engineer-fmdiv-895592",
+    "posted_at": null,
+    "locations": [
+      "Portugal"
+    ],
+    "primary_location": "Portugal",
+    "remote": true,
+    "salary_status": "Not disclosed",
+    "salary_min": null,
+    "salary_max": null,
+    "salary_currency": null,
+    "salary_period": null,
+    "sap_focus": "SAP mentioned",
+    "role_family": "Technical / Development",
+    "seniority": "Mid / Unspecified",
+    "modules": [
+      "Unspecified SAP"
+    ],
+    "skills": [
+      "English"
+    ],
+    "description_excerpt": "Company Description The Bosch Group has more than 400 000 employees around the world, present in 60 countries, and we are proud to impact people’s lives and to work towards a more sustainable future. In the city of Aveiro, Bosch has one of its biggest production sites for Bosch Home Comfort division, as well as a Research and Development Center for new and improved heating solutions for the residential segment. With ",
     "match_terms": [
       "SAP"
     ]
@@ -1621,6 +1645,42 @@
     ]
   },
   {
+    "id": "dba5a1945ffead05",
+    "source": "remotefirst",
+    "title": "(Junior) Controller",
+    "company": "Brainlab",
+    "url": "https://remotefirstjobs.com/companies/brainlab/jobs/junior-controller-895364",
+    "posted_at": null,
+    "locations": [
+      "Germany"
+    ],
+    "primary_location": "Germany",
+    "remote": true,
+    "salary_status": "Not disclosed",
+    "salary_min": null,
+    "salary_max": null,
+    "salary_currency": null,
+    "salary_period": null,
+    "sap_focus": "SAP module/technical requirement",
+    "role_family": "Data / Analytics",
+    "seniority": "Junior",
+    "modules": [
+      "S/4HANA",
+      "HANA / Data"
+    ],
+    "skills": [
+      "S/4HANA",
+      "SAP BW / BI",
+      "English",
+      "German"
+    ],
+    "description_excerpt": "Company Description At the forefront of health technology for over 35 years, Munich-based Brainlab digitizes medical workflows, from diagnosis to therapy, to offer clinicians and patients better treatment possibilities. Our innovative digital ecosystem forms the basis for modern healthcare technology in 4000 hospitals in 120 countries. Our key to success is our creative, talented and hard-working team, which consists",
+    "match_terms": [
+      "SAP",
+      "S/4HANA"
+    ]
+  },
+  {
     "id": "5a410bc62f9023a2",
     "source": "remotefirst",
     "title": "Senior Associate -Finance",
@@ -2087,74 +2147,6 @@
     ]
   },
   {
-    "id": "af90af776a4cfc2b",
-    "source": "remotefirst",
-    "title": "Manager, Procurement Operations",
-    "company": "Clearway Energy Group",
-    "url": "https://remotefirstjobs.com/companies/clearway-energy-group/jobs/manager-procurement-operations-893194",
-    "posted_at": null,
-    "locations": [
-      "United States"
-    ],
-    "primary_location": "United States",
-    "remote": true,
-    "salary_status": "Disclosed",
-    "salary_min": 120000,
-    "salary_max": 145000,
-    "salary_currency": null,
-    "salary_period": null,
-    "sap_focus": "SAP module/technical requirement",
-    "role_family": "Basis / Security",
-    "seniority": "Lead / Manager",
-    "modules": [
-      "Basis / Security",
-      "MM / Procurement"
-    ],
-    "skills": [
-      "Ariba",
-      "GRC / Security"
-    ],
-    "description_excerpt": "What The Role Is Reporting to the Vice President, Procurement, the Manager, Procurement Operations leads the team, processes, systems, data, and controls that enable Clearway’s Procurement organization to contract, purchase, and pay at scale across a multi-gigawatt development and construction pipeline. This role owns key procurement processes, including contracting, RFxs, preliminary work authorizations (PWAs), purc",
-    "match_terms": [
-      "SAP",
-      "Ariba"
-    ]
-  },
-  {
-    "id": "4df4af6be44597a8",
-    "source": "remotefirst",
-    "title": "Manager, Procurement Operations",
-    "company": "Clearway Energy Group",
-    "url": "https://remotefirstjobs.com/companies/clearway-energy-group/jobs/manager-procurement-operations-893192",
-    "posted_at": null,
-    "locations": [
-      "United States"
-    ],
-    "primary_location": "United States",
-    "remote": true,
-    "salary_status": "Disclosed",
-    "salary_min": 120000,
-    "salary_max": 145000,
-    "salary_currency": null,
-    "salary_period": null,
-    "sap_focus": "SAP module/technical requirement",
-    "role_family": "Basis / Security",
-    "seniority": "Lead / Manager",
-    "modules": [
-      "Basis / Security",
-      "MM / Procurement"
-    ],
-    "skills": [
-      "Ariba",
-      "GRC / Security"
-    ],
-    "description_excerpt": "What The Role Is Reporting to the Vice President, Procurement, the Manager, Procurement Operations leads the team, processes, systems, data, and controls that enable Clearway’s Procurement organization to contract, purchase, and pay at scale across a multi-gigawatt development and construction pipeline. This role owns key procurement processes, including contracting, RFxs, preliminary work authorizations (PWAs), purc",
-    "match_terms": [
-      "SAP",
-      "Ariba"
-    ]
-  },
-  {
     "id": "3d65fb9d96b2c7f5",
     "source": "remotefirst",
     "title": "Senior Accountant, Solar",
@@ -2181,6 +2173,102 @@
       "GRC / Security"
     ],
     "description_excerpt": "What The Role Is Reporting to the Manager of Solar Accounting, the Senior Accountant is responsible for financial data management, journal entries, account reconciliations, timely completion, and assistance with monthly and quarterly internal financial reporting, internal controls, and accounting for various components of Clearway. This person will also be responsible for other ad hoc projects as assigned, which will",
+    "match_terms": [
+      "SAP"
+    ]
+  },
+  {
+    "id": "ce52477d68414b00",
+    "source": "remotefirst",
+    "title": "Senior Associate, Procurement",
+    "company": "Clearway Energy Group",
+    "url": "https://remotefirstjobs.com/companies/clearway-energy-group/jobs/senior-associate-procurement-895957",
+    "posted_at": null,
+    "locations": [
+      "United States"
+    ],
+    "primary_location": "United States",
+    "remote": true,
+    "salary_status": "Disclosed",
+    "salary_min": 110000,
+    "salary_max": 130000,
+    "salary_currency": null,
+    "salary_period": null,
+    "sap_focus": "SAP module/technical requirement",
+    "role_family": "Basis / Security",
+    "seniority": "Junior",
+    "modules": [
+      "Basis / Security",
+      "MM / Procurement"
+    ],
+    "skills": [
+      "GRC / Security"
+    ],
+    "description_excerpt": "What The Role Is The Senior Associate, Procurement (Solar) will drive the day-to-day commercial work of securing the solar equipment that powers our multi-gigawatt solar project pipeline, executing the sourcing strategy set by the Director, Strategic Procurement (Solar and HV). The ideal candidate combines hands-on solar module procurement experience with working knowledge of solar technology, tariffs, and federal po",
+    "match_terms": [
+      "SAP"
+    ]
+  },
+  {
+    "id": "f7971a09ade1484b",
+    "source": "remotefirst",
+    "title": "Senior Associate, Procurement",
+    "company": "Clearway Energy Group",
+    "url": "https://remotefirstjobs.com/companies/clearway-energy-group/jobs/senior-associate-procurement-895955",
+    "posted_at": null,
+    "locations": [
+      "United States"
+    ],
+    "primary_location": "United States",
+    "remote": true,
+    "salary_status": "Disclosed",
+    "salary_min": 110000,
+    "salary_max": 130000,
+    "salary_currency": null,
+    "salary_period": null,
+    "sap_focus": "SAP module/technical requirement",
+    "role_family": "Basis / Security",
+    "seniority": "Junior",
+    "modules": [
+      "Basis / Security",
+      "MM / Procurement"
+    ],
+    "skills": [
+      "GRC / Security"
+    ],
+    "description_excerpt": "What The Role Is The Senior Associate, Procurement (Solar) will drive the day-to-day commercial work of securing the solar equipment that powers our multi-gigawatt solar project pipeline, executing the sourcing strategy set by the Director, Strategic Procurement (Solar and HV). The ideal candidate combines hands-on solar module procurement experience with working knowledge of solar technology, tariffs, and federal po",
+    "match_terms": [
+      "SAP"
+    ]
+  },
+  {
+    "id": "28456354ef4fa79c",
+    "source": "remotefirst",
+    "title": "Senior Associate, Procurement",
+    "company": "Clearway Energy Group",
+    "url": "https://remotefirstjobs.com/companies/clearway-energy-group/jobs/senior-associate-procurement-895951",
+    "posted_at": null,
+    "locations": [
+      "United States"
+    ],
+    "primary_location": "United States",
+    "remote": true,
+    "salary_status": "Disclosed",
+    "salary_min": 110000,
+    "salary_max": 130000,
+    "salary_currency": null,
+    "salary_period": null,
+    "sap_focus": "SAP module/technical requirement",
+    "role_family": "Basis / Security",
+    "seniority": "Junior",
+    "modules": [
+      "Basis / Security",
+      "MM / Procurement"
+    ],
+    "skills": [
+      "GRC / Security"
+    ],
+    "description_excerpt": "What The Role Is The Senior Associate, Procurement (Solar) will drive the day-to-day commercial work of securing the solar equipment that powers our multi-gigawatt solar project pipeline, executing the sourcing strategy set by the Director, Strategic Procurement (Solar and HV). The ideal candidate combines hands-on solar module procurement experience with working knowledge of solar technology, tariffs, and federal po",
     "match_terms": [
       "SAP"
     ]
@@ -2303,6 +2391,38 @@
       "English"
     ],
     "description_excerpt": "Company Description Continental is a leading tire manufacturer and industry specialist that develops and produces sustainable, safe and convenient solutions for automotive manufacturers as well as industrial and end customers worldwide. Founded in 1871, the company generated sales of €19.7 billion in 2025 and currently employs around 76,000 people in 54 countries and markets. With its premium portfolio in the car, tr",
+    "match_terms": [
+      "SAP"
+    ]
+  },
+  {
+    "id": "ea1b5ef370276cee",
+    "source": "remotefirst",
+    "title": "Category Manager - Business Services & IT Purchasing",
+    "company": "Continental",
+    "url": "https://remotefirstjobs.com/companies/continental/jobs/category-manager-business-services-it-purchasing-895580",
+    "posted_at": null,
+    "locations": [
+      "United States"
+    ],
+    "primary_location": "United States",
+    "remote": true,
+    "salary_status": "Not disclosed",
+    "salary_min": null,
+    "salary_max": null,
+    "salary_currency": null,
+    "salary_period": null,
+    "sap_focus": "SAP module/technical requirement",
+    "role_family": "Basis / Security",
+    "seniority": "Lead / Manager",
+    "modules": [
+      "Basis / Security",
+      "MM / Procurement"
+    ],
+    "skills": [
+      "GRC / Security"
+    ],
+    "description_excerpt": "Company Description THE COMPANY Continental is a leading tire manufacturer and industry specialist. Founded in 1871, the company generated sales of €19.7 billion in 2025 and currently employs around 78,000 people in 54 countries and markets. Tire solutions from the Tires group sector make mobility safer, smarter, and more sustainable. Its premium portfolio encompasses car, truck, bus, two-wheel, and specialty tires a",
     "match_terms": [
       "SAP"
     ]
@@ -2501,40 +2621,6 @@
     "description_excerpt": "Key responsibilities • Own incidents and service requests end to end, onsite and remotely, via ServiceNow, meeting priorities and SLAs. • Support hardware and end-user computing, Windows 11, Microsoft 365, Intune/Autopilot device management, mobile devices, and first-line identity and access (Active Directory, Entra ID, MFA). • Support joiners, movers and leavers, IT asset management and secure disposal. • Liaise wit",
     "match_terms": [
       "SAP"
-    ]
-  },
-  {
-    "id": "6bb19a42d29fa6f5",
-    "source": "remotefirst",
-    "title": "Solutions Advisor - 11988",
-    "company": "Coupa",
-    "url": "https://remotefirstjobs.com/companies/coupa-software/jobs/solutions-advisor-11988-894215",
-    "posted_at": null,
-    "locations": [
-      "United States"
-    ],
-    "primary_location": "United States",
-    "remote": true,
-    "salary_status": "Disclosed",
-    "salary_min": 142000,
-    "salary_max": 160667,
-    "salary_currency": null,
-    "salary_period": null,
-    "sap_focus": "SAP module/technical requirement",
-    "role_family": "Technical / Development",
-    "seniority": "Mid / Unspecified",
-    "modules": [
-      "MM / Procurement"
-    ],
-    "skills": [
-      "Ariba",
-      "Concur"
-    ],
-    "description_excerpt": "Coupa makes margins multiply through its community-generated AI and industry-leading total spend management platform for businesses large and small. Coupa AI is informed by trillions of dollars of direct and indirect spend data across a global network of 10M+ buyers and suppliers. We empower you with the ability to predict, prescribe, and automate smarter, more profitable business decisions to improve operating margi",
-    "match_terms": [
-      "SAP",
-      "Ariba",
-      "Concur"
     ]
   },
   {
@@ -2986,6 +3072,64 @@
     ],
     "skills": [],
     "description_excerpt": "Description de l’entreprise Devoteam est une entreprise de conseil en technologies, cloud, cyber, IA et développement durable. Avec plus de 11 000 collaborateurs dans plus de 25 pays, nous guidons nos clients depuis près de 30 ans dans la transformation technologique de leurs activités. En France, nous sommes 4500 Digital Architects répartis dans + de 50 tribus d’expertises et coachés par + de 400 managers experts. N",
+    "match_terms": [
+      "SAP"
+    ]
+  },
+  {
+    "id": "fcfdc1bede32c13a",
+    "source": "remotefirst",
+    "title": "Sales Manager (m/w/d)",
+    "company": "Devoteam",
+    "url": "https://remotefirstjobs.com/companies/devoteam/jobs/sales-manager-mwd-895803",
+    "posted_at": null,
+    "locations": [
+      "Germany"
+    ],
+    "primary_location": "Germany",
+    "remote": true,
+    "salary_status": "Not disclosed",
+    "salary_min": null,
+    "salary_max": null,
+    "salary_currency": null,
+    "salary_period": null,
+    "sap_focus": "SAP mentioned",
+    "role_family": "Data / Analytics",
+    "seniority": "Lead / Manager",
+    "modules": [
+      "Unspecified SAP"
+    ],
+    "skills": [],
+    "description_excerpt": "Unternehmensbeschreibung Wir fördern Dein persönliches Wachstum, gemeinsamen Erfolg und neue Innovationen. Wir sind eine KI-basierte Technologieberatung und spezialisiert auf die Bereiche Cloud-Plattformen, Cybersecurity, Data und KI. Mit mehr als 11.000 Tech-Architekten in über 25 Ländern begleiten wir Unternehmen bei ihrer nachhaltigen digitalen Transformation. In Deutschland vertrauen bereits über 2.000 Kunden auf",
+    "match_terms": [
+      "SAP"
+    ]
+  },
+  {
+    "id": "191cdaf10b51bfd7",
+    "source": "remotefirst",
+    "title": "Sales Manager (m/w/d)",
+    "company": "Devoteam",
+    "url": "https://remotefirstjobs.com/companies/devoteam/jobs/sales-manager-mwd-895801",
+    "posted_at": null,
+    "locations": [
+      "Germany"
+    ],
+    "primary_location": "Germany",
+    "remote": true,
+    "salary_status": "Not disclosed",
+    "salary_min": null,
+    "salary_max": null,
+    "salary_currency": null,
+    "salary_period": null,
+    "sap_focus": "SAP mentioned",
+    "role_family": "Data / Analytics",
+    "seniority": "Lead / Manager",
+    "modules": [
+      "Unspecified SAP"
+    ],
+    "skills": [],
+    "description_excerpt": "Unternehmensbeschreibung Wir fördern Dein persönliches Wachstum, gemeinsamen Erfolg und neue Innovationen. Wir sind eine KI-basierte Technologieberatung und spezialisiert auf die Bereiche Cloud-Plattformen, Cybersecurity, Data und KI. Mit mehr als 11.000 Tech-Architekten in über 25 Ländern begleiten wir Unternehmen bei ihrer nachhaltigen digitalen Transformation. In Deutschland vertrauen bereits über 2.000 Kunden auf",
     "match_terms": [
       "SAP"
     ]
@@ -4151,6 +4295,69 @@
     ],
     "skills": [],
     "description_excerpt": "The Role At HelloConnect, you will be part of a dynamic team in Inoza Tower, BGC that embraces innovation and leverages advanced technology to create exceptional experiences. Our culture is built on collaboration, continuous learning, and a commitment to excellence. You’ll have the opportunity to work on impactful projects, develop your skills, and grow within a supportive environment that values diverse perspectives",
+    "match_terms": [
+      "SAP"
+    ]
+  },
+  {
+    "id": "372e4ee4ab8f3df9",
+    "source": "remotefirst",
+    "title": "Senior Microsoft D365 F&O Trainer",
+    "company": "Hitachi Solutions",
+    "url": "https://remotefirstjobs.com/companies/hitachi-solutions-america/jobs/senior-microsoft-d365-fo-trainer-895770",
+    "posted_at": null,
+    "locations": [
+      "United Kingdom"
+    ],
+    "primary_location": "United Kingdom",
+    "remote": true,
+    "salary_status": "Not disclosed",
+    "salary_min": null,
+    "salary_max": null,
+    "salary_currency": null,
+    "salary_period": null,
+    "sap_focus": "SAP mentioned",
+    "role_family": "Data / Analytics",
+    "seniority": "Senior",
+    "modules": [
+      "Unspecified SAP"
+    ],
+    "skills": [
+      "English",
+      "German"
+    ],
+    "description_excerpt": "Company Description About Hitachi Solutions Hitachi Solutions, Ltd. empowers sustainable business transformation through tailored advisory, consulting, and technology solutions for organisations worldwide. Our expertise spans finance, sales, and service transformation, low code innovation, and the strategic use of AI and data to drive insight and efficiency. As a Microsoft-first organisation for the global business, ",
+    "match_terms": [
+      "SAP"
+    ]
+  },
+  {
+    "id": "c786ea03daaa1bd3",
+    "source": "remotefirst",
+    "title": "Technical Project Manager",
+    "company": "Indigo",
+    "url": "https://remotefirstjobs.com/companies/indigo-ca/jobs/technical-project-manager-895695",
+    "posted_at": null,
+    "locations": [
+      "Canada"
+    ],
+    "primary_location": "Canada",
+    "remote": true,
+    "salary_status": "Not disclosed",
+    "salary_min": null,
+    "salary_max": null,
+    "salary_currency": null,
+    "salary_period": null,
+    "sap_focus": "SAP mentioned",
+    "role_family": "Project / Program",
+    "seniority": "Lead / Manager",
+    "modules": [
+      "Unspecified SAP"
+    ],
+    "skills": [
+      "Agile / Scrum"
+    ],
+    "description_excerpt": "Company Description Indigo is a physical and digital place inspired by and filled with books, ideas, beautifully designed lifestyle products, and the creative people who help make it all happen. We believe in real books, living life fully and generously, being kind to each other and to the environment, and that stories – big and little – connect us. Indigo is our customer’s happy place – for joyful moments of discove",
     "match_terms": [
       "SAP"
     ]
@@ -5944,6 +6151,35 @@
     ]
   },
   {
+    "id": "043e975260537089",
+    "source": "remotefirst",
+    "title": "Manager, Talent & Culture",
+    "company": "NBCUniversal",
+    "url": "https://remotefirstjobs.com/companies/nbcuniversal/jobs/manager-talent-culture-895862",
+    "posted_at": null,
+    "locations": [
+      "United States"
+    ],
+    "primary_location": "United States",
+    "remote": true,
+    "salary_status": "Disclosed",
+    "salary_min": 95000,
+    "salary_max": 115000,
+    "salary_currency": null,
+    "salary_period": null,
+    "sap_focus": "SAP mentioned",
+    "role_family": "Data / Analytics",
+    "seniority": "Lead / Manager",
+    "modules": [
+      "Unspecified SAP"
+    ],
+    "skills": [],
+    "description_excerpt": "Company Description NBCUniversal is one of the world’s leading media and entertainment companies. We create world-class content, which we distribute across our portfolio of film, television, and streaming, and bring to life through our global theme park destinations, consumer products, and experiences. We own and operate leading entertainment and news brands, including NBC, NBC News, NBC Sports, Telemundo, NBC Local ",
+    "match_terms": [
+      "SAP"
+    ]
+  },
+  {
     "id": "092da76f6e488571",
     "source": "remotefirst",
     "title": "Senior Analyst, Benefits Systems & Operations",
@@ -6781,42 +7017,6 @@
     ]
   },
   {
-    "id": "3d857a427cf5d579",
-    "source": "remotefirst",
-    "title": "SAP Consultant Compliance (m/f/d)",
-    "company": "Nagarro",
-    "url": "https://remotefirstjobs.com/companies/nagarro/jobs/sap-consultant-compliance-mfd-872041",
-    "posted_at": null,
-    "locations": [
-      "Germany"
-    ],
-    "primary_location": "Germany",
-    "remote": true,
-    "salary_status": "Not disclosed",
-    "salary_min": null,
-    "salary_max": null,
-    "salary_currency": null,
-    "salary_period": null,
-    "sap_focus": "Core SAP delivery role",
-    "role_family": "Basis / Security",
-    "seniority": "Mid / Unspecified",
-    "modules": [
-      "S/4HANA",
-      "Basis / Security"
-    ],
-    "skills": [
-      "S/4HANA",
-      "GRC / Security",
-      "English",
-      "German"
-    ],
-    "description_excerpt": "Company Description 👋🏼 We’re Nagarro. We are a digital product engineering company that is scaling in a big way! We build products, services, and experiences that inspire, excite, and delight. We work at scale — across all devices and digital mediums, and our people exist everywhere in the world (18,000 experts across 38 countries, to be exact). Our work culture is dynamic and non-hierarchical. Nagarro’s global SAP b",
-    "match_terms": [
-      "SAP",
-      "S/4HANA"
-    ]
-  },
-  {
     "id": "0a6c338a005a5557",
     "source": "remotefirst",
     "title": "SAP Development Team Lead with German",
@@ -7579,44 +7779,6 @@
     ]
   },
   {
-    "id": "6fb2e4006b1bb6d8",
-    "source": "remotefirst",
-    "title": "SAP WM Support Consultant",
-    "company": "Nagarro",
-    "url": "https://remotefirstjobs.com/companies/nagarro/jobs/sap-wm-support-consultant-880272",
-    "posted_at": null,
-    "locations": [
-      "Romania"
-    ],
-    "primary_location": "Romania",
-    "remote": true,
-    "salary_status": "Not disclosed",
-    "salary_min": null,
-    "salary_max": null,
-    "salary_currency": null,
-    "salary_period": null,
-    "sap_focus": "Core SAP delivery role",
-    "role_family": "Technical / Development",
-    "seniority": "Mid / Unspecified",
-    "modules": [
-      "S/4HANA",
-      "MM / Procurement",
-      "EWM / WM / Logistics",
-      "TM / GTS / Supply Chain"
-    ],
-    "skills": [
-      "S/4HANA",
-      "SAP MM",
-      "SAP EWM",
-      "German"
-    ],
-    "description_excerpt": "Company Description 👋🏼 We’re Nagarro. We are a digital product engineering company that is scaling in a big way! We build products, services, and experiences that inspire, excite, and delight. We work at scale — across all devices and digital mediums, and our people exist everywhere in the world (18 000+ experts across 39 countries, to be exact). Our work culture is dynamic and non-hierarchical. We’re looking for gre",
-    "match_terms": [
-      "SAP",
-      "S/4HANA"
-    ]
-  },
-  {
     "id": "49eb7a99ea60c9ae",
     "source": "remotefirst",
     "title": "Senior Development Manager - Application Management Services (m/w/d)",
@@ -8340,42 +8502,6 @@
     ]
   },
   {
-    "id": "f16c43e791685cf3",
-    "source": "remotefirst",
-    "title": "Staff Engineer (SAP Warranty Management)",
-    "company": "Nagarro",
-    "url": "https://remotefirstjobs.com/companies/nagarro/jobs/staff-engineer-sap-warranty-management-883233",
-    "posted_at": null,
-    "locations": [
-      "India"
-    ],
-    "primary_location": "India",
-    "remote": true,
-    "salary_status": "Not disclosed",
-    "salary_min": null,
-    "salary_max": null,
-    "salary_currency": null,
-    "salary_period": null,
-    "sap_focus": "Core SAP delivery role",
-    "role_family": "Basis / Security",
-    "seniority": "Lead / Manager",
-    "modules": [
-      "ABAP / Development",
-      "Basis / Security",
-      "FI / CO / FICO"
-    ],
-    "skills": [
-      "ABAP",
-      "FICO",
-      "GRC / Security"
-    ],
-    "description_excerpt": "Company Description 👋🏼We’re Nagarro. We are a Digital Product Engineering company that is scaling in a big way! We build products, services, and experiences that inspire, excite, and delight. We work at a scale — across all devices and digital mediums, and our people exist everywhere in the world (18500+ experts across 39 countries, to be exact). Our work culture is dynamic and non-hierarchical. We are looking for gr",
-    "match_terms": [
-      "SAP",
-      "ABAP"
-    ]
-  },
-  {
     "id": "8b7232046ddd332a",
     "source": "remotefirst",
     "title": "Staff Engineer, SAP TM",
@@ -8628,6 +8754,43 @@
       "ABAP",
       "Fiori",
       "UI5",
+      "BTP"
+    ]
+  },
+  {
+    "id": "3af23f6a306c3106",
+    "source": "remotefirst",
+    "title": "SAP Project Manager",
+    "company": "Netcompany",
+    "url": "https://remotefirstjobs.com/companies/netcompany/jobs/sap-project-manager-895648",
+    "posted_at": null,
+    "locations": [
+      "Greece"
+    ],
+    "primary_location": "Greece",
+    "remote": true,
+    "salary_status": "Not disclosed",
+    "salary_min": null,
+    "salary_max": null,
+    "salary_currency": null,
+    "salary_period": null,
+    "sap_focus": "Core SAP delivery role",
+    "role_family": "Project / Program",
+    "seniority": "Lead / Manager",
+    "modules": [
+      "S/4HANA",
+      "BTP / Integration",
+      "MM / Procurement"
+    ],
+    "skills": [
+      "S/4HANA",
+      "SAP BTP",
+      "English"
+    ],
+    "description_excerpt": "Company Description Are you ready to shape the future technological landscape in Europe? We are dedicated to responsible digitalisation, building innovative, inclusive solutions that drive meaningful impact. With over 8,900 professionals across Europe, we help EU institutions, public and private organisations thrive in a rapidly evolving digital world. Are you ready to shape the future through technology? Your journe",
+    "match_terms": [
+      "SAP",
+      "S/4HANA",
       "BTP"
     ]
   },
@@ -8915,35 +9078,6 @@
     ]
   },
   {
-    "id": "0f24daa155d49e0a",
-    "source": "remotefirst",
-    "title": "AR Specialist (Shift Hours)",
-    "company": "Outreach",
-    "url": "https://remotefirstjobs.com/companies/outreach/jobs/ar-specialist-shift-hours-894420",
-    "posted_at": null,
-    "locations": [
-      "India"
-    ],
-    "primary_location": "India",
-    "remote": true,
-    "salary_status": "Not disclosed",
-    "salary_min": null,
-    "salary_max": null,
-    "salary_currency": null,
-    "salary_period": null,
-    "sap_focus": "SAP mentioned",
-    "role_family": "Data / Analytics",
-    "seniority": "Lead / Manager",
-    "modules": [
-      "Unspecified SAP"
-    ],
-    "skills": [],
-    "description_excerpt": "About Outreach Outreach is a leading agentic AI platform built for revenue teams. Outreach lets revenue leaders hire AI agents that act rather than advise, working as true teammates that expand capacity and embed the skills of top sellers across every go-to-market workflow, from prospecting and engaging accounts to managing deals, coaching reps, forecasting, and retaining and expanding existing accounts. By unifying ",
-    "match_terms": [
-      "SAP"
-    ]
-  },
-  {
     "id": "760a50ab6246b624",
     "source": "remotefirst",
     "title": "Accounting Manager (Shift Hours)",
@@ -9002,64 +9136,6 @@
     ]
   },
   {
-    "id": "7af4eb1f300f5e5d",
-    "source": "remotefirst",
-    "title": "Manager, Order Management (Shift Hours)",
-    "company": "Outreach",
-    "url": "https://remotefirstjobs.com/companies/outreach/jobs/manager-order-management-shift-hours-894418",
-    "posted_at": null,
-    "locations": [
-      "India"
-    ],
-    "primary_location": "India",
-    "remote": true,
-    "salary_status": "Not disclosed",
-    "salary_min": null,
-    "salary_max": null,
-    "salary_currency": null,
-    "salary_period": null,
-    "sap_focus": "SAP mentioned",
-    "role_family": "Data / Analytics",
-    "seniority": "Lead / Manager",
-    "modules": [
-      "Unspecified SAP"
-    ],
-    "skills": [],
-    "description_excerpt": "About Outreach Outreach is a leading agentic AI platform built for revenue teams. Outreach lets revenue leaders hire AI agents that act rather than advise, working as true teammates that expand capacity and embed the skills of top sellers across every go-to-market workflow, from prospecting and engaging accounts to managing deals, coaching reps, forecasting, and retaining and expanding existing accounts. By unifying ",
-    "match_terms": [
-      "SAP"
-    ]
-  },
-  {
-    "id": "45d8f5a90442952d",
-    "source": "remotefirst",
-    "title": "Order Management Analyst (Shift Hours)",
-    "company": "Outreach",
-    "url": "https://remotefirstjobs.com/companies/outreach/jobs/order-management-analyst-shift-hours-894417",
-    "posted_at": null,
-    "locations": [
-      "India"
-    ],
-    "primary_location": "India",
-    "remote": true,
-    "salary_status": "Not disclosed",
-    "salary_min": null,
-    "salary_max": null,
-    "salary_currency": null,
-    "salary_period": null,
-    "sap_focus": "SAP mentioned",
-    "role_family": "Data / Analytics",
-    "seniority": "Mid / Unspecified",
-    "modules": [
-      "Unspecified SAP"
-    ],
-    "skills": [],
-    "description_excerpt": "About Outreach Outreach is a leading agentic AI platform built for revenue teams. Outreach lets revenue leaders hire AI agents that act rather than advise, working as true teammates that expand capacity and embed the skills of top sellers across every go-to-market workflow, from prospecting and engaging accounts to managing deals, coaching reps, forecasting, and retaining and expanding existing accounts. By unifying ",
-    "match_terms": [
-      "SAP"
-    ]
-  },
-  {
     "id": "a66f8810f8cf9480",
     "source": "remotefirst",
     "title": "Senior Technical Support Engineer - Czechia (Midnight to 9 AM working hours)",
@@ -9089,16 +9165,16 @@
     ]
   },
   {
-    "id": "9990e8fee5e93980",
+    "id": "499e31ebe6ab97b2",
     "source": "remotefirst",
-    "title": "Senior Technical Support Engineer - India (5:30 AM IST to 2:30 PM IST)",
-    "company": "Outreach",
-    "url": "https://remotefirstjobs.com/companies/outreach/jobs/senior-technical-support-engineer-india-530-am-ist-to-230-pm-ist-894421",
+    "title": "Senior Accountant Local F&A",
+    "company": "PSI CRO",
+    "url": "https://remotefirstjobs.com/companies/psi-cro-ag/jobs/senior-accountant-local-fa-895370",
     "posted_at": null,
     "locations": [
-      "India"
+      "Taiwan"
     ],
-    "primary_location": "India",
+    "primary_location": "Taiwan",
     "remote": true,
     "salary_status": "Not disclosed",
     "salary_min": null,
@@ -9106,13 +9182,15 @@
     "salary_currency": null,
     "salary_period": null,
     "sap_focus": "SAP mentioned",
-    "role_family": "Technical / Development",
-    "seniority": "Senior",
+    "role_family": "Data / Analytics",
+    "seniority": "Lead / Manager",
     "modules": [
       "Unspecified SAP"
     ],
-    "skills": [],
-    "description_excerpt": "About Outreach Outreach is a leading agentic AI platform built for revenue teams. Outreach lets revenue leaders hire AI agents that act rather than advise, working as true teammates that expand capacity and embed the skills of top sellers across every go-to-market workflow, from prospecting and engaging accounts to managing deals, coaching reps, forecasting, and retaining and expanding existing accounts. By unifying ",
+    "skills": [
+      "English"
+    ],
+    "description_excerpt": "Company Description PSI is a leading Contract Research Organization (CRO) with over 30 years of experience in the pharmaceutical industry. Originating from Switzerland, PSI is a privately owned, full-service CRO with a global reach, supporting clinical trials across multiple countries and continents. Our reputation for being highly selective about the projects we undertake highlights our commitment to delivering high",
     "match_terms": [
       "SAP"
     ]
@@ -9746,68 +9824,6 @@
     ],
     "skills": [],
     "description_excerpt": "Description About Macnica Macnica Americas, Inc. is the North American division of Macnica Fuji Electronics Holdings, Inc. a $10 billion technology solutions provider with a stronghold in semiconductor distribution. Macnica excels in customizing solutions to client requirements and leveraging skilled engineers to expedite product development without compromising outcomes for our clients. Learn more about the Macnica ",
-    "match_terms": [
-      "SAP"
-    ]
-  },
-  {
-    "id": "ccd92af540785d24",
-    "source": "remotefirst",
-    "title": "Clinical Data Manager II",
-    "company": "Precision Medicine Group",
-    "url": "https://remotefirstjobs.com/companies/precision-medicine-group/jobs/clinical-data-manager-ii-879745",
-    "posted_at": null,
-    "locations": [
-      "United States"
-    ],
-    "primary_location": "United States",
-    "remote": true,
-    "salary_status": "Disclosed",
-    "salary_min": 100700,
-    "salary_max": 166100,
-    "salary_currency": null,
-    "salary_period": null,
-    "sap_focus": "SAP mentioned",
-    "role_family": "Data / Analytics",
-    "seniority": "Lead / Manager",
-    "modules": [
-      "Unspecified SAP"
-    ],
-    "skills": [
-      "English"
-    ],
-    "description_excerpt": "Position Summary: The Clinical Data Manager II manages all aspects of the clinical trial data management process from study start up to post database lock for assigned projects under some supervision. Standard Operating Procedures / Work Instructions (SOPs/WIs); regulatory directives; study specific plans and guidelines will be followed. This position will also oversee and/or perform database development and testing.",
-    "match_terms": [
-      "SAP"
-    ]
-  },
-  {
-    "id": "9254fe5fad89f7ad",
-    "source": "remotefirst",
-    "title": "Senior Clinical Data Manager",
-    "company": "Precision Medicine Group",
-    "url": "https://remotefirstjobs.com/companies/precision-medicine-group/jobs/senior-clinical-data-manager-879747",
-    "posted_at": null,
-    "locations": [
-      "United States"
-    ],
-    "primary_location": "United States",
-    "remote": true,
-    "salary_status": "Disclosed",
-    "salary_min": 133900,
-    "salary_max": 200900,
-    "salary_currency": null,
-    "salary_period": null,
-    "sap_focus": "SAP mentioned",
-    "role_family": "Data / Analytics",
-    "seniority": "Lead / Manager",
-    "modules": [
-      "Unspecified SAP"
-    ],
-    "skills": [
-      "English"
-    ],
-    "description_excerpt": "Position Summary: The Senior Clinical Data Manager is responsible and manages all aspects of the clinical trial data management process from study start up to post database lock for assigned projects. Standard Operating Procedures / Work Instructions (SOPs/WIs); regulatory directives; study specific plans and guidelines will be followed. This position will also oversee and/or perform database development and testing.",
     "match_terms": [
       "SAP"
     ]
@@ -10909,6 +10925,36 @@
     ]
   },
   {
+    "id": "55762eaeafc73c2a",
+    "source": "remotefirst",
+    "title": "Logistics Operations Intern (6-Month Internship)",
+    "company": "Sol de Janeiro",
+    "url": "https://remotefirstjobs.com/companies/sol-de-janeiro/jobs/logistics-operations-intern-6month-internship-895820",
+    "posted_at": null,
+    "locations": [
+      "France"
+    ],
+    "primary_location": "France",
+    "remote": true,
+    "salary_status": "Not disclosed",
+    "salary_min": null,
+    "salary_max": null,
+    "salary_currency": null,
+    "salary_period": null,
+    "sap_focus": "SAP module/technical requirement",
+    "role_family": "Data / Analytics",
+    "seniority": "Entry / Intern",
+    "modules": [
+      "EWM / WM / Logistics",
+      "TM / GTS / Supply Chain"
+    ],
+    "skills": [],
+    "description_excerpt": "Our Story Launched in 2015, Sol de Janeiro is a globally recognized, award-winning beauty brand, drawing inspiration from Brazil’s beauty rituals, warmth, and spirit. Sol de Janeiro delivers a sensory experience beloved by multi-generational consumers worldwide, with clinically proven results, transformative textures, and transportive fragrances. Headquartered in New York and launched as a digitally native brand, we ",
+    "match_terms": [
+      "SAP"
+    ]
+  },
+  {
     "id": "f2234fb46dab53df",
     "source": "remotefirst",
     "title": "Order Management & Inventory Analyst (6 month assignment)",
@@ -10975,35 +11021,6 @@
       "SAP",
       "S/4HANA",
       "HANA"
-    ]
-  },
-  {
-    "id": "44dd352ca23cc4c6",
-    "source": "remotefirst",
-    "title": "Senior Manager, FP&A - Supply Chain",
-    "company": "Sol de Janeiro",
-    "url": "https://remotefirstjobs.com/companies/sol-de-janeiro/jobs/senior-manager-fpa-supply-chain-859115",
-    "posted_at": null,
-    "locations": [
-      "Worldwide / Not specified"
-    ],
-    "primary_location": "Worldwide / Not specified",
-    "remote": true,
-    "salary_status": "Disclosed",
-    "salary_min": 140000,
-    "salary_max": 160000,
-    "salary_currency": null,
-    "salary_period": null,
-    "sap_focus": "SAP mentioned",
-    "role_family": "Data / Analytics",
-    "seniority": "Lead / Manager",
-    "modules": [
-      "Unspecified SAP"
-    ],
-    "skills": [],
-    "description_excerpt": "Our Story Launched in 2015, Solde Janeiro is a globally recognized, award-winning beauty brand, drawing inspiration from Brazil’s beauty rituals, warmth, and spirit. Solde Janeirodelivers a sensory experience beloved by multi-generational consumers worldwide, with clinically proven results, transformative textures, and transportive fragrances. Headquartered in New York and launched as a digitally native brand, we hav",
-    "match_terms": [
-      "SAP"
     ]
   },
   {
@@ -11828,6 +11845,37 @@
     ]
   },
   {
+    "id": "4aa65321ad0b2acd",
+    "source": "remotefirst",
+    "title": "Microsoft Dynamics 365 Business Central Finance Consultant | US Microsoft Partner Expanding Its Global Team",
+    "company": "Talentuch",
+    "url": "https://remotefirstjobs.com/companies/talentuch/jobs/microsoft-dynamics-365-business-central-finance-consultant-us-microsoft-partner-expanding-its-global-team-895263",
+    "posted_at": null,
+    "locations": [
+      "Canada"
+    ],
+    "primary_location": "Canada",
+    "remote": true,
+    "salary_status": "Not disclosed",
+    "salary_min": null,
+    "salary_max": null,
+    "salary_currency": null,
+    "salary_period": null,
+    "sap_focus": "SAP mentioned",
+    "role_family": "Technical / Development",
+    "seniority": "Mid / Unspecified",
+    "modules": [
+      "Unspecified SAP"
+    ],
+    "skills": [
+      "English"
+    ],
+    "description_excerpt": "Microsoft Dynamics 365 Business Central Finance Consultant | US Microsoft Partner Expanding Its Global Team Location: Canada Employment type: Full-time Compensation: International compensation will be discussed individually. Reason for hiring: Business Central practice expansion About Our Client Our client is an established US-based Microsoft Dynamics consulting partner with over 20 years of experience delivering ERP",
+    "match_terms": [
+      "SAP"
+    ]
+  },
+  {
     "id": "7b954fd42a1d76ea",
     "source": "remotefirst",
     "title": "Staff Identity and Access Management Engineer",
@@ -12126,6 +12174,37 @@
       "Unspecified SAP"
     ],
     "skills": [],
+    "description_excerpt": "Tines is the complete environment for enterprise AI, trusted by organizations like Reddit, SAP, Mars, Fin, and Headspace. Tines gives all teams a safe, scalable way to turn their expertise into software, whatever their technical background. Since its founding in 2018, Tines has enabled over 600 enterprise customers to run their most important work, where reliability and security aren’t optional. From IT and business ",
+    "match_terms": [
+      "SAP"
+    ]
+  },
+  {
+    "id": "09e21e6b3c4cad3c",
+    "source": "remotefirst",
+    "title": "GRC Analyst",
+    "company": "Tines",
+    "url": "https://remotefirstjobs.com/companies/tines/jobs/grc-analyst-895243",
+    "posted_at": null,
+    "locations": [
+      "United States"
+    ],
+    "primary_location": "United States",
+    "remote": true,
+    "salary_status": "Disclosed",
+    "salary_min": 100000,
+    "salary_max": 112000,
+    "salary_currency": null,
+    "salary_period": null,
+    "sap_focus": "SAP module/technical requirement",
+    "role_family": "Basis / Security",
+    "seniority": "Mid / Unspecified",
+    "modules": [
+      "Basis / Security"
+    ],
+    "skills": [
+      "GRC / Security"
+    ],
     "description_excerpt": "Tines is the complete environment for enterprise AI, trusted by organizations like Reddit, SAP, Mars, Fin, and Headspace. Tines gives all teams a safe, scalable way to turn their expertise into software, whatever their technical background. Since its founding in 2018, Tines has enabled over 600 enterprise customers to run their most important work, where reliability and security aren’t optional. From IT and business ",
     "match_terms": [
       "SAP"
@@ -12888,39 +12967,6 @@
     ]
   },
   {
-    "id": "56e86ece58320e86",
-    "source": "remotefirst",
-    "title": "ERP Technical Consultant",
-    "company": "Unit4",
-    "url": "https://remotefirstjobs.com/companies/unit4/jobs/erp-technical-consultant-888779",
-    "posted_at": null,
-    "locations": [
-      "Indonesia"
-    ],
-    "primary_location": "Indonesia",
-    "remote": true,
-    "salary_status": "Not disclosed",
-    "salary_min": null,
-    "salary_max": null,
-    "salary_currency": null,
-    "salary_period": null,
-    "sap_focus": "SAP mentioned",
-    "role_family": "Technical / Development",
-    "seniority": "Mid / Unspecified",
-    "modules": [
-      "Unspecified SAP"
-    ],
-    "skills": [
-      "Agile / Scrum",
-      "English",
-      "German"
-    ],
-    "description_excerpt": "Company Description Meet Unit4. With over 40 years of heritage, we’re an agile, fast growing, Cloud company that is on a mission to redefine Enterprise Resource Planning (ERP) for mid-market people-centric organisations. With our innovative, self-driving, adaptive and intuitive software, our customers can spend more time on meaningful high-value work. At the heart of what we do lies a simple yet profound purpose: Imp",
-    "match_terms": [
-      "SAP"
-    ]
-  },
-  {
     "id": "c42df6acebbf0311",
     "source": "remotefirst",
     "title": "Account Manager- Expansion",
@@ -13333,6 +13379,38 @@
     ]
   },
   {
+    "id": "7d98a7646ac13bcc",
+    "source": "remotefirst",
+    "title": "Shopify Developer (Digital Marketing)",
+    "company": "VirtualStaff365",
+    "url": "https://remotefirstjobs.com/companies/virtualstaff365/jobs/shopify-developer-digital-marketing-895314",
+    "posted_at": null,
+    "locations": [
+      "Philippines"
+    ],
+    "primary_location": "Philippines",
+    "remote": true,
+    "salary_status": "Not disclosed",
+    "salary_min": null,
+    "salary_max": null,
+    "salary_currency": null,
+    "salary_period": null,
+    "sap_focus": "SAP module/technical requirement",
+    "role_family": "Technical / Development",
+    "seniority": "Lead / Manager",
+    "modules": [
+      "CRM / CX / Commerce"
+    ],
+    "skills": [
+      "English"
+    ],
+    "description_excerpt": "Our client is a full-service digital marketing agency delivering high-performance digital experiences across strategy, creative, performance, CRM, and web. Operating across a dynamic retail and e-commerce portfolio, they partner with ambitious brands to build scalable, conversion-focused online stores. They are now seeking to hire a Shopify Developer to drive high-performing e-commerce builds, customisations, and per",
+    "match_terms": [
+      "SAP",
+      "Hybris / Commerce Cloud"
+    ]
+  },
+  {
     "id": "ae5b23600f083c33",
     "source": "remotefirst",
     "title": "Associate Sales Representative | 6 to 12 month contract",
@@ -13422,6 +13500,35 @@
     "description_excerpt": "Waymo is an autonomous driving technology company with the mission to be the world’s most trusted driver. Since its start as the Google Self-Driving Car Project in 2009, Waymo has focused on building the Waymo Driver—The World’s Most Experienced Driver™—to improve access to mobility while saving thousands of lives now lost to traffic crashes. The Waymo Driver powers Waymo’s fully autonomous ride-hail service and can ",
     "match_terms": [
       "Ariba"
+    ]
+  },
+  {
+    "id": "257b78900ad8008f",
+    "source": "remotefirst",
+    "title": "Senior Manager, Supply Chain",
+    "company": "Wellbeam Consumer Health",
+    "url": "https://remotefirstjobs.com/companies/wellbeam-consumer-health/jobs/senior-manager-supply-chain-895474",
+    "posted_at": null,
+    "locations": [
+      "United States"
+    ],
+    "primary_location": "United States",
+    "remote": true,
+    "salary_status": "Not disclosed",
+    "salary_min": null,
+    "salary_max": null,
+    "salary_currency": null,
+    "salary_period": null,
+    "sap_focus": "SAP mentioned",
+    "role_family": "Data / Analytics",
+    "seniority": "Lead / Manager",
+    "modules": [
+      "Unspecified SAP"
+    ],
+    "skills": [],
+    "description_excerpt": "Company Description Wellbeam Consumer Health is a consumer health and wellness company specializing in consumer healthcare products. We are committed to delivering quality products that support everyday health and well-being through innovation, operational excellence, and a consumer-focused approach. Job Description Job Title: Senior Manager, Supply Chain Department: Supply Chain Location: Remote Reports To: Chief Op",
+    "match_terms": [
+      "SAP"
     ]
   },
   {
@@ -13562,6 +13669,39 @@
     ]
   },
   {
+    "id": "497462c2d644e3ae",
+    "source": "remotefirst",
+    "title": "Accounts Payable Specialist",
+    "company": "Xometry",
+    "url": "https://remotefirstjobs.com/companies/xometry/jobs/accounts-payable-specialist-895247",
+    "posted_at": null,
+    "locations": [
+      "India"
+    ],
+    "primary_location": "India",
+    "remote": true,
+    "salary_status": "Not disclosed",
+    "salary_min": null,
+    "salary_max": null,
+    "salary_currency": null,
+    "salary_period": null,
+    "sap_focus": "SAP module/technical requirement",
+    "role_family": "Basis / Security",
+    "seniority": "Lead / Manager",
+    "modules": [
+      "Basis / Security"
+    ],
+    "skills": [
+      "GRC / Security",
+      "English",
+      "German"
+    ],
+    "description_excerpt": "Xometry (NASDAQ: XMTR) powers the industries of today and tomorrow by connecting the people with big ideas to the manufacturers who can bring them to life. Xometry’s digital marketplace gives manufacturers the critical resources they need to grow their business while also making it easy for buyers at Fortune 1000 companies to tap into global manufacturing capacity. We are looking for an Accounts Payable Specialist to",
+    "match_terms": [
+      "SAP"
+    ]
+  },
+  {
     "id": "5a957e153d37939e",
     "source": "remotefirst",
     "title": "Procurement Director",
@@ -13661,6 +13801,72 @@
       "SAP",
       "Ariba",
       "Concur"
+    ]
+  },
+  {
+    "id": "df314e85c22a0ea9",
+    "source": "remotefirst",
+    "title": "Senior Product Manager, Enterprise Integrations",
+    "company": "Xometry",
+    "url": "https://remotefirstjobs.com/companies/xometry/jobs/senior-product-manager-enterprise-integrations-895245",
+    "posted_at": null,
+    "locations": [
+      "United States"
+    ],
+    "primary_location": "United States",
+    "remote": true,
+    "salary_status": "Disclosed",
+    "salary_min": 135000,
+    "salary_max": 170000,
+    "salary_currency": null,
+    "salary_period": null,
+    "sap_focus": "SAP module/technical requirement",
+    "role_family": "Technical / Development",
+    "seniority": "Lead / Manager",
+    "modules": [
+      "MM / Procurement"
+    ],
+    "skills": [
+      "Ariba",
+      "Agile / Scrum"
+    ],
+    "description_excerpt": "Xometry (NASDAQ: XMTR) powers the industries of today and tomorrow by connecting the people with big ideas to the manufacturers who can bring them to life. Xometry’s digital marketplace gives manufacturers the critical resources they need to grow their business while also making it easy for buyers at Fortune 1000 companies to tap into global manufacturing capacity. Xometry (NASDAQ: XMTR) powers the industries of toda",
+    "match_terms": [
+      "SAP",
+      "Ariba"
+    ]
+  },
+  {
+    "id": "5901e7ae57d91d2e",
+    "source": "remotefirst",
+    "title": "Senior Product Manager, Enterprise Integrations",
+    "company": "Xometry",
+    "url": "https://remotefirstjobs.com/companies/xometry/jobs/senior-product-manager-enterprise-integrations-895244",
+    "posted_at": null,
+    "locations": [
+      "United States"
+    ],
+    "primary_location": "United States",
+    "remote": true,
+    "salary_status": "Disclosed",
+    "salary_min": 135000,
+    "salary_max": 170000,
+    "salary_currency": null,
+    "salary_period": null,
+    "sap_focus": "SAP module/technical requirement",
+    "role_family": "Technical / Development",
+    "seniority": "Lead / Manager",
+    "modules": [
+      "MM / Procurement"
+    ],
+    "skills": [
+      "Ariba",
+      "Agile / Scrum"
+    ],
+    "description_excerpt": "Xometry (NASDAQ: XMTR) powers the industries of today and tomorrow by connecting the people with big ideas to the manufacturers who can bring them to life. Xometry’s digital marketplace gives manufacturers the critical resources they need to grow their business while also making it easy for buyers at Fortune 1000 companies to tap into global manufacturing capacity. Xometry (NASDAQ: XMTR) powers the industries of toda",
+    "match_terms": [
+      "SAP",
+      "Ariba"
     ]
   },
   {
@@ -14119,68 +14325,6 @@
     ]
   },
   {
-    "id": "8dd05dbabeb76610",
-    "source": "remotefirst",
-    "title": "Clinical Data Manager II",
-    "company": "pfm medical, inc.",
-    "url": "https://remotefirstjobs.com/companies/pfm-medical-inc/jobs/clinical-data-manager-ii-879738",
-    "posted_at": null,
-    "locations": [
-      "United States"
-    ],
-    "primary_location": "United States",
-    "remote": true,
-    "salary_status": "Disclosed",
-    "salary_min": 110700,
-    "salary_max": 166100,
-    "salary_currency": null,
-    "salary_period": null,
-    "sap_focus": "SAP mentioned",
-    "role_family": "Data / Analytics",
-    "seniority": "Lead / Manager",
-    "modules": [
-      "Unspecified SAP"
-    ],
-    "skills": [
-      "English"
-    ],
-    "description_excerpt": "Position Summary: The Clinical Data Manager II manages all aspects of the clinical trial data management process from study start up to post database lock for assigned projects under some supervision. Standard Operating Procedures / Work Instructions (SOPs/WIs); regulatory directives; study specific plans and guidelines will be followed. This position will also oversee and/or perform database development and testing.",
-    "match_terms": [
-      "SAP"
-    ]
-  },
-  {
-    "id": "cb3935b548315c33",
-    "source": "remotefirst",
-    "title": "Senior Clinical Data Manager",
-    "company": "pfm medical, inc.",
-    "url": "https://remotefirstjobs.com/companies/pfm-medical-inc/jobs/senior-clinical-data-manager-879740",
-    "posted_at": null,
-    "locations": [
-      "United States"
-    ],
-    "primary_location": "United States",
-    "remote": true,
-    "salary_status": "Disclosed",
-    "salary_min": 133900,
-    "salary_max": 200900,
-    "salary_currency": null,
-    "salary_period": null,
-    "sap_focus": "SAP mentioned",
-    "role_family": "Data / Analytics",
-    "seniority": "Lead / Manager",
-    "modules": [
-      "Unspecified SAP"
-    ],
-    "skills": [
-      "English"
-    ],
-    "description_excerpt": "Position Summary: The Senior Clinical Data Manager is responsible and manages all aspects of the clinical trial data management process from study start up to post database lock for assigned projects. Standard Operating Procedures / Work Instructions (SOPs/WIs); regulatory directives; study specific plans and guidelines will be followed. This position will also oversee and/or perform database development and testing.",
-    "match_terms": [
-      "SAP"
-    ]
-  },
-  {
     "id": "8f19139ade442a88",
     "source": "remotefirst",
     "title": "Senior Clinical Data Manager",
@@ -14211,6 +14355,80 @@
     "description_excerpt": "We’re expanding across Mexico, Brazil, Argentina, Colombia, Chile , and Peru , and we’re looking for an experienced Clinical Data Manager to help build the foundation of our growing LATAM Data Management team, ensuring the delivery of high-quality clinical data that drives successful clinical trials and accelerates innovative therapies to patients. Position Summary: The Senior Clinical Data Manager/Principal Clinical",
     "match_terms": [
       "SAP"
+    ]
+  },
+  {
+    "id": "351f9e1dbac1682b",
+    "source": "remotefirst",
+    "title": "IT Project Manager - Manufacturing (ERP/SAP)",
+    "company": "qode.world",
+    "url": "https://remotefirstjobs.com/companies/qode-world/jobs/it-project-manager-manufacturing-erpsap-895417",
+    "posted_at": null,
+    "locations": [
+      "Vietnam"
+    ],
+    "primary_location": "Vietnam",
+    "remote": true,
+    "salary_status": "Not disclosed",
+    "salary_min": null,
+    "salary_max": null,
+    "salary_currency": null,
+    "salary_period": null,
+    "sap_focus": "Core SAP delivery role",
+    "role_family": "Project / Program",
+    "seniority": "Lead / Manager",
+    "modules": [
+      "S/4HANA",
+      "FI / CO / FICO",
+      "MDG / Master Data"
+    ],
+    "skills": [
+      "S/4HANA",
+      "FICO",
+      "MDG",
+      "Agile / Scrum",
+      "English"
+    ],
+    "description_excerpt": "About the Role We are looking for an experienced IT Project Manager – Manufacturing & ERP Integration to lead enterprise technology projects across manufacturing and industrial sectors. You will own end-to-end project delivery, manage multiple technology vendors and system integration partners, and work directly with senior client stakeholders to drive successful ERP/SAP implementation and integration initiatives. Th",
+    "match_terms": [
+      "SAP",
+      "S/4HANA"
+    ]
+  },
+  {
+    "id": "6892e209861d7284",
+    "source": "remotefirst",
+    "title": "Senior Business Analyst - Manufacturing (SAP/ERP)",
+    "company": "qode.world",
+    "url": "https://remotefirstjobs.com/companies/qode-world/jobs/senior-business-analyst-manufacturing-saperp-895409",
+    "posted_at": null,
+    "locations": [
+      "Vietnam"
+    ],
+    "primary_location": "Vietnam",
+    "remote": true,
+    "salary_status": "Not disclosed",
+    "salary_min": null,
+    "salary_max": null,
+    "salary_currency": null,
+    "salary_period": null,
+    "sap_focus": "Core SAP delivery role",
+    "role_family": "Technical / Development",
+    "seniority": "Senior",
+    "modules": [
+      "S/4HANA",
+      "PP / QM / Manufacturing"
+    ],
+    "skills": [
+      "S/4HANA",
+      "SAP PP",
+      "Agile / Scrum",
+      "English"
+    ],
+    "description_excerpt": "Location : Hybrid in HCM, Vietnam About us CoderPush is an AI-native company specializing in AI, cloud, and software engineering, with a team of around 80 engineers across Ho Chi Minh City and Hanoi. As an AWS Advanced Tier Services Partner with Generative AI Competency, we work with businesses across banking, manufacturing, and other enterprise sectors to build scalable, high-quality technology solutions. We exist t",
+    "match_terms": [
+      "SAP",
+      "S/4HANA"
     ]
   },
   {
@@ -14281,45 +14499,6 @@
     "description_excerpt": "Redefine the future of live entertainment tech Welcome to vivenu, the global leader in event ticketing tech and one of the world’s fastest-growing live entertainment tech firms. We are transforming event ticketing for global leaders like the Grammys, the Golden Globes, Stanford University and the Hockenheimring turning what was once a simple transaction into a strategic business advantage. Backed by over $65 million ",
     "match_terms": [
       "SAP"
-    ]
-  },
-  {
-    "id": "814462f8140a3069",
-    "source": "remoteok",
-    "title": "Associate Distinguished Engineer - SAP Architect (S/4HANA Transformations)",
-    "company": "Nagarro",
-    "url": "https://remoteOK.com/remote-jobs/remote-associate-distinguished-engineer-sap-architect-s-4hana-transformations-nagarro-1138616",
-    "posted_at": "2026-12-05T11:20:04+00:00",
-    "locations": [
-      "Canada Only"
-    ],
-    "primary_location": "Canada Only",
-    "remote": true,
-    "salary_status": "Not disclosed",
-    "salary_min": null,
-    "salary_max": null,
-    "salary_currency": null,
-    "salary_period": null,
-    "sap_focus": "Core SAP delivery role",
-    "role_family": "Architecture",
-    "seniority": "Junior",
-    "modules": [
-      "S/4HANA",
-      "BTP / Integration",
-      "HANA / Data"
-    ],
-    "skills": [
-      "S/4HANA",
-      "SAP BTP",
-      "Datasphere",
-      "English",
-      "German"
-    ],
-    "description_excerpt": "Company Description We are a Digital Product Engineering company that is scaling in a big way! We build products, services, and experiences that inspire, excite, and delight. We work on a scale across all devices and digital mediums, and our people exist everywhere in the world (18000 plus experts across 40 countries, to be exact). Our work culture is dynamic and non-hierarchical. We are looking for great new colleag",
-    "match_terms": [
-      "SAP",
-      "S/4HANA",
-      "BTP"
     ]
   },
   {
