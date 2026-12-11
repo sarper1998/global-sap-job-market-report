@@ -1,23 +1,23 @@
 {
-  "generated_at": "2026-12-10T07:26:08",
-  "snapshot_date": "2026-12-10",
+  "generated_at": "2026-12-11T07:16:59",
+  "snapshot_date": "2026-12-11",
   "mode": "daily_delta",
   "linkedin": {
     "status": "completed",
-    "jobs_before": 508331,
-    "jobs_after": 510326,
-    "net_new_jobs": 1995,
-    "jobs_seen_in_snapshot": 2463,
-    "new_jobs_in_snapshot": 1995,
-    "summary_generated_at": "2026-12-10T07:15:14"
+    "jobs_before": 510326,
+    "jobs_after": 514706,
+    "net_new_jobs": 4380,
+    "jobs_seen_in_snapshot": 5313,
+    "new_jobs_in_snapshot": 4380,
+    "summary_generated_at": "2026-12-11T07:07:54"
   },
   "company_careers": {
     "status": "completed",
-    "jobs_before": 4984,
-    "jobs_after": 4996,
-    "net_new_jobs": 12,
-    "jobs_seen_in_snapshot": 992,
-    "new_jobs_in_snapshot": 12,
-    "summary_generated_at": "2026-12-10T07:24:59"
+    "jobs_before": 4996,
+    "jobs_after": 5019,
+    "net_new_jobs": 23,
+    "jobs_seen_in_snapshot": 988,
+    "new_jobs_in_snapshot": 23,
+    "summary_generated_at": "2026-12-11T07:16:44"
   }
 }
