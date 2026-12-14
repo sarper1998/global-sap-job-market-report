@@ -1,5 +1,34 @@
 [
   {
+    "id": "eec529505bec6bfd",
+    "source": "jobicy",
+    "title": "Manufacturing Operations Manager- Modular Data Centers",
+    "company": "Armada",
+    "url": "https://jobicy.com/jobs/168817-manufacturing-operations-manager-modular-data-centers",
+    "posted_at": "2026-12-13T12:08:52+00:00",
+    "locations": [
+      "Ireland"
+    ],
+    "primary_location": "Ireland",
+    "remote": true,
+    "salary_status": "Disclosed",
+    "salary_min": 79680,
+    "salary_max": 99600,
+    "salary_currency": "EUR",
+    "salary_period": "annual",
+    "sap_focus": "SAP mentioned",
+    "role_family": "Technical / Development",
+    "seniority": "Lead / Manager",
+    "modules": [
+      "Unspecified SAP"
+    ],
+    "skills": [],
+    "description_excerpt": "About Armada Armada is the Sovereign AI Infrastructure company. AI is the fastest-moving technology in human history, yet it still runs on a centralized infrastructure model built for a different era: a few massive campuses that take years to build and are rented from providers, networks and jurisdictions you don't control. The Armada Sovereign AI Grid closes that gap with the full stack for sovereign intelligence, d",
+    "match_terms": [
+      "SAP"
+    ]
+  },
+  {
     "id": "1c4ef1d5191fd485",
     "source": "jobicy",
     "title": "Integrations Consultant - Americas",
@@ -61,6 +90,37 @@
     "match_terms": [
       "SAP",
       "Hybris / Commerce Cloud"
+    ]
+  },
+  {
+    "id": "fdcbd6c906b97563",
+    "source": "jobicy",
+    "title": "Senior Consultant",
+    "company": "Enable",
+    "url": "https://jobicy.com/jobs/161600-senior-consultant",
+    "posted_at": "2026-12-13T03:31:00+00:00",
+    "locations": [
+      "Canada"
+    ],
+    "primary_location": "Canada",
+    "remote": true,
+    "salary_status": "Not disclosed",
+    "salary_min": null,
+    "salary_max": null,
+    "salary_currency": null,
+    "salary_period": null,
+    "sap_focus": "SAP mentioned",
+    "role_family": "Data / Analytics",
+    "seniority": "Senior",
+    "modules": [
+      "Unspecified SAP"
+    ],
+    "skills": [
+      "English"
+    ],
+    "description_excerpt": "Managing pricing and rebates shouldn’t be a hassle. Enable ’s intelligent platform is built for the speed of today’s market, eliminating disconnects between pricing strategy and rebate execution. We help companies to increase profitability and simplify the complex with accurate, AI-powered insights, real-time performance monitoring, agreement optimization, and simplified rebate management. After securing $291M in Ser",
+    "match_terms": [
+      "SAP"
     ]
   },
   {
@@ -165,6 +225,35 @@
       "English",
       "German"
     ],
+    "description_excerpt": "MaintainX is a leading mobile-first work execution platform for industrial and frontline teams. More than 15,000 customers , including McDonalds, Michaels, Cintas, Redimix, and U.S. LBM, use MaintainX to cut unplanned downtime and run better operations, across 16 million managed assets and 92 million completed work orders. In August 2026 MaintainX became part of Autodesk, joining Autodesk Operations Solutions , the o",
+    "match_terms": [
+      "SAP"
+    ]
+  },
+  {
+    "id": "5e73f53fe00e0291",
+    "source": "jobicy",
+    "title": "Manager, Integration Delivery - Professional Services",
+    "company": "MaintainX",
+    "url": "https://jobicy.com/jobs/161556-manager-integration-delivery-professional-services",
+    "posted_at": "2026-12-13T03:29:58+00:00",
+    "locations": [
+      "United States"
+    ],
+    "primary_location": "United States",
+    "remote": true,
+    "salary_status": "Disclosed",
+    "salary_min": 100000,
+    "salary_max": 162000,
+    "salary_currency": "USD",
+    "salary_period": "annual",
+    "sap_focus": "SAP mentioned",
+    "role_family": "Technical / Development",
+    "seniority": "Lead / Manager",
+    "modules": [
+      "Unspecified SAP"
+    ],
+    "skills": [],
     "description_excerpt": "MaintainX is a leading mobile-first work execution platform for industrial and frontline teams. More than 15,000 customers , including McDonalds, Michaels, Cintas, Redimix, and U.S. LBM, use MaintainX to cut unplanned downtime and run better operations, across 16 million managed assets and 92 million completed work orders. In August 2026 MaintainX became part of Autodesk, joining Autodesk Operations Solutions , the o",
     "match_terms": [
       "SAP"
@@ -599,6 +688,38 @@
     "description_excerpt": "Security operations no longer scale through manual work. Anvilogic is the Agentic SecOps platform: onboard, search, detect, and investigate, on the stack a team already has. Our AI agents do the work, with human approval gates built in, across SIEMs and security data lakes like Snowflake and Databricks. Nothing gets ripped out. Founded by security practitioners and data scientists, Anvilogic is backed by top-tier inv",
     "match_terms": [
       "SAP"
+    ]
+  },
+  {
+    "id": "b41251f458efb59d",
+    "source": "remotefirst",
+    "title": "Enterprise Account Executive - US",
+    "company": "AppZen",
+    "url": "https://remotefirstjobs.com/companies/appzen/jobs/enterprise-account-executive-us-898795",
+    "posted_at": null,
+    "locations": [
+      "United States"
+    ],
+    "primary_location": "United States",
+    "remote": true,
+    "salary_status": "Disclosed",
+    "salary_min": 130000,
+    "salary_max": 150000,
+    "salary_currency": null,
+    "salary_period": null,
+    "sap_focus": "SAP module/technical requirement",
+    "role_family": "Data / Analytics",
+    "seniority": "Mid / Unspecified",
+    "modules": [
+      "MM / Procurement"
+    ],
+    "skills": [
+      "Ariba"
+    ],
+    "description_excerpt": "AppZen is the leader in autonomous spend-to-pay software. Its patented artificial intelligence accurately and efficiently processes information from thousands of data sources so that organizations can better understand enterprise spend at scale to make smarter business decisions. It seamlessly integrates with existing accounts payable, expense, and card workflows to read, understand, and make real-time decisions base",
+    "match_terms": [
+      "SAP",
+      "Ariba"
     ]
   },
   {
@@ -1777,37 +1898,6 @@
     ]
   },
   {
-    "id": "afea26d5ff4ef5fe",
-    "source": "remotefirst",
-    "title": "Mulesoft Architect",
-    "company": "CapTech",
-    "url": "https://remotefirstjobs.com/companies/captech/jobs/mulesoft-architect-886523",
-    "posted_at": null,
-    "locations": [
-      "United States"
-    ],
-    "primary_location": "United States",
-    "remote": true,
-    "salary_status": "Disclosed",
-    "salary_min": 140000,
-    "salary_max": 200000,
-    "salary_currency": null,
-    "salary_period": null,
-    "sap_focus": "SAP mentioned",
-    "role_family": "Architecture",
-    "seniority": "Mid / Unspecified",
-    "modules": [
-      "Unspecified SAP"
-    ],
-    "skills": [
-      "Agile / Scrum"
-    ],
-    "description_excerpt": "Company Description CapTech is an award-winning consulting firm that collaborates with clients to achieve what’s possible through the power of technology. At CapTech, we’re passionate about the work we do and the results we achieve for our clients. From the outset, our founders shared a collective passion to create a consultancy centered on strong relationships that would stand the test of time. Today we work alongsi",
-    "match_terms": [
-      "SAP"
-    ]
-  },
-  {
     "id": "09d34691cbb84b2c",
     "source": "remotefirst",
     "title": "Applied AI Value Architect",
@@ -1958,6 +2048,37 @@
     ],
     "skills": [],
     "description_excerpt": "At Centorrino Technologies (CT), we’re more than just tech—we’re a community that goes beyond expectations. We’ve been recognised as a Great Place to Work in 2025 and Top 5 Inspiring Workplaces for 2026, with an outstanding eNPS score of 68. And we’re not stopping there. We are seeking an experienced Senior Systems Analyst for a contract opportunity based in Brisbane, Perth, Canberra or Melbourne . This is an initial",
+    "match_terms": [
+      "SAP"
+    ]
+  },
+  {
+    "id": "8f042cf827a83502",
+    "source": "remotefirst",
+    "title": "Senior Customs Manager",
+    "company": "Charlotte Tilbury Beauty",
+    "url": "https://remotefirstjobs.com/companies/charlotte-tilbury-beauty/jobs/senior-customs-manager-898501",
+    "posted_at": null,
+    "locations": [
+      "United Kingdom"
+    ],
+    "primary_location": "United Kingdom",
+    "remote": true,
+    "salary_status": "Not disclosed",
+    "salary_min": null,
+    "salary_max": null,
+    "salary_currency": null,
+    "salary_period": null,
+    "sap_focus": "SAP module/technical requirement",
+    "role_family": "Data / Analytics",
+    "seniority": "Lead / Manager",
+    "modules": [
+      "TM / GTS / Supply Chain"
+    ],
+    "skills": [
+      "English"
+    ],
+    "description_excerpt": "Charlotte Tilbury Beauty Founded in 2013 by world‑renowned makeup artist and beauty entrepreneur Charlotte Tilbury CBE, Charlotte Tilbury Beauty has transformed the global beauty industry with one mission: to empower everyone, everywhere to look and feel like the most confident version of themselves. With our easy‑to‑use, easy‑to‑choose, easy‑to‑gift icons, we’ve become one of the most talked‑about beauty brands on t",
     "match_terms": [
       "SAP"
     ]
@@ -4641,35 +4762,6 @@
     ],
     "skills": [],
     "description_excerpt": "We’re transforming the grocery industry At Instacart, we invite the world to share love through food because we believe everyone should have access to the food they love and more time to enjoy it together. Where others see a simple need for grocery delivery, we see exciting complexity and endless opportunity to serve the varied needs of our community. We work to deliver an essential service that customers rely on to ",
-    "match_terms": [
-      "SAP"
-    ]
-  },
-  {
-    "id": "700afbd5fb650667",
-    "source": "remotefirst",
-    "title": "Group Accountant (w/m/d)",
-    "company": "Instagrid",
-    "url": "https://remotefirstjobs.com/companies/instagrid/jobs/group-accountant-wmd-876887",
-    "posted_at": null,
-    "locations": [
-      "Worldwide / Not specified"
-    ],
-    "primary_location": "Worldwide / Not specified",
-    "remote": true,
-    "salary_status": "Not disclosed",
-    "salary_min": null,
-    "salary_max": null,
-    "salary_currency": null,
-    "salary_period": null,
-    "sap_focus": "SAP mentioned",
-    "role_family": "Support / Operations",
-    "seniority": "Lead / Manager",
-    "modules": [
-      "Unspecified SAP"
-    ],
-    "skills": [],
-    "description_excerpt": "Description Bei Instagrid bist du Teil der Clean-Tech-Revolution: Du bringst reine Energie in deine Region, unterstützt professionelle Anwender beim Umstieg von Verbrennungsgeneratoren und ermöglichst ihnen eine sichere, effiziente, saubere und leise Energielösung. Deine Mission Instagrid wächst – und mit uns wächst die Komplexität unserer Finanzprozesse. Wir suchen eine vielseitige Persönlichkeit, die sowohl konzept",
     "match_terms": [
       "SAP"
     ]
@@ -8108,82 +8200,6 @@
     ]
   },
   {
-    "id": "ce4ccbfd23090e8e",
-    "source": "remotefirst",
-    "title": "SAP WM Support Consultant",
-    "company": "Nagarro",
-    "url": "https://remotefirstjobs.com/companies/nagarro/jobs/sap-wm-support-consultant-880276",
-    "posted_at": null,
-    "locations": [
-      "Poland"
-    ],
-    "primary_location": "Poland",
-    "remote": true,
-    "salary_status": "Not disclosed",
-    "salary_min": null,
-    "salary_max": null,
-    "salary_currency": null,
-    "salary_period": null,
-    "sap_focus": "Core SAP delivery role",
-    "role_family": "Technical / Development",
-    "seniority": "Mid / Unspecified",
-    "modules": [
-      "S/4HANA",
-      "MM / Procurement",
-      "EWM / WM / Logistics",
-      "TM / GTS / Supply Chain"
-    ],
-    "skills": [
-      "S/4HANA",
-      "SAP MM",
-      "SAP EWM",
-      "German"
-    ],
-    "description_excerpt": "Company Description 👋🏼 We’re Nagarro. We are a digital product engineering company that is scaling in a big way! We build products, services, and experiences that inspire, excite, and delight. We work at scale — across all devices and digital mediums, and our people exist everywhere in the world (18 000+ experts across 39 countries, to be exact). Our work culture is dynamic and non-hierarchical. We’re looking for gre",
-    "match_terms": [
-      "SAP",
-      "S/4HANA"
-    ]
-  },
-  {
-    "id": "e401398c56598dcb",
-    "source": "remotefirst",
-    "title": "SAP WM Support Consultant",
-    "company": "Nagarro",
-    "url": "https://remotefirstjobs.com/companies/nagarro/jobs/sap-wm-support-consultant-880275",
-    "posted_at": null,
-    "locations": [
-      "Hungary"
-    ],
-    "primary_location": "Hungary",
-    "remote": true,
-    "salary_status": "Not disclosed",
-    "salary_min": null,
-    "salary_max": null,
-    "salary_currency": null,
-    "salary_period": null,
-    "sap_focus": "Core SAP delivery role",
-    "role_family": "Technical / Development",
-    "seniority": "Mid / Unspecified",
-    "modules": [
-      "S/4HANA",
-      "MM / Procurement",
-      "EWM / WM / Logistics",
-      "TM / GTS / Supply Chain"
-    ],
-    "skills": [
-      "S/4HANA",
-      "SAP MM",
-      "SAP EWM",
-      "German"
-    ],
-    "description_excerpt": "Company Description 👋🏼 We’re Nagarro. We are a digital product engineering company that is scaling in a big way! We build products, services, and experiences that inspire, excite, and delight. We work at scale — across all devices and digital mediums, and our people exist everywhere in the world (18 000+ experts across 39 countries, to be exact). Our work culture is dynamic and non-hierarchical. We’re looking for gre",
-    "match_terms": [
-      "SAP",
-      "S/4HANA"
-    ]
-  },
-  {
     "id": "49eb7a99ea60c9ae",
     "source": "remotefirst",
     "title": "Senior Development Manager - Application Management Services (m/w/d)",
@@ -11457,37 +11473,6 @@
     ]
   },
   {
-    "id": "f7f70781264b5ae1",
-    "source": "remotefirst",
-    "title": "Business Controller - OPEX",
-    "company": "Salomon",
-    "url": "https://remotefirstjobs.com/companies/salomon/jobs/business-controller-opex-889082",
-    "posted_at": null,
-    "locations": [
-      "United States"
-    ],
-    "primary_location": "United States",
-    "remote": true,
-    "salary_status": "Not disclosed",
-    "salary_min": null,
-    "salary_max": null,
-    "salary_currency": null,
-    "salary_period": null,
-    "sap_focus": "SAP module/technical requirement",
-    "role_family": "Data / Analytics",
-    "seniority": "Mid / Unspecified",
-    "modules": [
-      "FI / CO / FICO"
-    ],
-    "skills": [
-      "FICO"
-    ],
-    "description_excerpt": "Company Description Amer Sports is a sporting goods company with internationally recognized brands including Salomon, Arc’teryx, Peak Performance, Atomic and Wilson. “The Mountain Sport Company”, Salomon was born in 1947 in the heart of the French Alps and the birthplace of modern alpinism. Salomon’s commitment to innovative design and passion for mountain sports created a vast range of revolutionary new concepts in ",
-    "match_terms": [
-      "SAP"
-    ]
-  },
-  {
     "id": "e583a5c7dd28343a",
     "source": "remotefirst",
     "title": "IT Solution Architect",
@@ -12331,53 +12316,6 @@
     ]
   },
   {
-    "id": "91951019294ba247",
-    "source": "remotefirst",
-    "title": "Database Administrator - SAP HANA / SAP Basis",
-    "company": "TWO95 International, Inc",
-    "url": "https://remotefirstjobs.com/companies/two95-international-inc/jobs/database-administrator-sap-hana-sap-basis-847754",
-    "posted_at": null,
-    "locations": [
-      "United States"
-    ],
-    "primary_location": "United States",
-    "remote": true,
-    "salary_status": "Not disclosed",
-    "salary_min": null,
-    "salary_max": null,
-    "salary_currency": null,
-    "salary_period": null,
-    "sap_focus": "Core SAP delivery role",
-    "role_family": "Basis / Security",
-    "seniority": "Senior",
-    "modules": [
-      "S/4HANA",
-      "ABAP / Development",
-      "BTP / Integration",
-      "Basis / Security",
-      "HANA / Data",
-      "HCM / SuccessFactors"
-    ],
-    "skills": [
-      "ABAP",
-      "S/4HANA",
-      "SAP HANA",
-      "SAP BTP",
-      "SAP Analytics Cloud",
-      "GRC / Security"
-    ],
-    "description_excerpt": "Title: Database Administrator - SAP HANA / SAP Basis Location: Remote Work Type: 1+ Year Contract Rate: $Open /hr. Job Description: · Prefer 10+ years of experience supporting SAP HANA, SAP S/4HANA, SAP Basis, and cloud-connected SAP applications in enterprise environments. · Provide operational support for highly available SAP S/4HANA and SAP HANA landscapes, including system administration, monitoring, maintenance,",
-    "match_terms": [
-      "SAP",
-      "S/4HANA",
-      "ABAP",
-      "BTP",
-      "HANA",
-      "SAP Analytics Cloud",
-      "SAP Basis"
-    ]
-  },
-  {
     "id": "2bf6d631f8d28d6a",
     "source": "remotefirst",
     "title": "Integration Developer - SAP & Informatica MDM | Remote(India) | Contract",
@@ -12799,39 +12737,6 @@
     "match_terms": [
       "SAP",
       "S/4HANA"
-    ]
-  },
-  {
-    "id": "7b954fd42a1d76ea",
-    "source": "remotefirst",
-    "title": "Staff Identity and Access Management Engineer",
-    "company": "Tanium",
-    "url": "https://remotefirstjobs.com/companies/tanium/jobs/staff-identity-and-access-management-engineer-856292",
-    "posted_at": null,
-    "locations": [
-      "United States"
-    ],
-    "primary_location": "United States",
-    "remote": true,
-    "salary_status": "Disclosed",
-    "salary_min": 180000,
-    "salary_max": 230000,
-    "salary_currency": null,
-    "salary_period": null,
-    "sap_focus": "SAP module/technical requirement",
-    "role_family": "Basis / Security",
-    "seniority": "Lead / Manager",
-    "modules": [
-      "Basis / Security",
-      "HCM / SuccessFactors"
-    ],
-    "skills": [
-      "SuccessFactors",
-      "GRC / Security"
-    ],
-    "description_excerpt": "The Basics We’re looking for a Staff IAM engineer to design, implement, and manage identity and access management (IAM) and identity governance (IGA) solutions across Tanium’s corporate infrastructure. You’ll evaluate new IAM/IGA technologies, partner with cross-functional teams on strategy, and keep our identity ecosystem secure, compliant, and efficient. This position follows the Company’s hybrid schedule which cur",
-    "match_terms": [
-      "SuccessFactors"
     ]
   },
   {
