@@ -29,35 +29,35 @@
     ]
   },
   {
-    "id": "1c4ef1d5191fd485",
+    "id": "f006fc22335bb305",
     "source": "jobicy",
-    "title": "Integrations Consultant - Americas",
-    "company": "Ashby",
-    "url": "https://jobicy.com/jobs/159556-integrations-consultant-americas",
-    "posted_at": "2026-12-08T03:05:13+00:00",
+    "title": "Customer Support Coach – Integrations",
+    "company": "Cloudbeds",
+    "url": "https://jobicy.com/jobs/161946-customer-support-coach-integrations",
+    "posted_at": "2026-12-14T03:23:00+00:00",
     "locations": [
-      "United States"
+      "Thailand"
     ],
-    "primary_location": "United States",
+    "primary_location": "Thailand",
     "remote": true,
-    "salary_status": "Disclosed",
-    "salary_min": 189750,
-    "salary_max": 224000,
-    "salary_currency": "USD",
-    "salary_period": "annual",
+    "salary_status": "Not disclosed",
+    "salary_min": null,
+    "salary_max": null,
+    "salary_currency": null,
+    "salary_period": null,
     "sap_focus": "SAP module/technical requirement",
-    "role_family": "Technical / Development",
-    "seniority": "Lead / Manager",
+    "role_family": "Basis / Security",
+    "seniority": "Senior",
     "modules": [
-      "HCM / SuccessFactors"
+      "Basis / Security"
     ],
     "skills": [
-      "SuccessFactors"
+      "GRC / Security",
+      "English"
     ],
-    "description_excerpt": "Hi! I'm John, Ashby 's Head of Professional Services. One of my favorite aspects of Ashby is our operating principle of Continuous Improvement . Coupled with our principle of caring deeply about our customers, we often find ourselves wondering ‘what is a better way to accomplish this’. That’s why I am thrilled to be hiring our next Integrations Consultant! As the third member of our Integrations Consulting team (with",
+    "description_excerpt": "What Makes Cloudbeds Unique At Cloudbeds , we're not just building software, we're transforming hospitality. Our platform powers hotels across 150 countries, processing billions in bookings annually. From boutique properties to large hotel groups, we help hoteliers transform operations and uplevel their commercial strategy through a unified platform that integrates with hundreds of partners. And we do it with a compl",
     "match_terms": [
-      "SAP",
-      "SuccessFactors"
+      "SAP"
     ]
   },
   {
@@ -90,6 +90,38 @@
     "match_terms": [
       "SAP",
       "Hybris / Commerce Cloud"
+    ]
+  },
+  {
+    "id": "bbcbcf7548b60d41",
+    "source": "jobicy",
+    "title": "Coupa Technical Integration Consultant",
+    "company": "CrossCountry Consulting",
+    "url": "https://jobicy.com/jobs/161788-coupa-technical-integration-consultant",
+    "posted_at": "2026-12-14T03:21:42+00:00",
+    "locations": [
+      "Philippines"
+    ],
+    "primary_location": "Philippines",
+    "remote": true,
+    "salary_status": "Not disclosed",
+    "salary_min": null,
+    "salary_max": null,
+    "salary_currency": null,
+    "salary_period": null,
+    "sap_focus": "SAP module/technical requirement",
+    "role_family": "Technical / Development",
+    "seniority": "Mid / Unspecified",
+    "modules": [
+      "MM / Procurement"
+    ],
+    "skills": [
+      "Ariba"
+    ],
+    "description_excerpt": "By joining our rapidly growing Coupa practice you will serve as a trusted partner to our clients. You’ll bring your first-hand experience, unique perspectives, and functional and technical knowledge to deliver tailored integrated solutions that help our clients solve today's challenges and set the foundation for future success. With support from experienced leaders and a dedicated coach, you will join a collaborative",
+    "match_terms": [
+      "SAP",
+      "Ariba"
     ]
   },
   {
@@ -257,38 +289,6 @@
     "description_excerpt": "MaintainX is a leading mobile-first work execution platform for industrial and frontline teams. More than 15,000 customers , including McDonalds, Michaels, Cintas, Redimix, and U.S. LBM, use MaintainX to cut unplanned downtime and run better operations, across 16 million managed assets and 92 million completed work orders. In August 2026 MaintainX became part of Autodesk, joining Autodesk Operations Solutions , the o",
     "match_terms": [
       "SAP"
-    ]
-  },
-  {
-    "id": "79feccb6bd6eb701",
-    "source": "jobicy",
-    "title": "Technical Consultant, Mid-Market",
-    "company": "Ramp",
-    "url": "https://jobicy.com/jobs/152517-technical-consultant-mid-market",
-    "posted_at": "2026-12-07T04:01:26+00:00",
-    "locations": [
-      "United States"
-    ],
-    "primary_location": "United States",
-    "remote": true,
-    "salary_status": "Disclosed",
-    "salary_min": 168000,
-    "salary_max": 231000,
-    "salary_currency": "USD",
-    "salary_period": "annual",
-    "sap_focus": "SAP module/technical requirement",
-    "role_family": "Technical / Development",
-    "seniority": "Mid / Unspecified",
-    "modules": [
-      "S/4HANA"
-    ],
-    "skills": [
-      "S/4HANA"
-    ],
-    "description_excerpt": "About Ramp Ramp is building the smart infrastructure for finance teams, embedded in the transaction flow of every dollar a business spends. We automate how over $200B in annualized spend flows in and out of 70,000+ companies: authorizing payments, flagging risk, categorizing spend, and closing books. The problems are high-stakes, data-dense, and unforgiving. We hire people with high agency and high urgency. We look f",
-    "match_terms": [
-      "SAP",
-      "S/4HANA"
     ]
   },
   {
@@ -4039,6 +4039,64 @@
     ],
     "skills": [],
     "description_excerpt": "About MISUMI Americas MISUMI Americas, a division of MISUMI Group, is a leading provider of standard, configurable, and custom manufacturing solutions. By integrating a vast catalog of components with a world-class digital manufacturing platform, MISUMI Americas empowers engineers and procurement teams to accelerate innovation across the entire product lifecycle. With operations in the San Francisco Bay Area and Chic",
+    "match_terms": [
+      "SAP"
+    ]
+  },
+  {
+    "id": "cec3e96d2fe79ae9",
+    "source": "remotefirst",
+    "title": "Finance Associate (Accounting)",
+    "company": "First Circle",
+    "url": "https://remotefirstjobs.com/companies/first-circle/jobs/finance-associate-accounting-899199",
+    "posted_at": null,
+    "locations": [
+      "Philippines"
+    ],
+    "primary_location": "Philippines",
+    "remote": true,
+    "salary_status": "Disclosed",
+    "salary_min": 624,
+    "salary_max": 655,
+    "salary_currency": null,
+    "salary_period": null,
+    "sap_focus": "SAP mentioned",
+    "role_family": "Functional Consulting",
+    "seniority": "Junior",
+    "modules": [
+      "Unspecified SAP"
+    ],
+    "skills": [],
+    "description_excerpt": "First Circle is one of the fastest-growing FinTech companies in the country , providing financial services to under-served SMEs. We’ve already transformed access to credit for thousands of businesses, and now we’re building a full-stack neobank offering multi-currency bank accounts, payments, FX, corporate credit cards, and payroll. As we enter this next phase of growth, we’re hiring exceptional talent with a track r",
+    "match_terms": [
+      "SAP"
+    ]
+  },
+  {
+    "id": "f83d0be3d4a67ac8",
+    "source": "remotefirst",
+    "title": "Finance Associate (Tax Compliance and Payroll)",
+    "company": "First Circle",
+    "url": "https://remotefirstjobs.com/companies/first-circle/jobs/finance-associate-tax-compliance-and-payroll-899218",
+    "posted_at": null,
+    "locations": [
+      "Philippines"
+    ],
+    "primary_location": "Philippines",
+    "remote": true,
+    "salary_status": "Disclosed",
+    "salary_min": 702,
+    "salary_max": 733,
+    "salary_currency": null,
+    "salary_period": null,
+    "sap_focus": "SAP mentioned",
+    "role_family": "Functional Consulting",
+    "seniority": "Junior",
+    "modules": [
+      "Unspecified SAP"
+    ],
+    "skills": [],
+    "description_excerpt": "First Circle is one of the fastest-growing FinTech companies in the country , providing financial services to under-served SMEs. We’ve already transformed access to credit for thousands of businesses, and now we’re building a full-stack neobank offering multi-currency bank accounts, payments, FX, corporate credit cards, and payroll. As we enter this next phase of growth, we’re hiring exceptional talent with a track r",
     "match_terms": [
       "SAP"
     ]
@@ -10075,6 +10133,37 @@
     ]
   },
   {
+    "id": "c022e187e42b1f43",
+    "source": "remotefirst",
+    "title": "Enterprise Account Director",
+    "company": "PackageX",
+    "url": "https://remotefirstjobs.com/companies/packagex/jobs/enterprise-account-director-899204",
+    "posted_at": null,
+    "locations": [
+      "United States"
+    ],
+    "primary_location": "United States",
+    "remote": true,
+    "salary_status": "Disclosed",
+    "salary_min": 150000,
+    "salary_max": 150000,
+    "salary_currency": null,
+    "salary_period": null,
+    "sap_focus": "SAP module/technical requirement",
+    "role_family": "Technical / Development",
+    "seniority": "Lead / Manager",
+    "modules": [
+      "ABAP / Development"
+    ],
+    "skills": [
+      "RAP / CAP"
+    ],
+    "description_excerpt": "About PackageX PackageX is the execution layer for physical operations. Our workflows, powered by Vision AI, guide the work, verify it was done right, and capture the evidence across manufacturing, distribution and warehousing, physical retail, data centers, and healthcare. Today, 200+ enterprises use PackageX across 1,500+ facilities. Ground truth at every touch. The role You’ll own our existing book of enterprise a",
+    "match_terms": [
+      "SAP"
+    ]
+  },
+  {
     "id": "3ebf865f484f5967",
     "source": "remotefirst",
     "title": "AI Architect",
@@ -13565,6 +13654,37 @@
     ],
     "skills": [],
     "description_excerpt": "Reporting to the Manager, Commercial Operations, the Senior Sales Operations Analyst owns the planning, incentive and analytics work that keeps Twist’s commercial team running. That means setting territories and quotas, reporting on incentive programs, and delivering the analysis and dashboards that shape commercial strategy and tell the team where to act. The role also covers core sales operations, from keeping Sale",
+    "match_terms": [
+      "SAP"
+    ]
+  },
+  {
+    "id": "992db72ef6ee80f7",
+    "source": "remotefirst",
+    "title": "SAP Authorized Trainer - United States & Canada",
+    "company": "Udacity",
+    "url": "https://remotefirstjobs.com/companies/udacity/jobs/sap-authorized-trainer-united-states-canada-898986",
+    "posted_at": null,
+    "locations": [
+      "Canada"
+    ],
+    "primary_location": "Canada",
+    "remote": true,
+    "salary_status": "Not disclosed",
+    "salary_min": null,
+    "salary_max": null,
+    "salary_currency": null,
+    "salary_period": null,
+    "sap_focus": "SAP-titled role",
+    "role_family": "Basis / Security",
+    "seniority": "Mid / Unspecified",
+    "modules": [
+      "Basis / Security"
+    ],
+    "skills": [
+      "GRC / Security"
+    ],
+    "description_excerpt": "About Us Udacity is now an Accenture company, and exciting things are happening! 🚀 We are on a mission of forging futures in tech through radical talent transformation in digital technologies. We offer a unique and immersive online learning platform, powering corporate technical training in fields such as Artificial Intelligence, Machine Learning, Data Science, Autonomous Systems, Cloud Computing and more. Our rapidl",
     "match_terms": [
       "SAP"
     ]
