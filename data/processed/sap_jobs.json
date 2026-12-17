@@ -182,6 +182,37 @@
     ]
   },
   {
+    "id": "6cc755099a0657c5",
+    "source": "jobicy",
+    "title": "Functional Consultant (Finance Systems / ERP Implementation)",
+    "company": "Launchpad Technologies",
+    "url": "https://jobicy.com/jobs/162404-functional-consultant-finance-systems-erp-implementation-3",
+    "posted_at": "2026-12-16T02:58:35+00:00",
+    "locations": [
+      "Latin America"
+    ],
+    "primary_location": "Latin America",
+    "remote": true,
+    "salary_status": "Disclosed",
+    "salary_min": 3800,
+    "salary_max": 4200,
+    "salary_currency": "USD",
+    "salary_period": "annual",
+    "sap_focus": "SAP mentioned",
+    "role_family": "Functional Consulting",
+    "seniority": "Lead / Manager",
+    "modules": [
+      "Unspecified SAP"
+    ],
+    "skills": [
+      "English"
+    ],
+    "description_excerpt": "Who We Are Launchpad Technologies Inc. is a global technology partner connecting top talent with high-impact projects across North America and beyond. We specialize in Staff Augmentation and product development, helping companies scale with agility while empowering professionals to grow in meaningful, remote-first environments. About the Role Launchpad Technologies is looking for an experienced Senior Functional Cons",
+    "match_terms": [
+      "SAP"
+    ]
+  },
+  {
     "id": "fdea98c62a399802",
     "source": "jobicy",
     "title": "SAP Data & Analytics Developer",
@@ -315,6 +346,47 @@
     "description_excerpt": "MaintainX is a leading mobile-first work execution platform for industrial and frontline teams. More than 15,000 customers , including McDonalds, Michaels, Cintas, Redimix, and U.S. LBM, use MaintainX to cut unplanned downtime and run better operations, across 16 million managed assets and 92 million completed work orders. In August 2026 MaintainX became part of Autodesk, joining Autodesk Operations Solutions , the o",
     "match_terms": [
       "SAP"
+    ]
+  },
+  {
+    "id": "7db3a7aae317909d",
+    "source": "jobicy",
+    "title": "Technical Solutions Consultant (x/f/m)",
+    "company": "Pigment",
+    "url": "https://jobicy.com/jobs/169454-technical-solutions-consultant-x-f-m",
+    "posted_at": "2026-12-16T10:44:47+00:00",
+    "locations": [
+      "Germany"
+    ],
+    "primary_location": "Germany",
+    "remote": true,
+    "salary_status": "Not disclosed",
+    "salary_min": null,
+    "salary_max": null,
+    "salary_currency": null,
+    "salary_period": null,
+    "sap_focus": "SAP module/technical requirement",
+    "role_family": "Basis / Security",
+    "seniority": "Mid / Unspecified",
+    "modules": [
+      "S/4HANA",
+      "BTP / Integration",
+      "Basis / Security",
+      "HANA / Data"
+    ],
+    "skills": [
+      "S/4HANA",
+      "CPI / Integration Suite",
+      "SAP Analytics Cloud",
+      "GRC / Security",
+      "English",
+      "German"
+    ],
+    "description_excerpt": "Join Pigment : The AI Platform Redefining Business Planning Pigment is the AI-powered business planning and performance management platform built for agility and scale. We connect people, data, and processes in one intuitive platform, with AI agents that work alongside every team, from Finance to HR, to build, adapt, and align strategic plans in real time. Founded in 2019, Pigment is one of the fastest-growing SaaS c",
+    "match_terms": [
+      "SAP",
+      "S/4HANA",
+      "SAP Analytics Cloud"
     ]
   },
   {
@@ -602,6 +674,35 @@
     "match_terms": [
       "SAP",
       "S/4HANA"
+    ]
+  },
+  {
+    "id": "2706b002e4ee50ac",
+    "source": "remotefirst",
+    "title": "Manager, Financial Reporting",
+    "company": "AbbVie",
+    "url": "https://remotefirstjobs.com/companies/abbvie/jobs/manager-financial-reporting-899840",
+    "posted_at": null,
+    "locations": [
+      "United States"
+    ],
+    "primary_location": "United States",
+    "remote": true,
+    "salary_status": "Not disclosed",
+    "salary_min": null,
+    "salary_max": null,
+    "salary_currency": null,
+    "salary_period": null,
+    "sap_focus": "SAP mentioned",
+    "role_family": "Functional Consulting",
+    "seniority": "Lead / Manager",
+    "modules": [
+      "Unspecified SAP"
+    ],
+    "skills": [],
+    "description_excerpt": "Company Description About AbbVie AbbVie’s mission is to discover and deliver innovative medicines and solutions that solve serious health issues today and address the medical challenges of tomorrow. We strive to have a remarkable impact on people’s lives across several key therapeutic areas including immunology, oncology and neuroscience - and products and services in our Allergan Aesthetics portfolio. For more infor",
+    "match_terms": [
+      "SAP"
     ]
   },
   {
@@ -1093,6 +1194,35 @@
     ]
   },
   {
+    "id": "9bb1841cad7c6ecf",
+    "source": "remotefirst",
+    "title": "SOFTWARE INTEGRATION MANAGER",
+    "company": "Avature",
+    "url": "https://remotefirstjobs.com/companies/avature/jobs/software-integration-manager-899898",
+    "posted_at": null,
+    "locations": [
+      "United States"
+    ],
+    "primary_location": "United States",
+    "remote": true,
+    "salary_status": "Disclosed",
+    "salary_min": 110000,
+    "salary_max": 135000,
+    "salary_currency": null,
+    "salary_period": null,
+    "sap_focus": "SAP mentioned",
+    "role_family": "Technical / Development",
+    "seniority": "Lead / Manager",
+    "modules": [
+      "Unspecified SAP"
+    ],
+    "skills": [],
+    "description_excerpt": "Company Description #WeRackTheWorld The warehouse of the future contains high-density, high-precision racking with automated pallet shuttles (like our atlas 1D) instead of wide aisles that forklifts need to pass through. Our customers benefit from much better utilization of their warehouses (up to 70% more pallet storage than traditional rack!), maximized vertical space, improved accuracy in pallet selection, and min",
+    "match_terms": [
+      "SAP"
+    ]
+  },
+  {
     "id": "91d7e670c411a68a",
     "source": "remotefirst",
     "title": "Senior Inventory Accountant",
@@ -1312,11 +1442,44 @@
     ]
   },
   {
-    "id": "f9bb5a841e821b77",
+    "id": "56dfefec0e8fb52f",
+    "source": "remotefirst",
+    "title": "Extracurricular Internship | Learning Services – Course Administration & Event Management (f/m/div.)",
+    "company": "Bosch",
+    "url": "https://remotefirstjobs.com/companies/bosch/jobs/extracurricular-internship-learning-services-course-administration-event-management-fmdiv-899965",
+    "posted_at": null,
+    "locations": [
+      "Portugal"
+    ],
+    "primary_location": "Portugal",
+    "remote": true,
+    "salary_status": "Not disclosed",
+    "salary_min": null,
+    "salary_max": null,
+    "salary_currency": null,
+    "salary_period": null,
+    "sap_focus": "SAP module/technical requirement",
+    "role_family": "Data / Analytics",
+    "seniority": "Entry / Intern",
+    "modules": [
+      "HCM / SuccessFactors"
+    ],
+    "skills": [
+      "SuccessFactors",
+      "English"
+    ],
+    "description_excerpt": "Company Description The Bosch group has more than 400 000 employees around the world, present in 60 countries, and we are proud to impact people’s lives and to work towards a more sustainable future. Bosch Service Solutions in Lisbon develops and offers Customer Experience, Mobility, and Monitoring solutions for its clients, and plays a prominent role in providing Engineering and Software Development services in the ",
+    "match_terms": [
+      "SAP",
+      "SuccessFactors"
+    ]
+  },
+  {
+    "id": "734289ebdf43a491",
     "source": "remotefirst",
     "title": "HR Operations Specialist in Organizational Management",
     "company": "Bosch",
-    "url": "https://remotefirstjobs.com/companies/bosch/jobs/hr-operations-specialist-in-organizational-management-898032",
+    "url": "https://remotefirstjobs.com/companies/bosch/jobs/hr-operations-specialist-in-organizational-management-899932",
     "posted_at": null,
     "locations": [
       "Hungary"
@@ -1346,36 +1509,191 @@
     ]
   },
   {
-    "id": "fdd190049e1ffeca",
+    "id": "4e2b59482bc8259c",
     "source": "remotefirst",
-    "title": "JUNIOR TO MID-LEVEL - EDI DEVELOPER ANALYST - 36483",
+    "title": "Junior Managers Program (Trainee) - Start your Leadership Journey in Controlling",
     "company": "Bosch",
-    "url": "https://remotefirstjobs.com/companies/bosch/jobs/junior-to-midlevel-edi-developer-analyst-36483-896440",
+    "url": "https://remotefirstjobs.com/companies/bosch/jobs/junior-managers-program-trainee-start-your-leadership-journey-in-controlling-899947",
     "posted_at": null,
     "locations": [
-      "Brazil"
+      "Germany"
     ],
-    "primary_location": "Brazil",
+    "primary_location": "Germany",
     "remote": true,
     "salary_status": "Not disclosed",
     "salary_min": null,
     "salary_max": null,
     "salary_currency": null,
     "salary_period": null,
-    "sap_focus": "SAP module/technical requirement",
-    "role_family": "Technical / Development",
-    "seniority": "Junior",
+    "sap_focus": "SAP mentioned",
+    "role_family": "Data / Analytics",
+    "seniority": "Entry / Intern",
     "modules": [
-      "BTP / Integration"
+      "Unspecified SAP"
     ],
     "skills": [
-      "IDoc",
-      "English"
+      "Agile / Scrum",
+      "English",
+      "German"
     ],
-    "description_excerpt": "Descrição da empresa Na Bosch, moldamos o futuro por meio das inovações tecnológicas de alta qualidade e de serviços que despertam entusiasmo e melhoram a vida das pessoas. Temos uma promessa sólida para nossos colaboradores: crescemos juntos, gostamos do nosso trabalho e inspiramos uns aos outros. Junte-se a nós e sinta a diferença. Descrição do emprego Develop and maintain translation maps using Axway Business Obje",
+    "description_excerpt": "Company Description Do you want to turn your ideas into useful and meaningful technologies? Whether in Mobility Solutions, Consumer Goods, Industrial Technology or Energy and Building Technology - with us you will improve the quality of life for people all over the world. Welcome to Bosch. Robert Bosch GmbH is looking forward to your application! Job Description Ready to steer Bosch’s performance? We are looking for ",
     "match_terms": [
-      "SAP",
-      "IDoc"
+      "SAP"
+    ]
+  },
+  {
+    "id": "c16436e01bdf3ebe",
+    "source": "remotefirst",
+    "title": "Junior Managers Program (Trainee) - Start your Leadership Journey in Information Technology",
+    "company": "Bosch",
+    "url": "https://remotefirstjobs.com/companies/bosch/jobs/junior-managers-program-trainee-start-your-leadership-journey-in-information-technology-899939",
+    "posted_at": null,
+    "locations": [
+      "Germany"
+    ],
+    "primary_location": "Germany",
+    "remote": true,
+    "salary_status": "Not disclosed",
+    "salary_min": null,
+    "salary_max": null,
+    "salary_currency": null,
+    "salary_period": null,
+    "sap_focus": "SAP mentioned",
+    "role_family": "Data / Analytics",
+    "seniority": "Entry / Intern",
+    "modules": [
+      "Unspecified SAP"
+    ],
+    "skills": [
+      "Agile / Scrum",
+      "English",
+      "German"
+    ],
+    "description_excerpt": "Company Description Do you want to turn your ideas into useful and meaningful technologies? Whether in Mobility Solutions, Consumer Goods, Industrial Technology or Energy and Building Technology - with us you will improve the quality of life for people all over the world. Welcome to Bosch. Robert Bosch GmbH is looking forward to your application! Job Description Ready to change the IT world? We are looking for tech-p",
+    "match_terms": [
+      "SAP"
+    ]
+  },
+  {
+    "id": "81138c700817e864",
+    "source": "remotefirst",
+    "title": "Junior Managers Program (Trainee) - Start your Leadership Journey in Sales Industrial Technology",
+    "company": "Bosch",
+    "url": "https://remotefirstjobs.com/companies/bosch/jobs/junior-managers-program-trainee-start-your-leadership-journey-in-sales-industrial-technology-899937",
+    "posted_at": null,
+    "locations": [
+      "Germany"
+    ],
+    "primary_location": "Germany",
+    "remote": true,
+    "salary_status": "Not disclosed",
+    "salary_min": null,
+    "salary_max": null,
+    "salary_currency": null,
+    "salary_period": null,
+    "sap_focus": "SAP mentioned",
+    "role_family": "Data / Analytics",
+    "seniority": "Entry / Intern",
+    "modules": [
+      "Unspecified SAP"
+    ],
+    "skills": [
+      "Agile / Scrum",
+      "English",
+      "German"
+    ],
+    "description_excerpt": "Company Description Do you want to transform your ideas into useful and meaningful technologies? Whether in the field of Mobility Solutions, Consumer Goods, Industrial Technology, or Energy and Building Technology - with us, you improve the quality of life for people all over the world. Welcome to Bosch. Robert Bosch GmbH is looking forward to your application! Job Description Ready to shape the business world of Ind",
+    "match_terms": [
+      "SAP"
+    ]
+  },
+  {
+    "id": "6be93c2ab81940c7",
+    "source": "remotefirst",
+    "title": "Junior Managers Program (Trainee) - Starte deine Leadership Journey im Bereich Controlling",
+    "company": "Bosch",
+    "url": "https://remotefirstjobs.com/companies/bosch/jobs/junior-managers-program-trainee-starte-deine-leadership-journey-im-bereich-controlling-899953",
+    "posted_at": null,
+    "locations": [
+      "Germany"
+    ],
+    "primary_location": "Germany",
+    "remote": true,
+    "salary_status": "Not disclosed",
+    "salary_min": null,
+    "salary_max": null,
+    "salary_currency": null,
+    "salary_period": null,
+    "sap_focus": "SAP mentioned",
+    "role_family": "Data / Analytics",
+    "seniority": "Entry / Intern",
+    "modules": [
+      "Unspecified SAP"
+    ],
+    "skills": [],
+    "description_excerpt": "Unternehmensbeschreibung Möchtest du deine Ideen in nutzbringende und sinnvolle Technologien verwandeln? Ob im Bereich Mobility Solutions, Consumer Goods, Industrial Technology oder Energy and Building Technology – mit uns verbesserst du die Lebensqualität der Menschen auf der ganzen Welt. Willkommen bei Bosch. Die Robert Bosch GmbH freut sich auf deine Bewerbung! Stellenbeschreibung Bereit, die Performance von Bosch",
+    "match_terms": [
+      "SAP"
+    ]
+  },
+  {
+    "id": "b82224fc6077b192",
+    "source": "remotefirst",
+    "title": "Junior Managers Program (Trainee) - Starte deine Leadership Journey im Bereich IT",
+    "company": "Bosch",
+    "url": "https://remotefirstjobs.com/companies/bosch/jobs/junior-managers-program-trainee-starte-deine-leadership-journey-im-bereich-it-899944",
+    "posted_at": null,
+    "locations": [
+      "Germany"
+    ],
+    "primary_location": "Germany",
+    "remote": true,
+    "salary_status": "Not disclosed",
+    "salary_min": null,
+    "salary_max": null,
+    "salary_currency": null,
+    "salary_period": null,
+    "sap_focus": "SAP mentioned",
+    "role_family": "Data / Analytics",
+    "seniority": "Entry / Intern",
+    "modules": [
+      "Unspecified SAP"
+    ],
+    "skills": [
+      "Agile / Scrum"
+    ],
+    "description_excerpt": "Unternehmensbeschreibung Möchtest du deine Ideen in nutzbringende und sinnvolle Technologien verwandeln? Ob im Bereich Mobility Solutions, Consumer Goods, Industrial Technology oder Energy and Building Technology – mit uns verbesserst du die Lebensqualität der Menschen auf der ganzen Welt. Willkommen bei Bosch. Die Robert Bosch GmbH freut sich auf deine Bewerbung! Stellenbeschreibung Bereit, die IT-Welt zu verändern?",
+    "match_terms": [
+      "SAP"
+    ]
+  },
+  {
+    "id": "182c85240c5bb4fc",
+    "source": "remotefirst",
+    "title": "Junior Managers Program (Trainee) - Starte deine Leadership Journey im Bereich Sales Industrial Technology",
+    "company": "Bosch",
+    "url": "https://remotefirstjobs.com/companies/bosch/jobs/junior-managers-program-trainee-starte-deine-leadership-journey-im-bereich-sales-industrial-technology-899952",
+    "posted_at": null,
+    "locations": [
+      "Germany"
+    ],
+    "primary_location": "Germany",
+    "remote": true,
+    "salary_status": "Not disclosed",
+    "salary_min": null,
+    "salary_max": null,
+    "salary_currency": null,
+    "salary_period": null,
+    "sap_focus": "SAP mentioned",
+    "role_family": "Data / Analytics",
+    "seniority": "Entry / Intern",
+    "modules": [
+      "Unspecified SAP"
+    ],
+    "skills": [],
+    "description_excerpt": "Unternehmensbeschreibung Möchtest du deine Ideen in nutzbringende und sinnvolle Technologien verwandeln? Ob im Bereich Mobility Solutions, Consumer Goods, Industrial Technology oder Energy and Building Technology – mit uns verbesserst du die Lebensqualität der Menschen auf der ganzen Welt. Willkommen bei Bosch. Die Robert Bosch GmbH freut sich auf deine Bewerbung! Stellenbeschreibung Bereit, die Welt der Industrial T",
+    "match_terms": [
+      "SAP"
     ]
   },
   {
@@ -1411,11 +1729,11 @@
     ]
   },
   {
-    "id": "1f43b8d4e6bed5e5",
+    "id": "8049613801a3cc2b",
     "source": "remotefirst",
-    "title": "MID-LEVEL EDI B2B OPERATIONS ANALYST - 36484",
+    "title": "MID-LEVEL IT SOLUTIONS MANAGEMENT ANALYST - 36983",
     "company": "Bosch",
-    "url": "https://remotefirstjobs.com/companies/bosch/jobs/midlevel-edi-b2b-operations-analyst-36484-896438",
+    "url": "https://remotefirstjobs.com/companies/bosch/jobs/midlevel-it-solutions-management-analyst-36983-899957",
     "posted_at": null,
     "locations": [
       "Brazil"
@@ -1427,55 +1745,19 @@
     "salary_max": null,
     "salary_currency": null,
     "salary_period": null,
-    "sap_focus": "SAP module/technical requirement",
-    "role_family": "Technical / Development",
-    "seniority": "Lead / Manager",
-    "modules": [
-      "BTP / Integration"
-    ],
-    "skills": [
-      "IDoc",
-      "English",
-      "German"
-    ],
-    "description_excerpt": "Descrição da empresa Na Bosch, moldamos o futuro por meio das inovações tecnológicas de alta qualidade e de serviços que despertam entusiasmo e melhoram a vida das pessoas. Temos uma promessa sólida para nossos colaboradores: crescemos juntos, gostamos do nosso trabalho e inspiramos uns aos outros. Junte-se a nós e sinta a diferença. Descrição do emprego - Responsible for ensuring the stability, availability, and rel",
-    "match_terms": [
-      "SAP",
-      "IDoc"
-    ]
-  },
-  {
-    "id": "e8f2b76736091fc3",
-    "source": "remotefirst",
-    "title": "MID-LEVEL EDI B2B SUPPORT ANALYST 36481 / 36482",
-    "company": "Bosch",
-    "url": "https://remotefirstjobs.com/companies/bosch/jobs/midlevel-edi-b2b-support-analyst-36481-36482-896448",
-    "posted_at": null,
-    "locations": [
-      "Brazil"
-    ],
-    "primary_location": "Brazil",
-    "remote": true,
-    "salary_status": "Not disclosed",
-    "salary_min": null,
-    "salary_max": null,
-    "salary_currency": null,
-    "salary_period": null,
-    "sap_focus": "SAP module/technical requirement",
-    "role_family": "Technical / Development",
+    "sap_focus": "SAP mentioned",
+    "role_family": "Functional Consulting",
     "seniority": "Mid / Unspecified",
     "modules": [
-      "BTP / Integration"
+      "Unspecified SAP"
     ],
     "skills": [
-      "IDoc",
-      "English",
-      "German"
+      "Agile / Scrum",
+      "English"
     ],
-    "description_excerpt": "Descrição da empresa Na Bosch, moldamos o futuro por meio das inovações tecnológicas de alta qualidade e de serviços que despertam entusiasmo e melhoram a vida das pessoas. Temos uma promessa sólida para nossos colaboradores: crescemos juntos, gostamos do nosso trabalho e inspiramos uns aos outros. Junte-se a nós e sinta a diferença. Descrição do emprego - Provide technical expertise and consulting support for Electr",
+    "description_excerpt": "Descrição da empresa Na Bosch, moldamos o futuro por meio das inovações tecnológicas de alta qualidade e de serviços que despertam entusiasmo e melhoram a vida das pessoas. Temos uma promessa sólida para nossos colaboradores: crescemos juntos, gostamos do nosso trabalho e inspiramos uns aos outros. Junte-se a nós e sinta a diferença. Descrição do emprego The Mid-Level IT Solutions Management Analyst will support the ",
     "match_terms": [
-      "SAP",
-      "IDoc"
+      "SAP"
     ]
   },
   {
@@ -1518,44 +1800,105 @@
     ]
   },
   {
-    "id": "c7c7576db2fa2106",
+    "id": "d458ebeb822d9c42",
     "source": "remotefirst",
-    "title": "SENIOR SAP SD ANALYST (PROJECTS & ROLLOUTS) - 36505",
+    "title": "Mobility Aftermarket Workshop Sales Smart Start",
     "company": "Bosch",
-    "url": "https://remotefirstjobs.com/companies/bosch/jobs/senior-sap-sd-analyst-projects-rollouts-36505-896431",
+    "url": "https://remotefirstjobs.com/companies/bosch/jobs/mobility-aftermarket-workshop-sales-smart-start-899934",
     "posted_at": null,
     "locations": [
-      "Brazil"
+      "Turkey"
     ],
-    "primary_location": "Brazil",
+    "primary_location": "Turkey",
     "remote": true,
     "salary_status": "Not disclosed",
     "salary_min": null,
     "salary_max": null,
     "salary_currency": null,
     "salary_period": null,
-    "sap_focus": "Core SAP delivery role",
-    "role_family": "Technical / Development",
-    "seniority": "Senior",
+    "sap_focus": "SAP module/technical requirement",
+    "role_family": "Basis / Security",
+    "seniority": "Entry / Intern",
     "modules": [
-      "S/4HANA",
-      "ABAP / Development",
-      "BTP / Integration",
-      "SD / Sales"
+      "Basis / Security",
+      "FI / CO / FICO"
     ],
     "skills": [
-      "ABAP",
-      "S/4HANA",
-      "IDoc",
-      "SAP SD",
+      "FICO",
+      "GRC / Security",
       "English"
     ],
-    "description_excerpt": "Descrição da empresa Na Bosch, moldamos o futuro por meio das inovações tecnológicas de alta qualidade e de serviços que despertam entusiasmo e melhoram a vida das pessoas. Temos uma promessa sólida para nossos colaboradores: crescemos juntos, gostamos do nosso trabalho e inspiramos uns aos outros. Junte-se a nós e sinta a diferença. Descrição do emprego - Responsible for solution design, configuration, testing, and ",
+    "description_excerpt": "Company Description Let’s turn visions into reality. At Bosch, we shape the future by inventing high-quality technologies and services that spark enthusiasm and enrich people’s lives. Our areas of activity are every bit as diverse as our outstanding Bosch teams around the world. Their creativity is the key to innovation through connected living, mobility or industry. Our promise to our associates is rock-solid: we gr",
+    "match_terms": [
+      "SAP"
+    ]
+  },
+  {
+    "id": "d0690cd05943ed03",
+    "source": "remotefirst",
+    "title": "SAP MDM Business Partner Consultant",
+    "company": "Bosch",
+    "url": "https://remotefirstjobs.com/companies/bosch/jobs/sap-mdm-business-partner-consultant-899930",
+    "posted_at": null,
+    "locations": [
+      "Romania"
+    ],
+    "primary_location": "Romania",
+    "remote": true,
+    "salary_status": "Disclosed",
+    "salary_min": 16730,
+    "salary_max": 16730,
+    "salary_currency": null,
+    "salary_period": null,
+    "sap_focus": "Core SAP delivery role",
+    "role_family": "Technical / Development",
+    "seniority": "Mid / Unspecified",
+    "modules": [
+      "S/4HANA",
+      "MDG / Master Data"
+    ],
+    "skills": [
+      "S/4HANA",
+      "MDG",
+      "English"
+    ],
+    "description_excerpt": "Company Description About Bosch Service Solutions in Timișoara Bosch Service Solutions is a leading service provider of enterprise and IT solutions. It designs and provides best-in-class services , including software-based solutions, consulting and management, AI, automation and customer experience . We’re on a mission to exceed customer expectations and continually elevate industry standards. Our colleagues contribu",
     "match_terms": [
       "SAP",
+      "S/4HANA"
+    ]
+  },
+  {
+    "id": "288f742115e13e59",
+    "source": "remotefirst",
+    "title": "SAP MDM Project Lead",
+    "company": "Bosch",
+    "url": "https://remotefirstjobs.com/companies/bosch/jobs/sap-mdm-project-lead-899927",
+    "posted_at": null,
+    "locations": [
+      "Romania"
+    ],
+    "primary_location": "Romania",
+    "remote": true,
+    "salary_status": "Disclosed",
+    "salary_min": 16730,
+    "salary_max": 16730,
+    "salary_currency": null,
+    "salary_period": null,
+    "sap_focus": "Core SAP delivery role",
+    "role_family": "Technical / Development",
+    "seniority": "Lead / Manager",
+    "modules": [
+      "S/4HANA"
+    ],
+    "skills": [
       "S/4HANA",
-      "ABAP",
-      "IDoc"
+      "English"
+    ],
+    "description_excerpt": "Company Description About Bosch Service Solutions in Timișoara Bosch Service Solutions is a leading service provider of enterprise and IT solutions. It designs and provides best-in-class services , including software-based solutions, consulting and management, AI, automation and customer experience . We’re on a mission to exceed customer expectations and continually elevate industry standards. Our colleagues contribu",
+    "match_terms": [
+      "SAP",
+      "S/4HANA"
     ]
   },
   {
@@ -1592,56 +1935,6 @@
     "match_terms": [
       "SAP",
       "S/4HANA"
-    ]
-  },
-  {
-    "id": "e07ed6700dce18c4",
-    "source": "remotefirst",
-    "title": "VAGA AFIRMATIVA PARA PESSOAS COM DEFICIÊNCIA - PCD - SR SAP BTP FULL-STACK DEVELOPER – BACKEND & FRONTEND - 36656",
-    "company": "Bosch",
-    "url": "https://remotefirstjobs.com/companies/bosch/jobs/vaga-afirmativa-para-pessoas-com-deficincia-pcd-sr-sap-btp-fullstack-developer-backend-frontend-36656-896443",
-    "posted_at": null,
-    "locations": [
-      "Brazil"
-    ],
-    "primary_location": "Brazil",
-    "remote": true,
-    "salary_status": "Not disclosed",
-    "salary_min": null,
-    "salary_max": null,
-    "salary_currency": null,
-    "salary_period": null,
-    "sap_focus": "Core SAP delivery role",
-    "role_family": "Basis / Security",
-    "seniority": "Senior",
-    "modules": [
-      "S/4HANA",
-      "ABAP / Development",
-      "BTP / Integration",
-      "Fiori / UI5",
-      "Basis / Security",
-      "HCM / SuccessFactors"
-    ],
-    "skills": [
-      "S/4HANA",
-      "SAP BTP",
-      "SAP Fiori",
-      "SAPUI5 / UI5",
-      "CPI / Integration Suite",
-      "OData",
-      "RAP / CAP",
-      "SuccessFactors",
-      "GRC / Security",
-      "English"
-    ],
-    "description_excerpt": "Descrição da empresa Na Bosch, moldamos o futuro por meio das inovações tecnológicas de alta qualidade e de serviços que despertam entusiasmo e melhoram a vida das pessoas. Temos uma promessa sólida para nossos colaboradores: crescemos juntos, gostamos do nosso trabalho e inspiramos uns aos outros. Junte-se a nós e sinta a diferença. Descrição do emprego We are looking for an experienced SAP BTP Full-Stack Developer ",
-    "match_terms": [
-      "SAP",
-      "S/4HANA",
-      "SuccessFactors",
-      "Fiori",
-      "UI5",
-      "BTP"
     ]
   },
   {
@@ -2051,67 +2344,6 @@
       "English"
     ],
     "description_excerpt": "Celonis is the trusted platform to industrialize Enterprise AI. At our core is the Celonis Context Model — which combines process data, business knowledge, and intelligence into a living digital twin of the enterprise that AI can actually understand, turning AI’s operational blind spots into operational clarity. World’s leading companies trust Celonis and its global ecosystem of partners to make their AI agents, peop",
-    "match_terms": [
-      "SAP"
-    ]
-  },
-  {
-    "id": "7e17d2e058e1ccd9",
-    "source": "remotefirst",
-    "title": "Senior Business Analyst",
-    "company": "Centorrino Technologies",
-    "url": "https://remotefirstjobs.com/companies/centorrino-technologies/jobs/senior-business-analyst-894176",
-    "posted_at": null,
-    "locations": [
-      "Australia"
-    ],
-    "primary_location": "Australia",
-    "remote": true,
-    "salary_status": "Not disclosed",
-    "salary_min": null,
-    "salary_max": null,
-    "salary_currency": null,
-    "salary_period": null,
-    "sap_focus": "SAP module/technical requirement",
-    "role_family": "Technical / Development",
-    "seniority": "Senior",
-    "modules": [
-      "HCM / SuccessFactors"
-    ],
-    "skills": [
-      "SuccessFactors"
-    ],
-    "description_excerpt": "At Centorrino Technologies (CT), we’re more than just tech—we’re a community that goes beyond expectations. We’ve been recognised as a Great Place to Work in 2025 and Top 5 Inspiring Workplaces for 2026, with an outstanding eNPS score of 68. And we’re not stopping there. We are seeking an experienced Senior Business Analyst to support a major time, attendance and payroll systems analysis and design initiative. This i",
-    "match_terms": [
-      "SAP",
-      "SuccessFactors"
-    ]
-  },
-  {
-    "id": "4c6045be208b8c4d",
-    "source": "remotefirst",
-    "title": "Senior Systems Analyst",
-    "company": "Centorrino Technologies",
-    "url": "https://remotefirstjobs.com/companies/centorrino-technologies/jobs/senior-systems-analyst-892344",
-    "posted_at": null,
-    "locations": [
-      "Australia"
-    ],
-    "primary_location": "Australia",
-    "remote": true,
-    "salary_status": "Not disclosed",
-    "salary_min": null,
-    "salary_max": null,
-    "salary_currency": null,
-    "salary_period": null,
-    "sap_focus": "SAP mentioned",
-    "role_family": "Data / Analytics",
-    "seniority": "Senior",
-    "modules": [
-      "Unspecified SAP"
-    ],
-    "skills": [],
-    "description_excerpt": "At Centorrino Technologies (CT), we’re more than just tech—we’re a community that goes beyond expectations. We’ve been recognised as a Great Place to Work in 2025 and Top 5 Inspiring Workplaces for 2026, with an outstanding eNPS score of 68. And we’re not stopping there. We are seeking an experienced Senior Systems Analyst for a contract opportunity based in Brisbane, Perth, Canberra or Melbourne . This is an initial",
     "match_terms": [
       "SAP"
     ]
@@ -3524,6 +3756,38 @@
     ]
   },
   {
+    "id": "fd282a66cc5f9db5",
+    "source": "remotefirst",
+    "title": "Junior Regional IT Support Analyst",
+    "company": "Doka",
+    "url": "https://remotefirstjobs.com/companies/doka/jobs/junior-regional-it-support-analyst-899764",
+    "posted_at": null,
+    "locations": [
+      "United States"
+    ],
+    "primary_location": "United States",
+    "remote": true,
+    "salary_status": "Disclosed",
+    "salary_min": 75000,
+    "salary_max": 90000,
+    "salary_currency": null,
+    "salary_period": null,
+    "sap_focus": "SAP mentioned",
+    "role_family": "Data / Analytics",
+    "seniority": "Junior",
+    "modules": [
+      "Unspecified SAP"
+    ],
+    "skills": [
+      "Concur"
+    ],
+    "description_excerpt": "Company Description Doka USA is proud to be Certified™ by Great Place to Work®! We are committed to fostering a supportive work environment where all of our team members can thrive. As one of the world’s leading companies for developing, manufacturing, and distributing formwork solutions for the construction sector, Doka employs more than 9,000 people in over 50 countries and is part of the family-owned Umdasch Group",
+    "match_terms": [
+      "SAP",
+      "Concur"
+    ]
+  },
+  {
     "id": "c1bf7995b7eaac18",
     "source": "remotefirst",
     "title": "MDM Specialist (m/f/d) - Focus Source-to-Pay (S2P)",
@@ -3656,6 +3920,36 @@
     ],
     "skills": [],
     "description_excerpt": "About Dozuki Dozuki empowers the frontline workforce with the expert knowledge, skills, and support they need to perform work safely, and to controlled standards. We enable manufacturing companies to connect their processes, their people, and their platforms to drive frontline digital transformation. About the Role Dozuki delivers immediate, high-value operational impact from day one. In this role, you build on that ",
+    "match_terms": [
+      "SAP"
+    ]
+  },
+  {
+    "id": "6da3dfddb185cc37",
+    "source": "remotefirst",
+    "title": "AI Solutions Manager - Customer Experience",
+    "company": "Dremio",
+    "url": "https://remotefirstjobs.com/companies/dremio/jobs/ai-solutions-manager-customer-experience-899834",
+    "posted_at": null,
+    "locations": [
+      "Portugal",
+      "United Kingdom"
+    ],
+    "primary_location": "Portugal",
+    "remote": true,
+    "salary_status": "Not disclosed",
+    "salary_min": null,
+    "salary_max": null,
+    "salary_currency": null,
+    "salary_period": null,
+    "sap_focus": "SAP mentioned",
+    "role_family": "Data / Analytics",
+    "seniority": "Lead / Manager",
+    "modules": [
+      "Unspecified SAP"
+    ],
+    "skills": [],
+    "description_excerpt": "Be Part of Building the Future Dremio is the unified lakehouse platform for self-service analytics and AI, serving hundreds of global enterprises, including Maersk, Amazon, Regeneron, NetApp, and S&P Global. Customers rely on Dremio for cloud, hybrid, and on-prem lakehouses to power their data mesh, data warehouse migration, data virtualization, and unified data access use cases. Based on open source technologies, in",
     "match_terms": [
       "SAP"
     ]
@@ -5480,6 +5774,44 @@
     ]
   },
   {
+    "id": "07876d69efc094ad",
+    "source": "remotefirst",
+    "title": "Analyst (m/f/d) EDI and Inventory",
+    "company": "Kao EMEA & Americas",
+    "url": "https://remotefirstjobs.com/companies/kao-corporation/jobs/analyst-mfd-edi-and-inventory-900021",
+    "posted_at": null,
+    "locations": [
+      "Germany"
+    ],
+    "primary_location": "Germany",
+    "remote": true,
+    "salary_status": "Disclosed",
+    "salary_min": 51759,
+    "salary_max": 79233,
+    "salary_currency": null,
+    "salary_period": null,
+    "sap_focus": "SAP module/technical requirement",
+    "role_family": "Basis / Security",
+    "seniority": "Mid / Unspecified",
+    "modules": [
+      "BTP / Integration",
+      "Basis / Security",
+      "MM / Procurement",
+      "EWM / WM / Logistics"
+    ],
+    "skills": [
+      "IDoc",
+      "GRC / Security",
+      "English",
+      "German"
+    ],
+    "description_excerpt": "We are Kao , listed as one of the world’s most ethical companies for the last 20 years. Our EMEA brand portfolio spans across three sectors; Consumer Care ( John Frieda, Guhl, Bondi Sands, Bioré, Jergens, Curél), Professional Hair ( Goldwell, Oribe, KMS Hair, Kerasilk ), and Molton Brown. Our corporate philosophy, The Kao Way, guides us in everything we do – acting with integrity, courageously driving innovation, and",
+    "match_terms": [
+      "SAP",
+      "IDoc"
+    ]
+  },
+  {
     "id": "9f4d9b19808d04a4",
     "source": "remotefirst",
     "title": "Financial Analyst",
@@ -5641,6 +5973,35 @@
     ]
   },
   {
+    "id": "4642a01e94235fa2",
+    "source": "remotefirst",
+    "title": "Director, Indirect Tax",
+    "company": "Lyft",
+    "url": "https://remotefirstjobs.com/companies/lyft/jobs/director-indirect-tax-899568",
+    "posted_at": null,
+    "locations": [
+      "United States"
+    ],
+    "primary_location": "United States",
+    "remote": true,
+    "salary_status": "Disclosed",
+    "salary_min": 192000,
+    "salary_max": 240000,
+    "salary_currency": null,
+    "salary_period": null,
+    "sap_focus": "SAP mentioned",
+    "role_family": "Data / Analytics",
+    "seniority": "Lead / Manager",
+    "modules": [
+      "Unspecified SAP"
+    ],
+    "skills": [],
+    "description_excerpt": "At Lyft, our purpose is to serve and connect. We aim to achieve this by cultivating a work environment where all team members belong and have the opportunity to thrive. Lyft is looking for a Director of Indirect Tax to own the strategy, compliance, and operations for all non-income taxes across our global business. You’ll lead a team responsible for sales and use tax, VAT/GST/JCT, transportation and per-ride fees, an",
+    "match_terms": [
+      "SAP"
+    ]
+  },
+  {
     "id": "306eff37521b9fa4",
     "source": "remotefirst",
     "title": "Field Trainer, AV Repair Operations",
@@ -5727,6 +6088,42 @@
     "description_excerpt": "About M&S Consulting M&S Consulting is an enterprise technology and business systems integrator that has delivered ERP, cloud and custom platform programs since 2002. With 250+ consultants and headquarters in Morgantown, WV, we pair small-business agility with large-business capability. Our Independent Verification & Validation (IV&V) practice gives clients an objective read on quality and risk across multi-vendor pr",
     "match_terms": [
       "SAP"
+    ]
+  },
+  {
+    "id": "b931e66a362348b6",
+    "source": "remotefirst",
+    "title": "Sales Engineer - SAP Solutions | EMEA (FIN/SWE/NOR/GER/UK)",
+    "company": "M-Files",
+    "url": "https://remotefirstjobs.com/companies/m-files/jobs/sales-engineer-sap-solutions-emea-finswenorgeruk-899673",
+    "posted_at": null,
+    "locations": [
+      "Finland"
+    ],
+    "primary_location": "Finland",
+    "remote": true,
+    "salary_status": "Not disclosed",
+    "salary_min": null,
+    "salary_max": null,
+    "salary_currency": null,
+    "salary_period": null,
+    "sap_focus": "Core SAP delivery role",
+    "role_family": "Technical / Development",
+    "seniority": "Senior",
+    "modules": [
+      "S/4HANA",
+      "BTP / Integration"
+    ],
+    "skills": [
+      "S/4HANA",
+      "SAP BTP",
+      "English"
+    ],
+    "description_excerpt": "Who We Are M-Files is redefining how work gets done. Our context-first document management system offers purpose-built business use cases—spanning universal and industry-specific workflows—to enable secure collaboration, automate processes, and ensure governance. Unlike traditional systems, M-Files organizes content around the context of your business, connecting documents to related people, projects, and transaction",
+    "match_terms": [
+      "SAP",
+      "S/4HANA",
+      "BTP"
     ]
   },
   {
@@ -6190,68 +6587,6 @@
       "SuccessFactors"
     ],
     "description_excerpt": "As a Compensation Analyst, you will help deliver MongoDB’s global compensation programs and core processes, including merit, bonus, market benchmarking, and pay structures. You will work closely with the Compensation team and partners across HR, Recruiting, Finance, and HRIS to coordinate end-to-end execution, maintain reliable compensation data, and improve the systems and processes that support our work. You will a",
-    "match_terms": [
-      "SuccessFactors"
-    ]
-  },
-  {
-    "id": "b20d0f22d24d5d10",
-    "source": "remotefirst",
-    "title": "Senior Associate, HR Shared Services",
-    "company": "MongoDB",
-    "url": "https://remotefirstjobs.com/companies/mongodb/jobs/senior-associate-hr-shared-services-850931",
-    "posted_at": null,
-    "locations": [
-      "India"
-    ],
-    "primary_location": "India",
-    "remote": true,
-    "salary_status": "Not disclosed",
-    "salary_min": null,
-    "salary_max": null,
-    "salary_currency": null,
-    "salary_period": null,
-    "sap_focus": "SAP module/technical requirement",
-    "role_family": "Data / Analytics",
-    "seniority": "Junior",
-    "modules": [
-      "HCM / SuccessFactors"
-    ],
-    "skills": [
-      "SuccessFactors"
-    ],
-    "description_excerpt": "The HR Shared Services Compensation operations senior associate combines analytical rigour with a service-orientated mindset. They will be comfortable working in the details of HR systems and cases while also understanding the broader impact of compensation data and decisions on employees, managers, payroll, reporting, and business operations. We are looking to speak to candidates who are based in Gurugram for our hy",
-    "match_terms": [
-      "SuccessFactors"
-    ]
-  },
-  {
-    "id": "506e83fac51736ef",
-    "source": "remotefirst",
-    "title": "Senior Payroll Specialist LATAM",
-    "company": "MongoDB",
-    "url": "https://remotefirstjobs.com/companies/mongodb/jobs/senior-payroll-specialist-latam-861856",
-    "posted_at": null,
-    "locations": [
-      "Ireland"
-    ],
-    "primary_location": "Ireland",
-    "remote": true,
-    "salary_status": "Not disclosed",
-    "salary_min": null,
-    "salary_max": null,
-    "salary_currency": null,
-    "salary_period": null,
-    "sap_focus": "SAP module/technical requirement",
-    "role_family": "Data / Analytics",
-    "seniority": "Lead / Manager",
-    "modules": [
-      "HCM / SuccessFactors"
-    ],
-    "skills": [
-      "SuccessFactors"
-    ],
-    "description_excerpt": "We are looking for a Senior Payroll Specialist to serve as a subject matter expert on our Global Payroll team, with ownership of payroll operations across LATAM (Brazil and Mexico). Reporting to the Senior Payroll Manager, this role partners closely with HR, Finance, and external vendors to ensure accurate, compliant, and timely payroll delivery. We are looking to speak to candidates who are based in Cork for our hyb",
     "match_terms": [
       "SuccessFactors"
     ]
@@ -8427,11 +8762,11 @@
     ]
   },
   {
-    "id": "49eb7a99ea60c9ae",
+    "id": "46b5bf079a4dd8fd",
     "source": "remotefirst",
     "title": "Senior Development Manager - Application Management Services (m/w/d)",
     "company": "Nagarro",
-    "url": "https://remotefirstjobs.com/companies/nagarro/jobs/senior-development-manager-application-management-services-mwd-882899",
+    "url": "https://remotefirstjobs.com/companies/nagarro/jobs/senior-development-manager-application-management-services-mwd-899860",
     "posted_at": null,
     "locations": [
       "Germany"
@@ -9532,6 +9867,35 @@
     ]
   },
   {
+    "id": "305d4bce1bca6985",
+    "source": "remotefirst",
+    "title": "Service Management Office Consultant (m/w/d)",
+    "company": "Nagarro",
+    "url": "https://remotefirstjobs.com/companies/nagarro/jobs/service-management-office-consultant-mwd-899862",
+    "posted_at": null,
+    "locations": [
+      "Germany"
+    ],
+    "primary_location": "Germany",
+    "remote": true,
+    "salary_status": "Not disclosed",
+    "salary_min": null,
+    "salary_max": null,
+    "salary_currency": null,
+    "salary_period": null,
+    "sap_focus": "SAP mentioned",
+    "role_family": "Technical / Development",
+    "seniority": "Mid / Unspecified",
+    "modules": [
+      "Unspecified SAP"
+    ],
+    "skills": [],
+    "description_excerpt": "Company Description People create momentum. Technology changes the world. We engineer the intelligence that makes it possible. We’re Nagarro, a global AI-native engineering and transformation company. We build products and experiences that inspire, excite, and delight. Intelligence isn’t something we adopt. It’s something we engineer, starting with teams small enough that your ideas move, not wait. That’s where you c",
+    "match_terms": [
+      "SAP"
+    ]
+  },
+  {
     "id": "42bd8b21c11a1c2d",
     "source": "remotefirst",
     "title": "Solution Architect SAP S/4HANA Utilities / IS-U (m/f/d)",
@@ -10559,37 +10923,6 @@
     ]
   },
   {
-    "id": "d4b65279ebc4b753",
-    "source": "remotefirst",
-    "title": "QA Automation Engineer",
-    "company": "PairSoft",
-    "url": "https://remotefirstjobs.com/companies/pairsoft/jobs/qa-automation-engineer-896992",
-    "posted_at": null,
-    "locations": [
-      "Worldwide / Not specified"
-    ],
-    "primary_location": "Worldwide / Not specified",
-    "remote": true,
-    "salary_status": "Not disclosed",
-    "salary_min": null,
-    "salary_max": null,
-    "salary_currency": null,
-    "salary_period": null,
-    "sap_focus": "SAP mentioned",
-    "role_family": "Technical / Development",
-    "seniority": "Mid / Unspecified",
-    "modules": [
-      "Unspecified SAP"
-    ],
-    "skills": [
-      "English"
-    ],
-    "description_excerpt": "Job Description: Job Summary The QA Automation Engineer ensures application quality, reliability, and stability through automated testing, functional validation, API testing, database validation, defect management, and production release support. The primary technology for this role is Playwright with TypeScript/JavaScript. The resource will collaborate with Product Owners, Project Managers, Development, and QA teams",
-    "match_terms": [
-      "SAP"
-    ]
-  },
-  {
     "id": "e15a4efb8b315321",
     "source": "remotefirst",
     "title": "Senior Software Engineer (.Net Full Stack Developer)",
@@ -11283,35 +11616,6 @@
     ]
   },
   {
-    "id": "3cb9ba8ed3af4970",
-    "source": "remotefirst",
-    "title": "Sr. Financial Analyst- New York",
-    "company": "Prime Matter Labs",
-    "url": "https://remotefirstjobs.com/companies/prime-matter-labs/jobs/sr-financial-analyst-new-york-849645",
-    "posted_at": null,
-    "locations": [
-      "Worldwide / Not specified"
-    ],
-    "primary_location": "Worldwide / Not specified",
-    "remote": true,
-    "salary_status": "Disclosed",
-    "salary_min": 75000,
-    "salary_max": 95000,
-    "salary_currency": null,
-    "salary_period": null,
-    "sap_focus": "SAP mentioned",
-    "role_family": "Functional Consulting",
-    "seniority": "Senior",
-    "modules": [
-      "Unspecified SAP"
-    ],
-    "skills": [],
-    "description_excerpt": "Senior Financial Analyst Prime Matter Labs Remote / Hybrid (preferred, based in Long Island City, NY) Direct Hire WHO WE ARE: Prime Matter Labs is an established cosmetics and personal care manufacturer with over 40 years of experience formulating, compounding, and filling products for some of the most respected brands in the world. We exist to bring better products to the world by empowering our customers to bring t",
-    "match_terms": [
-      "SAP"
-    ]
-  },
-  {
     "id": "b5d3fe62c5ee4645",
     "source": "remotefirst",
     "title": "Assistant Product Manager Books & Music",
@@ -11928,38 +12232,6 @@
     ]
   },
   {
-    "id": "6aa7ffd449a69a77",
-    "source": "remotefirst",
-    "title": "Enterprise Account Executive (UKI & US)",
-    "company": "Sana Commerce",
-    "url": "https://remotefirstjobs.com/companies/sana-commerce/jobs/enterprise-account-executive-uki-us-897944",
-    "posted_at": null,
-    "locations": [
-      "United Arab Emirates"
-    ],
-    "primary_location": "United Arab Emirates",
-    "remote": true,
-    "salary_status": "Not disclosed",
-    "salary_min": null,
-    "salary_max": null,
-    "salary_currency": null,
-    "salary_period": null,
-    "sap_focus": "SAP module/technical requirement",
-    "role_family": "Data / Analytics",
-    "seniority": "Mid / Unspecified",
-    "modules": [
-      "CRM / CX / Commerce"
-    ],
-    "skills": [
-      "English"
-    ],
-    "description_excerpt": "Company Description At Sana Commerce we’re committed to an inclusive environment and recognize that our diverse workforce is one of our greatest strengths. At Sana Commerce, we simplify B2B commerce complexity, connect digital journeys, and provide intelligent guidance that helps manufacturers grow. We are a fast-moving SaaS company creating the future of connected commerce, looking for experienced professionals who ",
-    "match_terms": [
-      "SAP",
-      "Hybris / Commerce Cloud"
-    ]
-  },
-  {
     "id": "6428b752863bb3d0",
     "source": "remotefirst",
     "title": "Container Management Engineer",
@@ -12070,6 +12342,37 @@
       "EWM / WM / Logistics"
     ],
     "skills": [],
+    "description_excerpt": "Here at Scout Motors, we’re carrying forward the heritage of one of the most iconic American vehicles in history. A vehicle dating back to 1960. One that forged the path for future generations of rugged SUVs and trucks and will do so once again. But Scout is more than just a brand, it’s a legacy steeped in a culture of exploration, caretaking, and hard work. The Scout brand is all about respect. Respect for the past ",
+    "match_terms": [
+      "SAP"
+    ]
+  },
+  {
+    "id": "ae51726b0cd97e4a",
+    "source": "remotefirst",
+    "title": "Specialist, Logistics Cost Management",
+    "company": "Scout Motors Inc.",
+    "url": "https://remotefirstjobs.com/companies/scout-motors-inc/jobs/specialist-logistics-cost-management-899886",
+    "posted_at": null,
+    "locations": [
+      "United States"
+    ],
+    "primary_location": "United States",
+    "remote": true,
+    "salary_status": "Disclosed",
+    "salary_min": 95000,
+    "salary_max": 120000,
+    "salary_currency": null,
+    "salary_period": null,
+    "sap_focus": "SAP module/technical requirement",
+    "role_family": "Data / Analytics",
+    "seniority": "Mid / Unspecified",
+    "modules": [
+      "TM / GTS / Supply Chain"
+    ],
+    "skills": [
+      "SAP TM"
+    ],
     "description_excerpt": "Here at Scout Motors, we’re carrying forward the heritage of one of the most iconic American vehicles in history. A vehicle dating back to 1960. One that forged the path for future generations of rugged SUVs and trucks and will do so once again. But Scout is more than just a brand, it’s a legacy steeped in a culture of exploration, caretaking, and hard work. The Scout brand is all about respect. Respect for the past ",
     "match_terms": [
       "SAP"
@@ -12224,6 +12527,99 @@
     ],
     "skills": [],
     "description_excerpt": "Here at Scout Motors, we’re carrying forward the heritage of one of the most iconic American vehicles in history. A vehicle dating back to 1960. One that forged the path for future generations of rugged SUVs and trucks and will do so once again. But Scout is more than just a brand, it’s a legacy steeped in a culture of exploration, caretaking, and hard work. The Scout brand is all about respect. Respect for the past ",
+    "match_terms": [
+      "SAP"
+    ]
+  },
+  {
+    "id": "1a68b30881bb6449",
+    "source": "remotefirst",
+    "title": "Forward Deployed Engineer (Data & AI)",
+    "company": "Sigma Software",
+    "url": "https://remotefirstjobs.com/companies/sigma-software-group/jobs/forward-deployed-engineer-data-ai-900272",
+    "posted_at": null,
+    "locations": [
+      "Ukraine"
+    ],
+    "primary_location": "Ukraine",
+    "remote": true,
+    "salary_status": "Not disclosed",
+    "salary_min": null,
+    "salary_max": null,
+    "salary_currency": null,
+    "salary_period": null,
+    "sap_focus": "SAP mentioned",
+    "role_family": "Technical / Development",
+    "seniority": "Senior",
+    "modules": [
+      "Unspecified SAP"
+    ],
+    "skills": [
+      "English"
+    ],
+    "description_excerpt": "Company Description Are you passionate about solving real business problems with Data and AI technologies? We are looking for a Senior Forward Deployed Engineer to join our Data & AI team and work directly with enterprise Customers across multiple industries. In this role, you will combine hands-on engineering, architecture design, and customer collaboration to deliver production-grade AI solutions. You will work in ",
+    "match_terms": [
+      "SAP"
+    ]
+  },
+  {
+    "id": "d3c1875926ab95b6",
+    "source": "remotefirst",
+    "title": "Forward Deployed Engineer (Data & AI)",
+    "company": "Sigma Software",
+    "url": "https://remotefirstjobs.com/companies/sigma-software-group/jobs/forward-deployed-engineer-data-ai-900270",
+    "posted_at": null,
+    "locations": [
+      "Poland"
+    ],
+    "primary_location": "Poland",
+    "remote": true,
+    "salary_status": "Not disclosed",
+    "salary_min": null,
+    "salary_max": null,
+    "salary_currency": null,
+    "salary_period": null,
+    "sap_focus": "SAP mentioned",
+    "role_family": "Technical / Development",
+    "seniority": "Senior",
+    "modules": [
+      "Unspecified SAP"
+    ],
+    "skills": [
+      "English"
+    ],
+    "description_excerpt": "Company Description Are you passionate about solving real business problems with Data and AI technologies? We are looking for a Senior Forward Deployed Engineer to join our Data & AI team and work directly with enterprise Customers across multiple industries. In this role, you will combine hands-on engineering, architecture design, and customer collaboration to deliver production-grade AI solutions. You will work in ",
+    "match_terms": [
+      "SAP"
+    ]
+  },
+  {
+    "id": "43073e8bb7cf8376",
+    "source": "remotefirst",
+    "title": "Forward Deployed Engineer (Data & AI)",
+    "company": "Sigma Software",
+    "url": "https://remotefirstjobs.com/companies/sigma-software-group/jobs/forward-deployed-engineer-data-ai-900268",
+    "posted_at": null,
+    "locations": [
+      "Portugal"
+    ],
+    "primary_location": "Portugal",
+    "remote": true,
+    "salary_status": "Not disclosed",
+    "salary_min": null,
+    "salary_max": null,
+    "salary_currency": null,
+    "salary_period": null,
+    "sap_focus": "SAP mentioned",
+    "role_family": "Technical / Development",
+    "seniority": "Senior",
+    "modules": [
+      "Unspecified SAP"
+    ],
+    "skills": [
+      "English"
+    ],
+    "description_excerpt": "Company Description Are you passionate about solving real business problems with Data and AI technologies? We are looking for a Senior Forward Deployed Engineer to join our Data & AI team and work directly with enterprise Customers across multiple industries. In this role, you will combine hands-on engineering, architecture design, and customer collaboration to deliver production-grade AI solutions. You will work in ",
     "match_terms": [
       "SAP"
     ]
@@ -12512,70 +12908,6 @@
     ],
     "skills": [],
     "description_excerpt": "Our Story Launched in 2015, Solde Janeiro is a globally recognized, award-winning beauty brand, drawing inspiration from Brazil’s beauty rituals, warmth, and spirit. Solde Janeirodelivers a sensory experience beloved by multi-generational consumers worldwide, with clinically proven results, transformative textures, and transportive fragrances. Headquartered in New York and launched as a digitally native brand, we hav",
-    "match_terms": [
-      "SAP"
-    ]
-  },
-  {
-    "id": "1cc9c777c3958a16",
-    "source": "remotefirst",
-    "title": "Junior IT Specialist - Onsite or Hybrid in Germany",
-    "company": "Sowelo Consulting sp. z o.o.",
-    "url": "https://remotefirstjobs.com/companies/sowelo-consulting-sp-z-oo-sp-k/jobs/junior-it-specialist-onsite-or-hybrid-in-germany-862191",
-    "posted_at": null,
-    "locations": [
-      "Poland"
-    ],
-    "primary_location": "Poland",
-    "remote": true,
-    "salary_status": "Not disclosed",
-    "salary_min": null,
-    "salary_max": null,
-    "salary_currency": null,
-    "salary_period": null,
-    "sap_focus": "SAP mentioned",
-    "role_family": "Data / Analytics",
-    "seniority": "Entry / Intern",
-    "modules": [
-      "Unspecified SAP"
-    ],
-    "skills": [
-      "English",
-      "German"
-    ],
-    "description_excerpt": "Do you have hands-on experience or training in IT support, hardware troubleshooting, or desktop operating systems? Do you want to step into a dynamic role supporting end users and local infrastructure? Are you willing to relocate to Germany? Do you speak fluent German and English? If so, we would love to learn more about your background! The position is based onsite or hybrid in Germany in the Düsseldorf and Cologne ",
-    "match_terms": [
-      "SAP"
-    ]
-  },
-  {
-    "id": "d99585ea0c2de4d1",
-    "source": "remotefirst",
-    "title": "Junior IT Specialist - Onsite or Hybrid in Germany",
-    "company": "Sowelo Consulting sp. z o.o.",
-    "url": "https://remotefirstjobs.com/companies/sowelo-consulting-sp-z-oo-sp-k/jobs/junior-it-specialist-onsite-or-hybrid-in-germany-862183",
-    "posted_at": null,
-    "locations": [
-      "Germany"
-    ],
-    "primary_location": "Germany",
-    "remote": true,
-    "salary_status": "Not disclosed",
-    "salary_min": null,
-    "salary_max": null,
-    "salary_currency": null,
-    "salary_period": null,
-    "sap_focus": "SAP mentioned",
-    "role_family": "Data / Analytics",
-    "seniority": "Entry / Intern",
-    "modules": [
-      "Unspecified SAP"
-    ],
-    "skills": [
-      "English",
-      "German"
-    ],
-    "description_excerpt": "Do you have hands-on experience or training in IT support, hardware troubleshooting, or desktop operating systems? Do you want to step into a dynamic role supporting end users and local infrastructure? Do you speak fluent German and English? If so, we would love to learn more about your background! The position is based onsite or hybrid in Germany in the Düsseldorf and Cologne area. Our client is seeking a Junior IT ",
     "match_terms": [
       "SAP"
     ]
@@ -13549,30 +13881,30 @@
     ]
   },
   {
-    "id": "796e379260cf6bd9",
+    "id": "511c29b37919e243",
     "source": "remotefirst",
-    "title": "Senior Field Marketing Manager - Public Sector",
+    "title": "Senior Partner Marketing Manager",
     "company": "Tines",
-    "url": "https://remotefirstjobs.com/companies/tines/jobs/senior-field-marketing-manager-public-sector-882725",
+    "url": "https://remotefirstjobs.com/companies/tines/jobs/senior-partner-marketing-manager-900170",
     "posted_at": null,
     "locations": [
       "United States"
     ],
     "primary_location": "United States",
     "remote": true,
-    "salary_status": "Disclosed",
-    "salary_min": 160000,
-    "salary_max": 185000,
+    "salary_status": "Not disclosed",
+    "salary_min": null,
+    "salary_max": null,
     "salary_currency": null,
     "salary_period": null,
     "sap_focus": "SAP mentioned",
-    "role_family": "Functional Consulting",
+    "role_family": "Support / Operations",
     "seniority": "Lead / Manager",
     "modules": [
       "Unspecified SAP"
     ],
     "skills": [],
-    "description_excerpt": "Tines is the intelligent workflow company that powers some of the world’s most important workflows. Tines has been supporting IT and security teams from a diverse range of customers, including Canva, Reddit, SAP, Coinbase, Mars, Fin (Intercom), and McKesson. Tines 3B, launched in 2026, is the next generation of Tines – a single, secure environment for every team’s apps, agents and automations. As an integrator across",
+    "description_excerpt": "Tines is the complete environment for enterprise AI, trusted by organizations like Reddit, SAP, Mars, Fin, and Headspace. Tines gives all teams a safe, scalable way to turn their expertise into software, whatever their technical background. Since its founding in 2018, Tines has enabled over 600 enterprise customers to run their most important work, where reliability and security aren’t optional. From IT and business ",
     "match_terms": [
       "SAP"
     ]
@@ -13994,76 +14326,35 @@
     ]
   },
   {
-    "id": "1559940a210f4759",
+    "id": "17eb035b7d03534a",
     "source": "remotefirst",
-    "title": "MDM Specialist (m/f/d) - Focus Source-to-Pay (S2P)",
+    "title": "Junior Regional IT Support Analyst",
     "company": "Umdasch Group",
-    "url": "https://remotefirstjobs.com/companies/umdasch-group-ventures/jobs/mdm-specialist-mfd-focus-sourcetopay-s2p-884732",
+    "url": "https://remotefirstjobs.com/companies/umdasch-group-ventures/jobs/junior-regional-it-support-analyst-899973",
     "posted_at": null,
     "locations": [
-      "Austria"
+      "United States"
     ],
-    "primary_location": "Austria",
+    "primary_location": "United States",
     "remote": true,
     "salary_status": "Disclosed",
-    "salary_min": 53709,
-    "salary_max": 53709,
+    "salary_min": 75000,
+    "salary_max": 90000,
     "salary_currency": null,
     "salary_period": null,
-    "sap_focus": "SAP module/technical requirement",
-    "role_family": "Technical / Development",
-    "seniority": "Mid / Unspecified",
-    "modules": [
-      "S/4HANA",
-      "MM / Procurement",
-      "MDG / Master Data"
-    ],
-    "skills": [
-      "S/4HANA",
-      "SAP MM",
-      "MDG",
-      "English",
-      "German"
-    ],
-    "description_excerpt": "Company Description Doka – an innovative and reliable partner in the construction industry. For over 150 years. As a leading provider of formwork and scaffolding solutions, we understand the challenges our customers face. Our more than 8,400 employees in 54 countries and 150 locations on 5 continents go the extra mile with passion and dedication. Various construction projects worldwide are proof of this. Realize your",
-    "match_terms": [
-      "SAP",
-      "S/4HANA"
-    ]
-  },
-  {
-    "id": "6e906f247ceec25e",
-    "source": "remotefirst",
-    "title": "MDM Specialist (m/w/d) - Fokus Source-to-Pay (S2P)",
-    "company": "Umdasch Group",
-    "url": "https://remotefirstjobs.com/companies/umdasch-group-ventures/jobs/mdm-specialist-mwd-fokus-sourcetopay-s2p-884733",
-    "posted_at": null,
-    "locations": [
-      "Austria"
-    ],
-    "primary_location": "Austria",
-    "remote": true,
-    "salary_status": "Not disclosed",
-    "salary_min": null,
-    "salary_max": null,
-    "salary_currency": null,
-    "salary_period": null,
-    "sap_focus": "SAP module/technical requirement",
+    "sap_focus": "SAP mentioned",
     "role_family": "Data / Analytics",
-    "seniority": "Mid / Unspecified",
+    "seniority": "Junior",
     "modules": [
-      "S/4HANA",
-      "MM / Procurement"
+      "Unspecified SAP"
     ],
     "skills": [
-      "S/4HANA",
-      "SAP MM",
-      "German"
+      "Concur"
     ],
-    "description_excerpt": "Unternehmensbeschreibung Doka – ein innovativer und zuverlässiger Partner der Bauindustrie. Seit über 150 Jahren. Als einer der führenden Anbieter von Lösungen für Schalung und Gerüst kennen wir die Herausforderungen unserer Kunden. Unsere mehr als 8.400 Mitarbeitenden in 54 Ländern und 150 Standorten auf 5 Kontinenten gehen mit Leidenschaft und Engagement die Extrameile für den gemeinsamen Erfolg. Zahlreiche Bauproj",
+    "description_excerpt": "Company Description Doka USA is proud to be Certified™ by Great Place to Work®! We are committed to fostering a supportive work environment where all of our team members can thrive. As one of the world’s leading companies for developing, manufacturing, and distributing formwork solutions for the construction sector, Doka employs more than 9,000 people in over 50 countries and is part of the family-owned Umdasch Group",
     "match_terms": [
       "SAP",
-      "S/4HANA"
+      "Concur"
     ]
   },
   {
@@ -14326,37 +14617,6 @@
       "English"
     ],
     "description_excerpt": "Vendavo powers the shift to digital business for the world’s most demanding B2B companies, unlocking value, growing margin and accelerating revenue. Companies in chemicals, distribution, high-tech and manufacturing use Vendavo to build customer insight and pricing strategies that maximize margin and improve sales effectiveness. Vendavo Intelligent CPQ (iCPQ) is our configure-price-quote product, built on C#/.NET. It ",
-    "match_terms": [
-      "SAP"
-    ]
-  },
-  {
-    "id": "9a4df68174536349",
-    "source": "remotefirst",
-    "title": "Order Management Specialist (French speaking)",
-    "company": "Veolia",
-    "url": "https://remotefirstjobs.com/companies/veolia/jobs/order-management-specialist-french-speaking-897056",
-    "posted_at": null,
-    "locations": [
-      "Hungary"
-    ],
-    "primary_location": "Hungary",
-    "remote": true,
-    "salary_status": "Not disclosed",
-    "salary_min": null,
-    "salary_max": null,
-    "salary_currency": null,
-    "salary_period": null,
-    "sap_focus": "SAP module/technical requirement",
-    "role_family": "Data / Analytics",
-    "seniority": "Mid / Unspecified",
-    "modules": [
-      "PP / QM / Manufacturing"
-    ],
-    "skills": [
-      "English"
-    ],
-    "description_excerpt": "Company Description Clean water for the world! Veolia Water Hungary Ltd. is a market-leading membrane technology company, where we have been manufacturing and developing equipment for drinking water and industrial wastewater treatment for more than 20 years. We operate at three locations: our factory is located in Oroszlány, our research and development center in Tatabánya, and our global customer service, financial ",
     "match_terms": [
       "SAP"
     ]
@@ -15028,6 +15288,130 @@
     ]
   },
   {
+    "id": "273eecdcef84ce63",
+    "source": "remotefirst",
+    "title": "Director, IT & Cybersecurity Audit",
+    "company": "Xometry",
+    "url": "https://remotefirstjobs.com/companies/xometry/jobs/director-it-cybersecurity-audit-899882",
+    "posted_at": null,
+    "locations": [
+      "United States"
+    ],
+    "primary_location": "United States",
+    "remote": true,
+    "salary_status": "Not disclosed",
+    "salary_min": null,
+    "salary_max": null,
+    "salary_currency": null,
+    "salary_period": null,
+    "sap_focus": "SAP module/technical requirement",
+    "role_family": "Basis / Security",
+    "seniority": "Lead / Manager",
+    "modules": [
+      "Basis / Security"
+    ],
+    "skills": [
+      "GRC / Security"
+    ],
+    "description_excerpt": "Xometry (NASDAQ: XMTR) powers the industries of today and tomorrow by connecting the people with big ideas to the manufacturers who can bring them to life. Xometry’s digital marketplace gives manufacturers the critical resources they need to grow their business while also making it easy for buyers at Fortune 1000 companies to tap into global manufacturing capacity. We are seeking a highly skilled and experienced Dire",
+    "match_terms": [
+      "SAP"
+    ]
+  },
+  {
+    "id": "6c249a27bba0fcca",
+    "source": "remotefirst",
+    "title": "Director, IT & Cybersecurity Audit",
+    "company": "Xometry",
+    "url": "https://remotefirstjobs.com/companies/xometry/jobs/director-it-cybersecurity-audit-899875",
+    "posted_at": null,
+    "locations": [
+      "United States"
+    ],
+    "primary_location": "United States",
+    "remote": true,
+    "salary_status": "Disclosed",
+    "salary_min": 160000,
+    "salary_max": 190000,
+    "salary_currency": null,
+    "salary_period": null,
+    "sap_focus": "SAP module/technical requirement",
+    "role_family": "Basis / Security",
+    "seniority": "Lead / Manager",
+    "modules": [
+      "Basis / Security"
+    ],
+    "skills": [
+      "GRC / Security"
+    ],
+    "description_excerpt": "Xometry (NASDAQ: XMTR) powers the industries of today and tomorrow by connecting the people with big ideas to the manufacturers who can bring them to life. Xometry’s digital marketplace gives manufacturers the critical resources they need to grow their business while also making it easy for buyers at Fortune 1000 companies to tap into global manufacturing capacity. We are seeking a highly skilled and experienced Dire",
+    "match_terms": [
+      "SAP"
+    ]
+  },
+  {
+    "id": "a05aef6aca726e64",
+    "source": "remotefirst",
+    "title": "Director, IT & Cybersecurity Audit",
+    "company": "Xometry",
+    "url": "https://remotefirstjobs.com/companies/xometry/jobs/director-it-cybersecurity-audit-899871",
+    "posted_at": null,
+    "locations": [
+      "United States"
+    ],
+    "primary_location": "United States",
+    "remote": true,
+    "salary_status": "Disclosed",
+    "salary_min": 160000,
+    "salary_max": 190000,
+    "salary_currency": null,
+    "salary_period": null,
+    "sap_focus": "SAP module/technical requirement",
+    "role_family": "Basis / Security",
+    "seniority": "Lead / Manager",
+    "modules": [
+      "Basis / Security"
+    ],
+    "skills": [
+      "GRC / Security"
+    ],
+    "description_excerpt": "Xometry (NASDAQ: XMTR) powers the industries of today and tomorrow by connecting the people with big ideas to the manufacturers who can bring them to life. Xometry’s digital marketplace gives manufacturers the critical resources they need to grow their business while also making it easy for buyers at Fortune 1000 companies to tap into global manufacturing capacity. We are seeking a highly skilled and experienced Dire",
+    "match_terms": [
+      "SAP"
+    ]
+  },
+  {
+    "id": "af96051950b78473",
+    "source": "remotefirst",
+    "title": "Director, IT & Cybersecurity Audit",
+    "company": "Xometry",
+    "url": "https://remotefirstjobs.com/companies/xometry/jobs/director-it-cybersecurity-audit-899868",
+    "posted_at": null,
+    "locations": [
+      "United States"
+    ],
+    "primary_location": "United States",
+    "remote": true,
+    "salary_status": "Disclosed",
+    "salary_min": 160000,
+    "salary_max": 190000,
+    "salary_currency": null,
+    "salary_period": null,
+    "sap_focus": "SAP module/technical requirement",
+    "role_family": "Basis / Security",
+    "seniority": "Lead / Manager",
+    "modules": [
+      "Basis / Security"
+    ],
+    "skills": [
+      "GRC / Security"
+    ],
+    "description_excerpt": "Xometry (NASDAQ: XMTR) powers the industries of today and tomorrow by connecting the people with big ideas to the manufacturers who can bring them to life. Xometry’s digital marketplace gives manufacturers the critical resources they need to grow their business while also making it easy for buyers at Fortune 1000 companies to tap into global manufacturing capacity. We are seeking a highly skilled and experienced Dire",
+    "match_terms": [
+      "SAP"
+    ]
+  },
+  {
     "id": "5a957e153d37939e",
     "source": "remotefirst",
     "title": "Procurement Director",
@@ -15376,37 +15760,6 @@
     ]
   },
   {
-    "id": "4a737f4e0795eed6",
-    "source": "remotefirst",
-    "title": "AR Cash Application Specialist",
-    "company": "Zelh",
-    "url": "https://remotefirstjobs.com/companies/zelh/jobs/ar-cash-application-specialist-892227",
-    "posted_at": null,
-    "locations": [
-      "Worldwide / Not specified"
-    ],
-    "primary_location": "Worldwide / Not specified",
-    "remote": true,
-    "salary_status": "Not disclosed",
-    "salary_min": null,
-    "salary_max": null,
-    "salary_currency": null,
-    "salary_period": null,
-    "sap_focus": "SAP mentioned",
-    "role_family": "Functional Consulting",
-    "seniority": "Mid / Unspecified",
-    "modules": [
-      "Unspecified SAP"
-    ],
-    "skills": [
-      "English"
-    ],
-    "description_excerpt": "Description Zelh is a fast-growing, passionate outsourcing company. Our mission is to be the most reliable logistics and IT provider in the industry by offering and maintaining consistently high-quality services. We are looking for a detail-oriented AR Cash Application Specialist to support our client’s accounting team. The primary focus of this role will be processing outstanding customer remittances, matching incom",
-    "match_terms": [
-      "SAP"
-    ]
-  },
-  {
     "id": "a65fc757e2a757b1",
     "source": "remotefirst",
     "title": "Senior Technical Product Manager (Remote First)",
@@ -15436,11 +15789,11 @@
     ]
   },
   {
-    "id": "83c68b43f2bb11fd",
+    "id": "5994c8eed78c1534",
     "source": "remotefirst",
-    "title": "SAP Basis & Cloud Consultant (m/f/d)",
+    "title": "Forward Deployed Engineer SAP Basis & Cloud (m/f/d)",
     "company": "Zoi",
-    "url": "https://remotefirstjobs.com/companies/zoi/jobs/sap-basis-cloud-consultant-mfd-859349",
+    "url": "https://remotefirstjobs.com/companies/zoi/jobs/forward-deployed-engineer-sap-basis-cloud-mfd-899775",
     "posted_at": null,
     "locations": [
       "Worldwide / Not specified"
@@ -15465,12 +15818,50 @@
       "SAP BTP",
       "English"
     ],
-    "description_excerpt": "Description YOUR BRILLIANT FUTURE IN TECH IS NOW Welcome to the world of Zoi! We transform manufacturing and retail enterprises through AI-first strategies that deliver measurable business value. We don’t just advise: we implement, operate, and scale solutions that turn AI adoption into competitive advantage. We are expanding our European teams in Lisbon, Barcelona, Figueres, Sevilla and Las Palmas. Just choose your ",
+    "description_excerpt": "Description YOUR BRILLIANT FUTURE IN TECH IS NOW Welcome to the world of Zoi! We transform manufacturing and retail enterprises through AI-first strategies that deliver measurable business value. We don’t just advise: we implement, operate, and scale solutions that turn AI adoption into competitive advantage. We are expanding our European teams in Lisbon, Barcelona, Figueres, Sevilla and Las Palmas. We are also looki",
     "match_terms": [
       "SAP",
       "S/4HANA",
       "BTP",
       "SAP Basis"
+    ]
+  },
+  {
+    "id": "b36f5afb76f18dc0",
+    "source": "remotefirst",
+    "title": "Senior Forward Deployed Engineer SAP SD - Sales & Distribution (m/f/d)",
+    "company": "Zoi",
+    "url": "https://remotefirstjobs.com/companies/zoi/jobs/senior-forward-deployed-engineer-sap-sd-sales-distribution-mfd-899776",
+    "posted_at": null,
+    "locations": [
+      "Worldwide / Not specified"
+    ],
+    "primary_location": "Worldwide / Not specified",
+    "remote": true,
+    "salary_status": "Not disclosed",
+    "salary_min": null,
+    "salary_max": null,
+    "salary_currency": null,
+    "salary_period": null,
+    "sap_focus": "Core SAP delivery role",
+    "role_family": "Technical / Development",
+    "seniority": "Senior",
+    "modules": [
+      "S/4HANA",
+      "ABAP / Development",
+      "SD / Sales"
+    ],
+    "skills": [
+      "ABAP",
+      "S/4HANA",
+      "SAP SD",
+      "English"
+    ],
+    "description_excerpt": "Description YOUR BRILLIANT FUTURE IN TECH IS NOW Welcome to the world of Zoi! We transform manufacturing and retail enterprises through AI-first strategies that deliver measurable business value. We don’t just advise: we implement, operate, and scale solutions that turn AI adoption into competitive advantage. We are expanding our European teams in Barcelona, Figueres, Sevilla, Las Palmas and we are also looking for s",
+    "match_terms": [
+      "SAP",
+      "S/4HANA",
+      "ABAP"
     ]
   },
   {
@@ -15767,6 +16158,35 @@
       "SAP",
       "HANA",
       "Business One"
+    ]
+  },
+  {
+    "id": "6ff8950c45143745",
+    "source": "remotefirst",
+    "title": "Senior Manager, RM Implementations & Client Projects",
+    "company": "medispend",
+    "url": "https://remotefirstjobs.com/companies/medispend/jobs/senior-manager-rm-implementations-client-projects-899655",
+    "posted_at": null,
+    "locations": [
+      "Worldwide / Not specified"
+    ],
+    "primary_location": "Worldwide / Not specified",
+    "remote": true,
+    "salary_status": "Disclosed",
+    "salary_min": 85000,
+    "salary_max": 95000,
+    "salary_currency": null,
+    "salary_period": null,
+    "sap_focus": "SAP mentioned",
+    "role_family": "Data / Analytics",
+    "seniority": "Lead / Manager",
+    "modules": [
+      "Unspecified SAP"
+    ],
+    "skills": [],
+    "description_excerpt": "Role Overview Medispend’s Revenue Management team provides software and managed services that help pharmaceutical manufacturers manage contract pricing, chargebacks, commercial and managed care rebates, government compliance, and gross to net. The Senior Manager, RM Implementations & Client Projects will serve as a key support partner to the Senior Director, Revenue Management, assisting with client implementations, ",
+    "match_terms": [
+      "SAP"
     ]
   },
   {
