@@ -1,18 +1,18 @@
 {
-  "generated_at": "2026-12-19T07:21:21",
+  "generated_at": "2026-12-20T07:16:12",
   "raw_source_counts": {
     "SAP Careers": 0,
     "Capgemini Careers": 0,
     "Celonis Greenhouse": 251,
     "Workato Greenhouse": 37,
-    "Databricks Greenhouse": 746,
+    "Atos Careers": 89,
+    "Databricks Greenhouse": 745,
     "MongoDB Greenhouse": 455,
     "Datadog Greenhouse": 392,
-    "Atos Careers": 89,
     "Ripple Greenhouse": 99,
-    "Stripe Greenhouse": 742,
-    "adesso Careers": 157,
     "Adobe Workday": 0,
+    "Stripe Greenhouse": 741,
+    "adesso Careers": 159,
     "Salesforce Workday": 25,
     "Western Digital SmartRecruiters": 97,
     "Devoteam SmartRecruiters": 202,
@@ -677,7 +677,7 @@
   "methodology": "Public company career pages and ATS endpoints only. No logged-in sessions, proxy rotation, CAPTCHA bypass, or private candidate data are used.",
   "jobs_collected": 5160,
   "jobs_seen_in_snapshot": 969,
-  "new_jobs_in_snapshot": 11,
+  "new_jobs_in_snapshot": 0,
   "providers": {
     "jobs2web": 2468,
     "smartrecruiters": 2079,
@@ -708,7 +708,7 @@
       "source_label": "Atos Careers",
       "raw_count": 89,
       "sap_count": 61,
-      "duration_seconds": 9.62
+      "duration_seconds": 4.88
     },
     {
       "provider": "smartrecruiters",
@@ -716,7 +716,7 @@
       "source_label": "Bosch SmartRecruiters",
       "raw_count": 1101,
       "sap_count": 516,
-      "duration_seconds": 543.91
+      "duration_seconds": 544.03
     },
     {
       "provider": "jobs2web",
@@ -724,7 +724,7 @@
       "source_label": "Capgemini Careers",
       "raw_count": 0,
       "sap_count": 0,
-      "duration_seconds": 0.64
+      "duration_seconds": 0.47
     },
     {
       "provider": "greenhouse",
@@ -732,15 +732,15 @@
       "source_label": "Celonis Greenhouse",
       "raw_count": 251,
       "sap_count": 121,
-      "duration_seconds": 2.68
+      "duration_seconds": 2.6
     },
     {
       "provider": "greenhouse",
       "source_key": "databricks_greenhouse",
       "source_label": "Databricks Greenhouse",
-      "raw_count": 746,
+      "raw_count": 745,
       "sap_count": 16,
-      "duration_seconds": 2.48
+      "duration_seconds": 2.61
     },
     {
       "provider": "greenhouse",
@@ -748,7 +748,7 @@
       "source_label": "Datadog Greenhouse",
       "raw_count": 392,
       "sap_count": 0,
-      "duration_seconds": 1.43
+      "duration_seconds": 2.66
     },
     {
       "provider": "smartrecruiters",
@@ -756,7 +756,7 @@
       "source_label": "Devoteam SmartRecruiters",
       "raw_count": 202,
       "sap_count": 60,
-      "duration_seconds": 102.99
+      "duration_seconds": 107.64
     },
     {
       "provider": "greenhouse",
@@ -764,7 +764,7 @@
       "source_label": "MongoDB Greenhouse",
       "raw_count": 455,
       "sap_count": 14,
-      "duration_seconds": 1.85
+      "duration_seconds": 2.74
     },
     {
       "provider": "greenhouse",
@@ -772,7 +772,7 @@
       "source_label": "Ripple Greenhouse",
       "raw_count": 99,
       "sap_count": 2,
-      "duration_seconds": 1.67
+      "duration_seconds": 1.51
     },
     {
       "provider": "workday",
@@ -780,15 +780,15 @@
       "source_label": "Salesforce Workday",
       "raw_count": 25,
       "sap_count": 25,
-      "duration_seconds": 38.57
+      "duration_seconds": 36.22
     },
     {
       "provider": "greenhouse",
       "source_key": "stripe_greenhouse",
       "source_label": "Stripe Greenhouse",
-      "raw_count": 742,
+      "raw_count": 741,
       "sap_count": 2,
-      "duration_seconds": 3.08
+      "duration_seconds": 1.82
     },
     {
       "provider": "smartrecruiters",
@@ -796,7 +796,7 @@
       "source_label": "Western Digital SmartRecruiters",
       "raw_count": 97,
       "sap_count": 4,
-      "duration_seconds": 52.78
+      "duration_seconds": 53.66
     },
     {
       "provider": "greenhouse",
@@ -804,15 +804,15 @@
       "source_label": "Workato Greenhouse",
       "raw_count": 37,
       "sap_count": 6,
-      "duration_seconds": 0.42
+      "duration_seconds": 0.44
     },
     {
       "provider": "jobs2web",
       "source_key": "adesso_careers",
       "source_label": "adesso Careers",
-      "raw_count": 157,
+      "raw_count": 159,
       "sap_count": 142,
-      "duration_seconds": 15.14
+      "duration_seconds": 12.91
     }
   ],
   "errors": {
