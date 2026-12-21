@@ -1,5 +1,36 @@
 [
   {
+    "id": "a9305461fff4fc53",
+    "source": "jobicy",
+    "title": "Sr. Global Compensation Analyst,",
+    "company": "Cision",
+    "url": "https://jobicy.com/jobs/163243-sr-global-compensation-analyst",
+    "posted_at": "2026-12-20T02:48:21+00:00",
+    "locations": [
+      "United States"
+    ],
+    "primary_location": "United States",
+    "remote": true,
+    "salary_status": "Disclosed",
+    "salary_min": 120000,
+    "salary_max": 130000,
+    "salary_currency": "USD",
+    "salary_period": "annual",
+    "sap_focus": "SAP module/technical requirement",
+    "role_family": "Data / Analytics",
+    "seniority": "Senior",
+    "modules": [
+      "HCM / SuccessFactors"
+    ],
+    "skills": [
+      "SuccessFactors"
+    ],
+    "description_excerpt": "At Cision , we believe in empowering every individual to make an impact. Here, your voice is heard, your ideas are valued, and your unique perspective fuels our collective success. As part of our global team, you'll thrive in an environment that champions curiosity, collaboration, and innovation, all while making meaningful contributions to the brands we accelerate. Join us in shaping the future of communication and ",
+    "match_terms": [
+      "SuccessFactors"
+    ]
+  },
+  {
     "id": "bbcbcf7548b60d41",
     "source": "jobicy",
     "title": "Coupa Technical Integration Consultant",
@@ -136,35 +167,6 @@
     ]
   },
   {
-    "id": "865eb2794f480723",
-    "source": "jobicy",
-    "title": "Manager, Deployment Team - Accounting Solutions",
-    "company": "Rillet",
-    "url": "https://jobicy.com/jobs/162623-manager-deployment-team-accounting-solutions",
-    "posted_at": "2026-12-17T02:43:25+00:00",
-    "locations": [
-      "United States"
-    ],
-    "primary_location": "United States",
-    "remote": true,
-    "salary_status": "Disclosed",
-    "salary_min": 150000,
-    "salary_max": 200000,
-    "salary_currency": "USD",
-    "salary_period": "annual",
-    "sap_focus": "SAP mentioned",
-    "role_family": "Technical / Development",
-    "seniority": "Lead / Manager",
-    "modules": [
-      "Unspecified SAP"
-    ],
-    "skills": [],
-    "description_excerpt": "What We Do Rillet serves accounting and finance teams, the financial brains of their companies. Our job is to help them run the numbers with impossible speed, accuracy, and insight. Rillet is the Agentic ERP built for modern finance teams. We help companies automate the most critical parts of finance, from closing the books and recognizing revenue to consolidating entities and reporting to investors. More than 700 co",
-    "match_terms": [
-      "SAP"
-    ]
-  },
-  {
     "id": "e2580a6e2ef954a4",
     "source": "jobicy",
     "title": "Enterprise Architect (Pre-Sales)",
@@ -292,6 +294,180 @@
     "match_terms": [
       "SAP",
       "S/4HANA"
+    ]
+  },
+  {
+    "id": "e026f0c7c92b25ca",
+    "source": "remotefirst",
+    "title": "Director, Epidemiology",
+    "company": "AbbVie",
+    "url": "https://remotefirstjobs.com/companies/abbvie/jobs/director-epidemiology-903468",
+    "posted_at": null,
+    "locations": [
+      "United States"
+    ],
+    "primary_location": "United States",
+    "remote": true,
+    "salary_status": "Not disclosed",
+    "salary_min": null,
+    "salary_max": null,
+    "salary_currency": null,
+    "salary_period": null,
+    "sap_focus": "SAP mentioned",
+    "role_family": "Data / Analytics",
+    "seniority": "Lead / Manager",
+    "modules": [
+      "Unspecified SAP"
+    ],
+    "skills": [],
+    "description_excerpt": "Company Description About AbbVie AbbVie’s mission is to discover and deliver innovative medicines and solutions that solve serious health issues today and address the medical challenges of tomorrow. We strive to have a remarkable impact on people’s lives across several key therapeutic areas including immunology, oncology and neuroscience - and products and services in our Allergan Aesthetics portfolio. For more infor",
+    "match_terms": [
+      "SAP"
+    ]
+  },
+  {
+    "id": "a46c27ffaf59f48a",
+    "source": "remotefirst",
+    "title": "Director, Epidemiology - Boston, MA",
+    "company": "AbbVie",
+    "url": "https://remotefirstjobs.com/companies/abbvie/jobs/director-epidemiology-boston-ma-903467",
+    "posted_at": null,
+    "locations": [
+      "United States"
+    ],
+    "primary_location": "United States",
+    "remote": true,
+    "salary_status": "Not disclosed",
+    "salary_min": null,
+    "salary_max": null,
+    "salary_currency": null,
+    "salary_period": null,
+    "sap_focus": "SAP mentioned",
+    "role_family": "Data / Analytics",
+    "seniority": "Lead / Manager",
+    "modules": [
+      "Unspecified SAP"
+    ],
+    "skills": [],
+    "description_excerpt": "Company Description About AbbVie AbbVie’s mission is to discover and deliver innovative medicines and solutions that solve serious health issues today and address the medical challenges of tomorrow. We strive to have a remarkable impact on people’s lives across several key therapeutic areas including immunology, oncology and neuroscience - and products and services in our Allergan Aesthetics portfolio. For more infor",
+    "match_terms": [
+      "SAP"
+    ]
+  },
+  {
+    "id": "ac8cd2fd650d0bb6",
+    "source": "remotefirst",
+    "title": "Director, Epidemiology - Hybrid, Chicago",
+    "company": "AbbVie",
+    "url": "https://remotefirstjobs.com/companies/abbvie/jobs/director-epidemiology-hybrid-chicago-903469",
+    "posted_at": null,
+    "locations": [
+      "United States"
+    ],
+    "primary_location": "United States",
+    "remote": true,
+    "salary_status": "Not disclosed",
+    "salary_min": null,
+    "salary_max": null,
+    "salary_currency": null,
+    "salary_period": null,
+    "sap_focus": "SAP mentioned",
+    "role_family": "Data / Analytics",
+    "seniority": "Lead / Manager",
+    "modules": [
+      "Unspecified SAP"
+    ],
+    "skills": [],
+    "description_excerpt": "Company Description About AbbVie AbbVie’s mission is to discover and deliver innovative medicines and solutions that solve serious health issues today and address the medical challenges of tomorrow. We strive to have a remarkable impact on people’s lives across several key therapeutic areas including immunology, oncology and neuroscience - and products and services in our Allergan Aesthetics portfolio. For more infor",
+    "match_terms": [
+      "SAP"
+    ]
+  },
+  {
+    "id": "8927b47ad36a3170",
+    "source": "remotefirst",
+    "title": "Director, Epidemiology - Hybrid, Florham Park, NJ",
+    "company": "AbbVie",
+    "url": "https://remotefirstjobs.com/companies/abbvie/jobs/director-epidemiology-hybrid-florham-park-nj-903466",
+    "posted_at": null,
+    "locations": [
+      "United States"
+    ],
+    "primary_location": "United States",
+    "remote": true,
+    "salary_status": "Not disclosed",
+    "salary_min": null,
+    "salary_max": null,
+    "salary_currency": null,
+    "salary_period": null,
+    "sap_focus": "SAP mentioned",
+    "role_family": "Data / Analytics",
+    "seniority": "Lead / Manager",
+    "modules": [
+      "Unspecified SAP"
+    ],
+    "skills": [],
+    "description_excerpt": "Company Description About AbbVie AbbVie’s mission is to discover and deliver innovative medicines and solutions that solve serious health issues today and address the medical challenges of tomorrow. We strive to have a remarkable impact on people’s lives across several key therapeutic areas including immunology, oncology and neuroscience - and products and services in our Allergan Aesthetics portfolio. For more infor",
+    "match_terms": [
+      "SAP"
+    ]
+  },
+  {
+    "id": "6243bc9126ce7801",
+    "source": "remotefirst",
+    "title": "Director, Epidemiology - Hybrid, Pleasanton, CA",
+    "company": "AbbVie",
+    "url": "https://remotefirstjobs.com/companies/abbvie/jobs/director-epidemiology-hybrid-pleasanton-ca-903465",
+    "posted_at": null,
+    "locations": [
+      "United States"
+    ],
+    "primary_location": "United States",
+    "remote": true,
+    "salary_status": "Not disclosed",
+    "salary_min": null,
+    "salary_max": null,
+    "salary_currency": null,
+    "salary_period": null,
+    "sap_focus": "SAP mentioned",
+    "role_family": "Data / Analytics",
+    "seniority": "Lead / Manager",
+    "modules": [
+      "Unspecified SAP"
+    ],
+    "skills": [],
+    "description_excerpt": "Company Description About AbbVie AbbVie’s mission is to discover and deliver innovative medicines and solutions that solve serious health issues today and address the medical challenges of tomorrow. We strive to have a remarkable impact on people’s lives across several key therapeutic areas including immunology, oncology and neuroscience - and products and services in our Allergan Aesthetics portfolio. For more infor",
+    "match_terms": [
+      "SAP"
+    ]
+  },
+  {
+    "id": "2fd31be40c8f70f8",
+    "source": "remotefirst",
+    "title": "Director, Epidemiology - Irvine, Hybrid",
+    "company": "AbbVie",
+    "url": "https://remotefirstjobs.com/companies/abbvie/jobs/director-epidemiology-irvine-hybrid-903470",
+    "posted_at": null,
+    "locations": [
+      "United States"
+    ],
+    "primary_location": "United States",
+    "remote": true,
+    "salary_status": "Not disclosed",
+    "salary_min": null,
+    "salary_max": null,
+    "salary_currency": null,
+    "salary_period": null,
+    "sap_focus": "SAP mentioned",
+    "role_family": "Data / Analytics",
+    "seniority": "Lead / Manager",
+    "modules": [
+      "Unspecified SAP"
+    ],
+    "skills": [],
+    "description_excerpt": "Company Description About AbbVie AbbVie’s mission is to discover and deliver innovative medicines and solutions that solve serious health issues today and address the medical challenges of tomorrow. We strive to have a remarkable impact on people’s lives across several key therapeutic areas including immunology, oncology and neuroscience - and products and services in our Allergan Aesthetics portfolio. For more infor",
+    "match_terms": [
+      "SAP"
     ]
   },
   {
@@ -896,64 +1072,6 @@
     ],
     "skills": [],
     "description_excerpt": "Job title Senior Inventory Accountant - Financial Solutions Reports to Inventory Accounting Manager - Financial Solutions Job Purpose The Senior Inventory Accountant at BELAY combines strong accounting expertise with specialized knowledge of inventory, cost accounting, and inventory management systems. This client-facing role is responsible for managing complex inventory accounting activities across multiple client a",
-    "match_terms": [
-      "SAP"
-    ]
-  },
-  {
-    "id": "fe674a4cb5ba84cf",
-    "source": "remotefirst",
-    "title": "Database Administrator",
-    "company": "BayNova",
-    "url": "https://remotefirstjobs.com/companies/baynova/jobs/database-administrator-857080",
-    "posted_at": null,
-    "locations": [
-      "Worldwide / Not specified"
-    ],
-    "primary_location": "Worldwide / Not specified",
-    "remote": true,
-    "salary_status": "Not disclosed",
-    "salary_min": null,
-    "salary_max": null,
-    "salary_currency": null,
-    "salary_period": null,
-    "sap_focus": "SAP mentioned",
-    "role_family": "Data / Analytics",
-    "seniority": "Lead / Manager",
-    "modules": [
-      "Unspecified SAP"
-    ],
-    "skills": [],
-    "description_excerpt": "BayNova is seeking an experienced and highly motivated Database Administrator to join our team in support of a mission-critical federal government client in a remote / work from home role. This opportunity is for DBA technical lead in a hands‑on, day‑to‑day operations and maintenance role. The position will support the organization’s migration from SAP ASE to PostgreSQL, requiring strong expertise in PostgreSQL admin",
-    "match_terms": [
-      "SAP"
-    ]
-  },
-  {
-    "id": "e1bd144533a8b2dd",
-    "source": "remotefirst",
-    "title": "Senior ASE Database Administrator",
-    "company": "BayNova",
-    "url": "https://remotefirstjobs.com/companies/baynova/jobs/senior-ase-database-administrator-857078",
-    "posted_at": null,
-    "locations": [
-      "Worldwide / Not specified"
-    ],
-    "primary_location": "Worldwide / Not specified",
-    "remote": true,
-    "salary_status": "Not disclosed",
-    "salary_min": null,
-    "salary_max": null,
-    "salary_currency": null,
-    "salary_period": null,
-    "sap_focus": "SAP mentioned",
-    "role_family": "Data / Analytics",
-    "seniority": "Senior",
-    "modules": [
-      "Unspecified SAP"
-    ],
-    "skills": [],
-    "description_excerpt": "BayNova is seeking an experienced and highly motivated Senior ASE Database Administrator to join our team in support of a mission-critical federal government client in a remote / work from home role. Job Responsibilities: Supporting/administrating ASE and Postgres database platforms, including databases hosted and operated in AWS environments Setup, configuration, administration, tuning, monitoring, troubleshooting, ",
     "match_terms": [
       "SAP"
     ]
@@ -1933,35 +2051,6 @@
     ]
   },
   {
-    "id": "5a410bc62f9023a2",
-    "source": "remotefirst",
-    "title": "Senior Associate -Finance",
-    "company": "Branch International",
-    "url": "https://remotefirstjobs.com/companies/branch-international/jobs/senior-associate-finance-856108",
-    "posted_at": null,
-    "locations": [
-      "India"
-    ],
-    "primary_location": "India",
-    "remote": true,
-    "salary_status": "Not disclosed",
-    "salary_min": null,
-    "salary_max": null,
-    "salary_currency": null,
-    "salary_period": null,
-    "sap_focus": "SAP mentioned",
-    "role_family": "Data / Analytics",
-    "seniority": "Junior",
-    "modules": [
-      "Unspecified SAP"
-    ],
-    "skills": [],
-    "description_excerpt": "Branch Overview Branch delivers world-class financial services to the mobile generation. With offices in San Francisco, Lagos, Mexico City, Mumbai and Nairobi, Branch is a for-profit socially conscious company that uses the power of data science to reduce the cost of delivering financial services in emerging markets. We believe that everyone, everywhere deserves fair financial access. The rapid spread of smartphones ",
-    "match_terms": [
-      "SAP"
-    ]
-  },
-  {
     "id": "97c093c9d8044e20",
     "source": "remotefirst",
     "title": "Senior Director, Head of Quality & Responsible Person for Encaleret, International",
@@ -2876,72 +2965,6 @@
     ]
   },
   {
-    "id": "e75c127b8bdb8d6b",
-    "source": "remotefirst",
-    "title": "Customs Declarant Bisingen",
-    "company": "Customs Support",
-    "url": "https://remotefirstjobs.com/companies/customs-support/jobs/customs-declarant-bisingen-858443",
-    "posted_at": null,
-    "locations": [
-      "Germany"
-    ],
-    "primary_location": "Germany",
-    "remote": true,
-    "salary_status": "Not disclosed",
-    "salary_min": null,
-    "salary_max": null,
-    "salary_currency": null,
-    "salary_period": null,
-    "sap_focus": "SAP module/technical requirement",
-    "role_family": "Data / Analytics",
-    "seniority": "Mid / Unspecified",
-    "modules": [
-      "TM / GTS / Supply Chain"
-    ],
-    "skills": [
-      "SAP GTS",
-      "English",
-      "German"
-    ],
-    "description_excerpt": "Description About Customs Support Group Customs Support Group (CSG) is the European market leader in customs services, operating across 14 countries. CSG is owned by private equity and a fast-growing, dynamic, data-driven company, dedicated to expanding its presence through strong organic growth and strategic acquisitions. Its key priorities include digital transformation, operational excellence and customer experien",
-    "match_terms": [
-      "SAP"
-    ]
-  },
-  {
-    "id": "40e1578c23cf3a61",
-    "source": "remotefirst",
-    "title": "Export Customs Declarant Bisingen",
-    "company": "Customs Support",
-    "url": "https://remotefirstjobs.com/companies/customs-support/jobs/export-customs-declarant-bisingen-859000",
-    "posted_at": null,
-    "locations": [
-      "Germany"
-    ],
-    "primary_location": "Germany",
-    "remote": true,
-    "salary_status": "Not disclosed",
-    "salary_min": null,
-    "salary_max": null,
-    "salary_currency": null,
-    "salary_period": null,
-    "sap_focus": "SAP module/technical requirement",
-    "role_family": "Data / Analytics",
-    "seniority": "Mid / Unspecified",
-    "modules": [
-      "TM / GTS / Supply Chain"
-    ],
-    "skills": [
-      "SAP GTS",
-      "English",
-      "German"
-    ],
-    "description_excerpt": "Description About Customs Support Group Customs Support Group (CSG) is the European market leader in customs services, operating across 14 countries. CSG is owned by private equity and a fast-growing, dynamic, data-driven company, dedicated to expanding its presence through strong organic growth and strategic acquisitions. Its key priorities include digital transformation, operational excellence and customer experien",
-    "match_terms": [
-      "SAP"
-    ]
-  },
-  {
     "id": "83a779f4c4f115d3",
     "source": "remotefirst",
     "title": "Import Declarant- German Speaker (TechHub)",
@@ -3308,6 +3331,102 @@
       "Unspecified SAP"
     ],
     "skills": [
+      "German"
+    ],
+    "description_excerpt": "Unternehmensbeschreibung Wir fördern Dein persönliches Wachstum, gemeinsamen Erfolg und neue Innovationen. Wir sind eine KI-basierte Technologieberatung und spezialisiert auf die Bereiche Cloud-Plattformen, Cybersecurity, Data und KI. Mit mehr als 11.000 Tech-Architekten in über 25 Ländern begleiten wir Unternehmen bei ihrer nachhaltigen digitalen Transformation. In Deutschland vertrauen bereits über 2.000 Kunden auf",
+    "match_terms": [
+      "SAP"
+    ]
+  },
+  {
+    "id": "084a4cb5b3b14d08",
+    "source": "remotefirst",
+    "title": "(Senior) Consultant Microsoft Dynamics 365 CE (m/w/d)",
+    "company": "Devoteam",
+    "url": "https://remotefirstjobs.com/companies/devoteam/jobs/senior-consultant-microsoft-dynamics-365-ce-mwd-903065",
+    "posted_at": null,
+    "locations": [
+      "Germany"
+    ],
+    "primary_location": "Germany",
+    "remote": true,
+    "salary_status": "Not disclosed",
+    "salary_min": null,
+    "salary_max": null,
+    "salary_currency": null,
+    "salary_period": null,
+    "sap_focus": "SAP mentioned",
+    "role_family": "Technical / Development",
+    "seniority": "Senior",
+    "modules": [
+      "Unspecified SAP"
+    ],
+    "skills": [
+      "Agile / Scrum",
+      "German"
+    ],
+    "description_excerpt": "Unternehmensbeschreibung Wir fördern Dein persönliches Wachstum, gemeinsamen Erfolg und neue Innovationen. Wir sind eine KI-basierte Technologieberatung und spezialisiert auf die Bereiche Cloud-Plattformen, Cybersecurity, Data und KI. Mit mehr als 11.000 Tech-Architekten in über 25 Ländern begleiten wir Unternehmen bei ihrer nachhaltigen digitalen Transformation. In Deutschland vertrauen bereits über 2.000 Kunden auf",
+    "match_terms": [
+      "SAP"
+    ]
+  },
+  {
+    "id": "8857aa6f8ebe3811",
+    "source": "remotefirst",
+    "title": "(Senior) Consultant Microsoft Dynamics 365 CE (m/w/d)",
+    "company": "Devoteam",
+    "url": "https://remotefirstjobs.com/companies/devoteam/jobs/senior-consultant-microsoft-dynamics-365-ce-mwd-903063",
+    "posted_at": null,
+    "locations": [
+      "Germany"
+    ],
+    "primary_location": "Germany",
+    "remote": true,
+    "salary_status": "Not disclosed",
+    "salary_min": null,
+    "salary_max": null,
+    "salary_currency": null,
+    "salary_period": null,
+    "sap_focus": "SAP mentioned",
+    "role_family": "Technical / Development",
+    "seniority": "Senior",
+    "modules": [
+      "Unspecified SAP"
+    ],
+    "skills": [
+      "Agile / Scrum",
+      "German"
+    ],
+    "description_excerpt": "Unternehmensbeschreibung Wir fördern Dein persönliches Wachstum, gemeinsamen Erfolg und neue Innovationen. Wir sind eine KI-basierte Technologieberatung und spezialisiert auf die Bereiche Cloud-Plattformen, Cybersecurity, Data und KI. Mit mehr als 11.000 Tech-Architekten in über 25 Ländern begleiten wir Unternehmen bei ihrer nachhaltigen digitalen Transformation. In Deutschland vertrauen bereits über 2.000 Kunden auf",
+    "match_terms": [
+      "SAP"
+    ]
+  },
+  {
+    "id": "9b101a0d337990d9",
+    "source": "remotefirst",
+    "title": "(Senior) Consultant Microsoft Dynamics 365 CE (m/w/d)",
+    "company": "Devoteam",
+    "url": "https://remotefirstjobs.com/companies/devoteam/jobs/senior-consultant-microsoft-dynamics-365-ce-mwd-903056",
+    "posted_at": null,
+    "locations": [
+      "Germany"
+    ],
+    "primary_location": "Germany",
+    "remote": true,
+    "salary_status": "Not disclosed",
+    "salary_min": null,
+    "salary_max": null,
+    "salary_currency": null,
+    "salary_period": null,
+    "sap_focus": "SAP mentioned",
+    "role_family": "Technical / Development",
+    "seniority": "Senior",
+    "modules": [
+      "Unspecified SAP"
+    ],
+    "skills": [
+      "Agile / Scrum",
       "German"
     ],
     "description_excerpt": "Unternehmensbeschreibung Wir fördern Dein persönliches Wachstum, gemeinsamen Erfolg und neue Innovationen. Wir sind eine KI-basierte Technologieberatung und spezialisiert auf die Bereiche Cloud-Plattformen, Cybersecurity, Data und KI. Mit mehr als 11.000 Tech-Architekten in über 25 Ländern begleiten wir Unternehmen bei ihrer nachhaltigen digitalen Transformation. In Deutschland vertrauen bereits über 2.000 Kunden auf",
@@ -4560,30 +4679,63 @@
     ]
   },
   {
-    "id": "6474975a24b45724",
+    "id": "e4e3fc4990567f3f",
     "source": "remotefirst",
-    "title": "Head of Global Partners & Alliances",
-    "company": "GLOBALIZATION PARTNERS LTD.",
-    "url": "https://remotefirstjobs.com/companies/g-p/jobs/head-of-global-partners-alliances-892232",
+    "title": "IT Administrator",
+    "company": "Gerresheimer",
+    "url": "https://remotefirstjobs.com/companies/gerresheimer/jobs/it-administrator-903462",
     "posted_at": null,
     "locations": [
-      "Worldwide / Not specified"
+      "Italy"
     ],
-    "primary_location": "Worldwide / Not specified",
+    "primary_location": "Italy",
     "remote": true,
     "salary_status": "Disclosed",
-    "salary_min": 294000,
-    "salary_max": 350000,
+    "salary_min": 32185,
+    "salary_max": 37549,
     "salary_currency": null,
     "salary_period": null,
     "sap_focus": "SAP mentioned",
-    "role_family": "Data / Analytics",
-    "seniority": "Lead / Manager",
+    "role_family": "Support / Operations",
+    "seniority": "Mid / Unspecified",
     "modules": [
       "Unspecified SAP"
     ],
-    "skills": [],
-    "description_excerpt": "About Us Our leading SaaS-based Global Employment Platform™ enables clients to expand into over 180 countries quickly and efficiently, without the complexities of establishing local entities. At G-P, we’re dedicated to breaking down barriers to global business and creating opportunities for everyone, everywhere. Our diverse, remote-first teams are essential to our success. We empower our Dream Team members with flexi",
+    "skills": [
+      "English"
+    ],
+    "description_excerpt": "Company Description Gerresheimer is a leading manufacturer of primary packaging for the pharmaceutical industry, offering complete solutions ranging from glass and plastic bottles to plastic and aluminum closures and accessories. Gerresheimer operates more than 40 production sites across 16 countries in Europe, the Americas, and Asia, and employs approximately 13,600 people worldwide. Discover all of Gerresheimer’s i",
+    "match_terms": [
+      "SAP"
+    ]
+  },
+  {
+    "id": "64281385ec0610fb",
+    "source": "remotefirst",
+    "title": "IT Administrator",
+    "company": "Gerresheimer",
+    "url": "https://remotefirstjobs.com/companies/gerresheimer/jobs/it-administrator-903438",
+    "posted_at": null,
+    "locations": [
+      "Italy"
+    ],
+    "primary_location": "Italy",
+    "remote": true,
+    "salary_status": "Disclosed",
+    "salary_min": 35404,
+    "salary_max": 46132,
+    "salary_currency": null,
+    "salary_period": null,
+    "sap_focus": "SAP mentioned",
+    "role_family": "Support / Operations",
+    "seniority": "Mid / Unspecified",
+    "modules": [
+      "Unspecified SAP"
+    ],
+    "skills": [
+      "English"
+    ],
+    "description_excerpt": "Company Description Gerresheimer is a leading manufacturer of primary packaging for the pharmaceutical industry, offering complete solutions ranging from glass and plastic bottles to plastic and aluminum closures and accessories. Gerresheimer operates more than 40 production sites across 16 countries in Europe, the Americas, and Asia, and employs approximately 13,600 people worldwide. Discover all of Gerresheimer’s i",
     "match_terms": [
       "SAP"
     ]
@@ -5613,6 +5765,71 @@
     ]
   },
   {
+    "id": "2445aa18e1164f05",
+    "source": "remotefirst",
+    "title": "Accounts Payable Specialist",
+    "company": "KOSTAL Group",
+    "url": "https://remotefirstjobs.com/companies/kostal-group/jobs/accounts-payable-specialist-903105",
+    "posted_at": null,
+    "locations": [
+      "Hungary"
+    ],
+    "primary_location": "Hungary",
+    "remote": true,
+    "salary_status": "Not disclosed",
+    "salary_min": null,
+    "salary_max": null,
+    "salary_currency": null,
+    "salary_period": null,
+    "sap_focus": "SAP module/technical requirement",
+    "role_family": "Data / Analytics",
+    "seniority": "Mid / Unspecified",
+    "modules": [
+      "FI / CO / FICO"
+    ],
+    "skills": [
+      "FICO",
+      "English",
+      "German"
+    ],
+    "description_excerpt": "Company Description KOSTAL Group is a globally active, family-owned German company renowned for delivering innovative, market-leading solutions in the solar and automotive industries. Founded in 1912, the company has grown into a worldwide organization with around 20,000 employees across 47 locations in 22 countries. As part of its continued expansion, KOSTAL established KOSTAL Business Services (KBS) in 2022, markin",
+    "match_terms": [
+      "SAP"
+    ]
+  },
+  {
+    "id": "00e7cb085934a895",
+    "source": "remotefirst",
+    "title": "Customer Logistics Specialist",
+    "company": "KOSTAL Group",
+    "url": "https://remotefirstjobs.com/companies/kostal-group/jobs/customer-logistics-specialist-903106",
+    "posted_at": null,
+    "locations": [
+      "Hungary"
+    ],
+    "primary_location": "Hungary",
+    "remote": true,
+    "salary_status": "Not disclosed",
+    "salary_min": null,
+    "salary_max": null,
+    "salary_currency": null,
+    "salary_period": null,
+    "sap_focus": "SAP mentioned",
+    "role_family": "Data / Analytics",
+    "seniority": "Mid / Unspecified",
+    "modules": [
+      "Unspecified SAP"
+    ],
+    "skills": [
+      "English",
+      "German"
+    ],
+    "description_excerpt": "Company Description KOSTAL Group is a globally active, family-owned German company renowned for delivering innovative, market-leading solutions in the solar and automotive industries. Founded in 1912, the company has grown into a worldwide organization with around 20,000 employees across 47 locations in 22 countries. As part of its continued expansion, KOSTAL established KOSTAL Business Services (KBS) in 2022, markin",
+    "match_terms": [
+      "SAP"
+    ]
+  },
+  {
     "id": "f355b67b448fd6ba",
     "source": "remotefirst",
     "title": "Finance Trainee (Accounts Receivable)",
@@ -5713,6 +5930,44 @@
       "S/4HANA",
       "ABAP",
       "HANA"
+    ]
+  },
+  {
+    "id": "4eaa0d1097c585ed",
+    "source": "remotefirst",
+    "title": "Senior IT SAP PP Application Consultant",
+    "company": "KOSTAL Group",
+    "url": "https://remotefirstjobs.com/companies/kostal-group/jobs/senior-it-sap-pp-application-consultant-903102",
+    "posted_at": null,
+    "locations": [
+      "Hungary"
+    ],
+    "primary_location": "Hungary",
+    "remote": true,
+    "salary_status": "Not disclosed",
+    "salary_min": null,
+    "salary_max": null,
+    "salary_currency": null,
+    "salary_period": null,
+    "sap_focus": "Core SAP delivery role",
+    "role_family": "Technical / Development",
+    "seniority": "Senior",
+    "modules": [
+      "S/4HANA",
+      "PP / QM / Manufacturing",
+      "EWM / WM / Logistics"
+    ],
+    "skills": [
+      "S/4HANA",
+      "SAP PP",
+      "SAP EWM",
+      "English",
+      "German"
+    ],
+    "description_excerpt": "Company Description KOSTAL Group is a globally active, family-owned German company renowned for delivering innovative, market-leading solutions in the solar and automotive industries. Founded in 1912, the company has grown into a worldwide organization with around 20,000 employees across 47 locations in 22 countries. As part of its continued expansion, KOSTAL established KOSTAL Business Services (KBS) in 2022, markin",
+    "match_terms": [
+      "SAP",
+      "S/4HANA"
     ]
   },
   {
@@ -5939,6 +6194,35 @@
     ],
     "skills": [],
     "description_excerpt": "At Lyft, our purpose is to serve and connect. We aim to achieve this by cultivating a work environment where all team members belong and have the opportunity to thrive. Lyft is looking for a Director of Indirect Tax to own the strategy, compliance, and operations for all non-income taxes across our global business. You’ll lead a team responsible for sales and use tax, VAT/GST/JCT, transportation and per-ride fees, an",
+    "match_terms": [
+      "SAP"
+    ]
+  },
+  {
+    "id": "7659b13bdb013050",
+    "source": "remotefirst",
+    "title": "Senior Director, Global Accounting Operations",
+    "company": "Lyft",
+    "url": "https://remotefirstjobs.com/companies/lyft/jobs/senior-director-global-accounting-operations-903006",
+    "posted_at": null,
+    "locations": [
+      "United States"
+    ],
+    "primary_location": "United States",
+    "remote": true,
+    "salary_status": "Disclosed",
+    "salary_min": 220000,
+    "salary_max": 275000,
+    "salary_currency": null,
+    "salary_period": null,
+    "sap_focus": "SAP mentioned",
+    "role_family": "Technical / Development",
+    "seniority": "Lead / Manager",
+    "modules": [
+      "Unspecified SAP"
+    ],
+    "skills": [],
+    "description_excerpt": "At Lyft, our purpose is to serve and connect. We aim to achieve this by cultivating a work environment where all team members belong and have the opportunity to thrive. Lyft is a publicly traded multi-mobility platform that now operates across North America and Europe. With Freenow by Lyft, we serve more than 180 cities in nine European countries. We are building a hybrid network of autonomous and human-driven vehicl",
     "match_terms": [
       "SAP"
     ]
@@ -6289,38 +6573,6 @@
     "description_excerpt": "Description HEY THERE! We are Mercedes-Benz.io. Our mission is to ignite and build digital solutions for Mercedes-Benz by bringing together a tribe of digital enthusiasts who drive the digital future of mobility. We believe flexibility and collaboration go hand in hand. With offices in Lisbon and Braga, we offer a flexible hybrid setup, with an average of one day per week in the office . This allows for meaningful in",
     "match_terms": [
       "SAP"
-    ]
-  },
-  {
-    "id": "6e82dea9b27280b8",
-    "source": "remotefirst",
-    "title": "Intern - People Operations Partner (f/m/x)",
-    "company": "Mercedes-Benz.io",
-    "url": "https://remotefirstjobs.com/companies/mercedes-benzio/jobs/intern-people-operations-partner-fmx-885157",
-    "posted_at": null,
-    "locations": [
-      "Portugal"
-    ],
-    "primary_location": "Portugal",
-    "remote": true,
-    "salary_status": "Not disclosed",
-    "salary_min": null,
-    "salary_max": null,
-    "salary_currency": null,
-    "salary_period": null,
-    "sap_focus": "SAP module/technical requirement",
-    "role_family": "Data / Analytics",
-    "seniority": "Entry / Intern",
-    "modules": [
-      "HCM / SuccessFactors"
-    ],
-    "skills": [
-      "SuccessFactors",
-      "English"
-    ],
-    "description_excerpt": "Description HEY THERE! We are Mercedes-Benz.io. Our mission is to ignite and build digital solutions for Mercedes-Benz by bringing together a tribe of digital enthusiasts who drive the digital future of mobility. We believe flexibility and collaboration go hand in hand. With offices in Lisbon and Braga, we offer a flexible hybrid setup, with an average of one day per week in the office . This allows for meaningful in",
-    "match_terms": [
-      "SuccessFactors"
     ]
   },
   {
@@ -7316,6 +7568,39 @@
       "S/4HANA",
       "ABAP",
       "IDoc"
+    ]
+  },
+  {
+    "id": "2e819bbe3fc52ff1",
+    "source": "remotefirst",
+    "title": "Organizational Change Management Consultant – Digital Transformation",
+    "company": "NTT DATA",
+    "url": "https://remotefirstjobs.com/companies/ntt-data/jobs/organizational-change-management-consultant-digital-transformation-902991",
+    "posted_at": null,
+    "locations": [
+      "Worldwide / Not specified"
+    ],
+    "primary_location": "Worldwide / Not specified",
+    "remote": true,
+    "salary_status": "Disclosed",
+    "salary_min": 41600,
+    "salary_max": 62400,
+    "salary_currency": null,
+    "salary_period": null,
+    "sap_focus": "SAP module/technical requirement",
+    "role_family": "Data / Analytics",
+    "seniority": "Mid / Unspecified",
+    "modules": [
+      "HCM / SuccessFactors"
+    ],
+    "skills": [
+      "SuccessFactors",
+      "English"
+    ],
+    "description_excerpt": "Location: 100% remote, seeking candidates located in LATAM. Contract Length: 3 months, with potential for extension. Contract Rate: $20-30 per hour in USD. Final rate will be determined based on relevant experience and overall fit for the position. NTT DATA is seeking a hands-on Change Management Consultant to support client-facing digital and organizational transformation initiatives across SAP, Salesforce, ERP, dat",
+    "match_terms": [
+      "SAP",
+      "SuccessFactors"
     ]
   },
   {
@@ -10364,6 +10649,37 @@
     ]
   },
   {
+    "id": "cb320334a7b618df",
+    "source": "remotefirst",
+    "title": "Salesforce Technical Architect",
+    "company": "NeuraFlash",
+    "url": "https://remotefirstjobs.com/companies/neuraflash/jobs/salesforce-technical-architect-903491",
+    "posted_at": null,
+    "locations": [
+      "United States"
+    ],
+    "primary_location": "United States",
+    "remote": true,
+    "salary_status": "Disclosed",
+    "salary_min": 94400,
+    "salary_max": 266300,
+    "salary_currency": null,
+    "salary_period": null,
+    "sap_focus": "SAP mentioned",
+    "role_family": "Architecture",
+    "seniority": "Mid / Unspecified",
+    "modules": [
+      "Unspecified SAP"
+    ],
+    "skills": [
+      "English"
+    ],
+    "description_excerpt": "Why NeuraFlash, Part of Accenture: At NeuraFlash, Part of Accenture, we are redefining the future of business through the power of AI and groundbreaking technologies like Agentforce. As a trusted leader in AI, AWS, and Salesforce innovation, we craft intelligent solutions—integrating Salesforce Einstein, Service Cloud Voice, Amazon Connect, Agentforce and more—to revolutionize workflows, elevate customer experiences,",
+    "match_terms": [
+      "SAP"
+    ]
+  },
+  {
     "id": "5aff76d1dbdad250",
     "source": "remotefirst",
     "title": "Salesforce Technical Architect",
@@ -10400,37 +10716,6 @@
     "title": "Salesforce Technical Architect",
     "company": "NeuraFlash",
     "url": "https://remotefirstjobs.com/companies/neuraflash/jobs/salesforce-technical-architect-898230",
-    "posted_at": null,
-    "locations": [
-      "United States"
-    ],
-    "primary_location": "United States",
-    "remote": true,
-    "salary_status": "Disclosed",
-    "salary_min": 94400,
-    "salary_max": 266300,
-    "salary_currency": null,
-    "salary_period": null,
-    "sap_focus": "SAP mentioned",
-    "role_family": "Architecture",
-    "seniority": "Mid / Unspecified",
-    "modules": [
-      "Unspecified SAP"
-    ],
-    "skills": [
-      "English"
-    ],
-    "description_excerpt": "Why NeuraFlash, Part of Accenture: At NeuraFlash, Part of Accenture, we are redefining the future of business through the power of AI and groundbreaking technologies like Agentforce. As a trusted leader in AI, AWS, and Salesforce innovation, we craft intelligent solutions—integrating Salesforce Einstein, Service Cloud Voice, Amazon Connect, Agentforce and more—to revolutionize workflows, elevate customer experiences,",
-    "match_terms": [
-      "SAP"
-    ]
-  },
-  {
-    "id": "dba9943eee51b418",
-    "source": "remotefirst",
-    "title": "Salesforce Technical Architect",
-    "company": "NeuraFlash",
-    "url": "https://remotefirstjobs.com/companies/neuraflash/jobs/salesforce-technical-architect-871416",
     "posted_at": null,
     "locations": [
       "United States"
@@ -11521,6 +11806,37 @@
     ]
   },
   {
+    "id": "50b204c480739e27",
+    "source": "remotefirst",
+    "title": "Senior Manager, Data Management",
+    "company": "Precision Medicine Group",
+    "url": "https://remotefirstjobs.com/companies/precision-medicine-group/jobs/senior-manager-data-management-903317",
+    "posted_at": null,
+    "locations": [
+      "United States"
+    ],
+    "primary_location": "United States",
+    "remote": true,
+    "salary_status": "Disclosed",
+    "salary_min": 133900,
+    "salary_max": 200900,
+    "salary_currency": null,
+    "salary_period": null,
+    "sap_focus": "SAP mentioned",
+    "role_family": "Data / Analytics",
+    "seniority": "Lead / Manager",
+    "modules": [
+      "Unspecified SAP"
+    ],
+    "skills": [
+      "English"
+    ],
+    "description_excerpt": "Position Summary: The Senior Manager, Data Management manages the day-to-day activities of the Data Management function in accordance with Standard Operating Procedures (SOPs), regulatory directives; and study specific plans with an emphasis on effective resourcing and development of personnel. Provides oversight and leading activities for data management projects; coordinates inter-departmental and client communicat",
+    "match_terms": [
+      "SAP"
+    ]
+  },
+  {
     "id": "d71ba68587ed6ee9",
     "source": "remotefirst",
     "title": "Python Developer (Integrations)",
@@ -11576,37 +11892,6 @@
       "English"
     ],
     "description_excerpt": "The organization Why Join Us? It’s More Than a Job in Retail, It’s Your Story. At Public Group, we believe in the power of our people in a sustainable way. That’s why we’re not just focused on what you do, but who you become. We’re committed to fueling your growth, because when you win, we all win. Imagine a place where you feel supported, valued, and empowered to make a real difference. A place where you can build a",
-    "match_terms": [
-      "SAP"
-    ]
-  },
-  {
-    "id": "a7e2e9b8d7d578bf",
-    "source": "remotefirst",
-    "title": "Corporate Account Manager",
-    "company": "Public Group",
-    "url": "https://remotefirstjobs.com/companies/public-group/jobs/corporate-account-manager-851285",
-    "posted_at": null,
-    "locations": [
-      "Greece"
-    ],
-    "primary_location": "Greece",
-    "remote": true,
-    "salary_status": "Not disclosed",
-    "salary_min": null,
-    "salary_max": null,
-    "salary_currency": null,
-    "salary_period": null,
-    "sap_focus": "SAP mentioned",
-    "role_family": "Data / Analytics",
-    "seniority": "Lead / Manager",
-    "modules": [
-      "Unspecified SAP"
-    ],
-    "skills": [
-      "English"
-    ],
-    "description_excerpt": "The Organization Why Join Us? It’s More Than a Job in Retail, It’s Your Story. At Public Group, we believe in the power of our people in a sustainable way. That’s why we’re not just focused on what you do, but who you become. We’re committed to fueling your growth, because when you win, we all win. Imagine a place where you feel supported, valued, and empowered to make a real difference. A place where you can build a",
     "match_terms": [
       "SAP"
     ]
@@ -12099,6 +12384,37 @@
     ]
   },
   {
+    "id": "2392e5d825284e19",
+    "source": "remotefirst",
+    "title": "eCom Consumer Service & Operations Senior Manager",
+    "company": "Salomon",
+    "url": "https://remotefirstjobs.com/companies/salomon/jobs/ecom-consumer-service-operations-senior-manager-903054",
+    "posted_at": null,
+    "locations": [
+      "France"
+    ],
+    "primary_location": "France",
+    "remote": true,
+    "salary_status": "Not disclosed",
+    "salary_min": null,
+    "salary_max": null,
+    "salary_currency": null,
+    "salary_period": null,
+    "sap_focus": "SAP mentioned",
+    "role_family": "Data / Analytics",
+    "seniority": "Lead / Manager",
+    "modules": [
+      "Unspecified SAP"
+    ],
+    "skills": [
+      "English"
+    ],
+    "description_excerpt": "Company Description Amer Sports is a sporting goods company with internationally recognized brands including Salomon, Arc’teryx, Peak Performance, Atomic and Wilson. “The Mountain Sport Company”, Salomon was born in 1947 in the heart of the French Alps and the birthplace of modern alpinism. Salomon’s commitment to innovative design and passion for mountain sports created a vast range of revolutionary new concepts in ",
+    "match_terms": [
+      "SAP"
+    ]
+  },
+  {
     "id": "87dd07a9bd2d3423",
     "source": "remotefirst",
     "title": "Sr. Project/Program Manager II",
@@ -12125,6 +12441,35 @@
       "Agile / Scrum"
     ],
     "description_excerpt": "Who we are Samsara (NYSE: IOT) is the pioneer of the Connected Operations™ Cloud, which is a platform that enables organizations that depend on physical operations to harness Internet of Things (IoT) data to develop actionable insights and improve their operations. At Samsara, we are helping improve the safety, efficiency and sustainability of the physical operations that power our global economy. Representing more t",
+    "match_terms": [
+      "SAP"
+    ]
+  },
+  {
+    "id": "9a8272df460ec573",
+    "source": "remotefirst",
+    "title": "Analyst, Order Management-Reporting",
+    "company": "Scout Motors Inc.",
+    "url": "https://remotefirstjobs.com/companies/scout-motors-inc/jobs/analyst-order-managementreporting-903498",
+    "posted_at": null,
+    "locations": [
+      "United States"
+    ],
+    "primary_location": "United States",
+    "remote": true,
+    "salary_status": "Disclosed",
+    "salary_min": 70000,
+    "salary_max": 85000,
+    "salary_currency": null,
+    "salary_period": null,
+    "sap_focus": "SAP mentioned",
+    "role_family": "Data / Analytics",
+    "seniority": "Mid / Unspecified",
+    "modules": [
+      "Unspecified SAP"
+    ],
+    "skills": [],
+    "description_excerpt": "Here at Scout Motors, we’re carrying forward the heritage of one of the most iconic American vehicles in history. A vehicle dating back to 1960. One that forged the path for future generations of rugged SUVs and trucks and will do so once again. But Scout is more than just a brand, it’s a legacy steeped in a culture of exploration, caretaking, and hard work. The Scout brand is all about respect. Respect for the past ",
     "match_terms": [
       "SAP"
     ]
@@ -12491,38 +12836,6 @@
     "description_excerpt": "Company Description Are you passionate about solving real business problems with Data and AI technologies? We are looking for a Senior Forward Deployed Engineer to join our Data & AI team and work directly with enterprise Customers across multiple industries. In this role, you will combine hands-on engineering, architecture design, and customer collaboration to deliver production-grade AI solutions. You will work in ",
     "match_terms": [
       "SAP"
-    ]
-  },
-  {
-    "id": "c8a8fcfb8fd42c01",
-    "source": "remotefirst",
-    "title": "Business Analyst / Business Consultant-B2B Commerce",
-    "company": "SkillNet Solutions, Inc.",
-    "url": "https://remotefirstjobs.com/companies/skillnet-solutions-inc/jobs/business-analyst-business-consultantb2b-commerce-856383",
-    "posted_at": null,
-    "locations": [
-      "Worldwide / Not specified"
-    ],
-    "primary_location": "Worldwide / Not specified",
-    "remote": true,
-    "salary_status": "Not disclosed",
-    "salary_min": null,
-    "salary_max": null,
-    "salary_currency": null,
-    "salary_period": null,
-    "sap_focus": "SAP module/technical requirement",
-    "role_family": "Technical / Development",
-    "seniority": "Lead / Manager",
-    "modules": [
-      "CRM / CX / Commerce"
-    ],
-    "skills": [
-      "Agile / Scrum"
-    ],
-    "description_excerpt": "Location: Remote US Type: Contractor Duration: 6 months Position Summary SkillNet Solutions is hiring a Business Analyst / Business Consultant to lead discovery and requirements definition for complex B2B ordering and commerce implementations. This role sits at the center of our client engagements — running discovery workshops directly with client stakeholders, translating business needs into functional requirements,",
-    "match_terms": [
-      "SAP",
-      "Hybris / Commerce Cloud"
     ]
   },
   {
@@ -12970,6 +13283,68 @@
     "skills": [
       "Agile / Scrum",
       "English"
+    ],
+    "description_excerpt": "Company Description Talan – Positive Innovation Talan is an international consulting group specializing in innovation and business transformation through technology. With over 7,200 consultants in 21 countries and a turnover of €850M, we are committed to delivering impactful, future-ready solutions. Talan at a Glance Headquartered in Paris and operating globally, Talan combines technology, innovation, and empowerment",
+    "match_terms": [
+      "SAP"
+    ]
+  },
+  {
+    "id": "b47936d71a794b7a",
+    "source": "remotefirst",
+    "title": "E-Commerce Manager",
+    "company": "Talan",
+    "url": "https://remotefirstjobs.com/companies/talan/jobs/ecommerce-manager-903480",
+    "posted_at": null,
+    "locations": [
+      "Poland"
+    ],
+    "primary_location": "Poland",
+    "remote": true,
+    "salary_status": "Not disclosed",
+    "salary_min": null,
+    "salary_max": null,
+    "salary_currency": null,
+    "salary_period": null,
+    "sap_focus": "SAP mentioned",
+    "role_family": "Technical / Development",
+    "seniority": "Lead / Manager",
+    "modules": [
+      "Unspecified SAP"
+    ],
+    "skills": [
+      "Agile / Scrum"
+    ],
+    "description_excerpt": "Company Description Talan – Positive Innovation Talan is an international consulting group specializing in innovation and business transformation through technology. With over 7,200 consultants in 21 countries and a turnover of €850M, we are committed to delivering impactful, future-ready solutions. Talan at a Glance Headquartered in Paris and operating globally, Talan combines technology, innovation, and empowerment",
+    "match_terms": [
+      "SAP"
+    ]
+  },
+  {
+    "id": "96facf539a8bd9a0",
+    "source": "remotefirst",
+    "title": "E-Commerce Manager",
+    "company": "Talan",
+    "url": "https://remotefirstjobs.com/companies/talan/jobs/ecommerce-manager-903475",
+    "posted_at": null,
+    "locations": [
+      "Poland"
+    ],
+    "primary_location": "Poland",
+    "remote": true,
+    "salary_status": "Not disclosed",
+    "salary_min": null,
+    "salary_max": null,
+    "salary_currency": null,
+    "salary_period": null,
+    "sap_focus": "SAP mentioned",
+    "role_family": "Technical / Development",
+    "seniority": "Lead / Manager",
+    "modules": [
+      "Unspecified SAP"
+    ],
+    "skills": [
+      "Agile / Scrum"
     ],
     "description_excerpt": "Company Description Talan – Positive Innovation Talan is an international consulting group specializing in innovation and business transformation through technology. With over 7,200 consultants in 21 countries and a turnover of €850M, we are committed to delivering impactful, future-ready solutions. Talan at a Glance Headquartered in Paris and operating globally, Talan combines technology, innovation, and empowerment",
     "match_terms": [
@@ -15600,6 +15975,38 @@
     ]
   },
   {
+    "id": "e0a6623e52220694",
+    "source": "remotefirst",
+    "title": "IT Procurement Specialist",
+    "company": "Xsolla",
+    "url": "https://remotefirstjobs.com/companies/xsolla/jobs/it-procurement-specialist-902973",
+    "posted_at": null,
+    "locations": [
+      "Canada"
+    ],
+    "primary_location": "Canada",
+    "remote": true,
+    "salary_status": "Disclosed",
+    "salary_min": 72803,
+    "salary_max": 88057,
+    "salary_currency": null,
+    "salary_period": null,
+    "sap_focus": "SAP module/technical requirement",
+    "role_family": "Data / Analytics",
+    "seniority": "Mid / Unspecified",
+    "modules": [
+      "MM / Procurement"
+    ],
+    "skills": [
+      "Ariba",
+      "English"
+    ],
+    "description_excerpt": "ABOUT YOU We are looking for a Procurement Specialist who is analytical, organized and a confident negotiator to join our Corporate IT team. The best candidate will be someone who thrives in a fast-paced, highly collaborative, and exceptionally dynamic setting and is excited to help build a scalable procurement function and bring every software purchase into one transparent process. Strong negotiation, analytical and",
+    "match_terms": [
+      "Ariba"
+    ]
+  },
+  {
     "id": "a0064403469bff87",
     "source": "remotefirst",
     "title": "Senior SAP Consultant - Germany",
@@ -16010,38 +16417,6 @@
     ]
   },
   {
-    "id": "339db3bd1502624b",
-    "source": "remotefirst",
-    "title": "Business Development Specialist (Americas)",
-    "company": "be one solutions",
-    "url": "https://remotefirstjobs.com/companies/be-one-solutions/jobs/business-development-specialist-americas-851763",
-    "posted_at": null,
-    "locations": [
-      "Worldwide / Not specified"
-    ],
-    "primary_location": "Worldwide / Not specified",
-    "remote": true,
-    "salary_status": "Not disclosed",
-    "salary_min": null,
-    "salary_max": null,
-    "salary_currency": null,
-    "salary_period": null,
-    "sap_focus": "SAP mentioned",
-    "role_family": "Technical / Development",
-    "seniority": "Mid / Unspecified",
-    "modules": [
-      "Unspecified SAP"
-    ],
-    "skills": [
-      "English"
-    ],
-    "description_excerpt": "Be One Solutions is a global ERP partner specializing in worldwide blueprints, implementations, and support. Headquartered in Switzerland, we have a team of local experts across 30+ countries, helping businesses of all sizes elevate their ERP implementations to the next level. At Be One Solutions, we believe in achieving new heights and celebrating success together. Our culture is built on care and collaboration, ens",
-    "match_terms": [
-      "SAP",
-      "Business One"
-    ]
-  },
-  {
     "id": "367314e71c7f9dd1",
     "source": "remotefirst",
     "title": "SAP Business One Senior Consultant (Australia)",
@@ -16272,6 +16647,37 @@
     ]
   },
   {
+    "id": "af4e9af8e47d7db2",
+    "source": "remotefirst",
+    "title": "Senior Manager, Data Management",
+    "company": "pfm medical, inc.",
+    "url": "https://remotefirstjobs.com/companies/pfm-medical-inc/jobs/senior-manager-data-management-903204",
+    "posted_at": null,
+    "locations": [
+      "United States"
+    ],
+    "primary_location": "United States",
+    "remote": true,
+    "salary_status": "Disclosed",
+    "salary_min": 133900,
+    "salary_max": 200900,
+    "salary_currency": null,
+    "salary_period": null,
+    "sap_focus": "SAP mentioned",
+    "role_family": "Data / Analytics",
+    "seniority": "Lead / Manager",
+    "modules": [
+      "Unspecified SAP"
+    ],
+    "skills": [
+      "English"
+    ],
+    "description_excerpt": "Position Summary: The Senior Manager, Data Management manages the day-to-day activities of the Data Management function in accordance with Standard Operating Procedures (SOPs), regulatory directives; and study specific plans with an emphasis on effective resourcing and development of personnel. Provides oversight and leading activities for data management projects; coordinates inter-departmental and client communicat",
+    "match_terms": [
+      "SAP"
+    ]
+  },
+  {
     "id": "351f9e1dbac1682b",
     "source": "remotefirst",
     "title": "IT Project Manager - Manufacturing (ERP/SAP)",
@@ -16372,6 +16778,35 @@
       "English"
     ],
     "description_excerpt": "Redefine the future of live entertainment tech Welcome to vivenu, the global leader in event ticketing tech and one of the world’s fastest-growing live entertainment tech firms. We are transforming event ticketing for global leaders like the Grammys, the Golden Globes, Stanford University and the Hockenheimring turning what was once a simple transaction into a strategic business advantage. Backed by over $65 million ",
+    "match_terms": [
+      "SAP"
+    ]
+  },
+  {
+    "id": "f1d9584e497be4bc",
+    "source": "remoteok",
+    "title": "Senior Manager, Technical Accounting",
+    "company": "NielsenIQ",
+    "url": "https://remoteOK.com/remote-jobs/remote-senior-manager-technical-accounting-nielseniq-1139263",
+    "posted_at": "2026-12-19T06:00:08+00:00",
+    "locations": [
+      "US Only"
+    ],
+    "primary_location": "US Only",
+    "remote": true,
+    "salary_status": "Disclosed",
+    "salary_min": 114800,
+    "salary_max": 170000,
+    "salary_currency": "USD",
+    "salary_period": "annual",
+    "sap_focus": "SAP mentioned",
+    "role_family": "Data / Analytics",
+    "seniority": "Lead / Manager",
+    "modules": [
+      "Unspecified SAP"
+    ],
+    "skills": [],
+    "description_excerpt": "Company Description Location: US-Remote, must be based in US at time of application R26_0030153 #LI-Remote Job Description NielsenIQ is a global measurement and data analytics company that provides the most complete and trusted view of consumers and markets worldwide. We provide accurate, actionable information and insights and a complete picture of the complex and changing marketplace that companies need to innovate",
     "match_terms": [
       "SAP"
     ]
