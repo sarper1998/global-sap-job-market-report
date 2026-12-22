@@ -31,35 +31,35 @@
     ]
   },
   {
-    "id": "bbcbcf7548b60d41",
+    "id": "9d37bcefcad45b0e",
     "source": "jobicy",
-    "title": "Coupa Technical Integration Consultant",
-    "company": "CrossCountry Consulting",
-    "url": "https://jobicy.com/jobs/161788-coupa-technical-integration-consultant",
-    "posted_at": "2026-12-14T03:21:42+00:00",
+    "title": "QA Automation Engineer, Oracle ERP",
+    "company": "Discord",
+    "url": "https://jobicy.com/jobs/170297-qa-automation-engineer-oracle-erp",
+    "posted_at": "2026-12-21T10:49:47+00:00",
     "locations": [
-      "Philippines"
+      "United States"
     ],
-    "primary_location": "Philippines",
+    "primary_location": "United States",
     "remote": true,
-    "salary_status": "Not disclosed",
-    "salary_min": null,
-    "salary_max": null,
-    "salary_currency": null,
-    "salary_period": null,
+    "salary_status": "Disclosed",
+    "salary_min": 156000,
+    "salary_max": 175500,
+    "salary_currency": "USD",
+    "salary_period": "annual",
     "sap_focus": "SAP module/technical requirement",
     "role_family": "Technical / Development",
     "seniority": "Mid / Unspecified",
     "modules": [
-      "MM / Procurement"
+      "S/4HANA"
     ],
     "skills": [
-      "Ariba"
+      "S/4HANA"
     ],
-    "description_excerpt": "By joining our rapidly growing Coupa practice you will serve as a trusted partner to our clients. You’ll bring your first-hand experience, unique perspectives, and functional and technical knowledge to deliver tailored integrated solutions that help our clients solve today's challenges and set the foundation for future success. With support from experienced leaders and a dedicated coach, you will join a collaborative",
+    "description_excerpt": "Discord has a highly engaged community of millions of daily active users who use the platform for many different reasons, but there’s one thing that nearly everyone does: play video games. Discord plays a uniquely important role in the future of gaming, and we are focused on making it easier and more fun for people to hang out before, during, and after playing games. We are seeking a QA Automation Engineer to join Di",
     "match_terms": [
       "SAP",
-      "Ariba"
+      "S/4HANA"
     ]
   },
   {
@@ -164,6 +164,35 @@
       "SAP",
       "S/4HANA",
       "SAP Analytics Cloud"
+    ]
+  },
+  {
+    "id": "df2fb43c660fcd46",
+    "source": "jobicy",
+    "title": "Customer Success Manager",
+    "company": "WorkWave",
+    "url": "https://jobicy.com/jobs/155978-customer-success-manager-53",
+    "posted_at": "2026-12-21T01:08:08+00:00",
+    "locations": [
+      "United States"
+    ],
+    "primary_location": "United States",
+    "remote": true,
+    "salary_status": "Disclosed",
+    "salary_min": 90000,
+    "salary_max": 100000,
+    "salary_currency": "USD",
+    "salary_period": "annual",
+    "sap_focus": "SAP mentioned",
+    "role_family": "Functional Consulting",
+    "seniority": "Lead / Manager",
+    "modules": [
+      "Unspecified SAP"
+    ],
+    "skills": [],
+    "description_excerpt": "At WorkWave, we are committed to empowering the hardworking service professionals who keep our world safe, clean, and beautiful. Through our powerful suite of software solutions, we give these business owners the tools they need to run their businesses more efficiently, increase profitability, and deliver exceptional service. We are seeking an experienced, results driven strategic Customer Success Manager (CSM) to dr",
+    "match_terms": [
+      "SAP"
     ]
   },
   {
@@ -16780,6 +16809,37 @@
     "description_excerpt": "Redefine the future of live entertainment tech Welcome to vivenu, the global leader in event ticketing tech and one of the world’s fastest-growing live entertainment tech firms. We are transforming event ticketing for global leaders like the Grammys, the Golden Globes, Stanford University and the Hockenheimring turning what was once a simple transaction into a strategic business advantage. Backed by over $65 million ",
     "match_terms": [
       "SAP"
+    ]
+  },
+  {
+    "id": "ce9972974ddc4a6f",
+    "source": "remoteok",
+    "title": "Senior Counsel II â Development Legal Business Partner",
+    "company": "Gilead",
+    "url": "https://remoteOK.com/remote-jobs/remote-senior-counsel-ii-development-legal-business-partner-gilead-1139315",
+    "posted_at": "2026-12-20T07:00:09+00:00",
+    "locations": [
+      "US Only"
+    ],
+    "primary_location": "US Only",
+    "remote": true,
+    "salary_status": "Mentioned in text",
+    "salary_min": null,
+    "salary_max": null,
+    "salary_currency": null,
+    "salary_period": null,
+    "sap_focus": "SAP module/technical requirement",
+    "role_family": "Data / Analytics",
+    "seniority": "Senior",
+    "modules": [
+      "HCM / SuccessFactors"
+    ],
+    "skills": [
+      "SuccessFactors"
+    ],
+    "description_excerpt": "At Gilead, weâre creating a healthier world for all people. For more than 35 years, weâve tackled diseases such as HIV, viral hepatitis, COVID-19 and cancer â working relentlessly to develop therapies that help improve lives and to ensure access to these therapies across the globe. We continue to fight against the worldâs biggest health challenges, and our mission requires collaboration, determination and a r",
+    "match_terms": [
+      "SuccessFactors"
     ]
   },
   {
