@@ -58,6 +58,35 @@
     ]
   },
   {
+    "id": "85bfc7ee41b39fab",
+    "source": "jobicy",
+    "title": "Staff Business Systems Engineer – Tax Technology",
+    "company": "CoreWeave",
+    "url": "https://jobicy.com/jobs/172037-staff-business-systems-engineer-tax-technology-2",
+    "posted_at": "2026-12-27T01:31:32+00:00",
+    "locations": [
+      "United States"
+    ],
+    "primary_location": "United States",
+    "remote": true,
+    "salary_status": "Disclosed",
+    "salary_min": 188000,
+    "salary_max": 275000,
+    "salary_currency": "USD",
+    "salary_period": "annual",
+    "sap_focus": "SAP module/technical requirement",
+    "role_family": "Technical / Development",
+    "seniority": "Lead / Manager",
+    "modules": [
+      "MM / Procurement"
+    ],
+    "skills": [],
+    "description_excerpt": "CoreWeave is The Essential Cloud for AI™. Built for pioneers by pioneers, CoreWeave delivers a platform of technology, tools, and teams that enables innovators to build and scale AI with confidence. Trusted by leading AI labs, startups, and global enterprises, CoreWeave combines superior infrastructure performance with deep technical expertise to accelerate breakthroughs and turn compute into capability. Founded in 2",
+    "match_terms": [
+      "SAP"
+    ]
+  },
+  {
     "id": "fd254dc5fdf55128",
     "source": "jobicy",
     "title": "Coupa Post-Production Support (PPS) Manager",
@@ -153,6 +182,37 @@
     ]
   },
   {
+    "id": "a6056862b99f0773",
+    "source": "jobicy",
+    "title": "ERP Product Manager",
+    "company": "Element Solutions Inc.",
+    "url": "https://jobicy.com/jobs/172254-erp-product-manager",
+    "posted_at": "2026-12-27T19:45:47+00:00",
+    "locations": [
+      "United States"
+    ],
+    "primary_location": "United States",
+    "remote": true,
+    "salary_status": "Disclosed",
+    "salary_min": 125000,
+    "salary_max": 145000,
+    "salary_currency": "USD",
+    "salary_period": "annual",
+    "sap_focus": "SAP mentioned",
+    "role_family": "Technical / Development",
+    "seniority": "Lead / Manager",
+    "modules": [
+      "Unspecified SAP"
+    ],
+    "skills": [
+      "Agile / Scrum"
+    ],
+    "description_excerpt": "Who is Element? We serve as a partner at the intersection of innovation and our clients' needs, efficiently crafting meaningful user experiences for government and commercial customers. By breaking down complex problems to their fundamental elements, we create modern digital solutions that drive efficiencies, maximize taxpayer dollars, and deliver essential outcomes that serve the people. Why Work at Element? Make an",
+    "match_terms": [
+      "SAP"
+    ]
+  },
+  {
     "id": "5a010c478814e8e5",
     "source": "jobicy",
     "title": "Manager, Sales Engineering Specialists",
@@ -240,37 +300,6 @@
     "match_terms": [
       "SAP",
       "S/4HANA"
-    ]
-  },
-  {
-    "id": "6fe162050dd0f0f3",
-    "source": "jobicy",
-    "title": "Senior Corporate Accounting & Compliance Analyst II",
-    "company": "NerdWallet",
-    "url": "https://jobicy.com/jobs/163650-senior-corporate-accounting-compliance-analyst-ii",
-    "posted_at": "2026-12-22T02:38:36+00:00",
-    "locations": [
-      "United States"
-    ],
-    "primary_location": "United States",
-    "remote": true,
-    "salary_status": "Disclosed",
-    "salary_min": 85000,
-    "salary_max": 150000,
-    "salary_currency": "USD",
-    "salary_period": "annual",
-    "sap_focus": "SAP mentioned",
-    "role_family": "Technical / Development",
-    "seniority": "Lead / Manager",
-    "modules": [
-      "Unspecified SAP"
-    ],
-    "skills": [
-      "English"
-    ],
-    "description_excerpt": "At NerdWallet , we’re on a mission to bring clarity to all of life’s financial decisions and every great mission needs a team of exceptional Nerds. We’ve built an inclusive, flexible, and candid culture where you’re empowered to grow, take smart risks, and be unapologetically yourself (cape optional). Whether remote or in-office, we support how you thrive best. We invest in your well-being, development, and ability t",
-    "match_terms": [
-      "SAP"
     ]
   },
   {
@@ -455,6 +484,129 @@
     ],
     "skills": [],
     "description_excerpt": "Tines is the complete environment for enterprise AI, trusted by organizations like Reddit, SAP, Mars, Fin, and Headspace. Tines gives all teams a safe, scalable way to turn their expertise into software, whatever their technical background. Since its founding in 2018, Tines has enabled over 600 enterprise customers to run their most important work, where reliability and security aren't optional. From IT and business ",
+    "match_terms": [
+      "SAP"
+    ]
+  },
+  {
+    "id": "874d857ef0c3e162",
+    "source": "jobicy",
+    "title": "Senior Partner Marketing Manager",
+    "company": "Tines",
+    "url": "https://jobicy.com/jobs/172306-senior-partner-marketing-manager",
+    "posted_at": "2026-12-28T00:02:06+00:00",
+    "locations": [
+      "United States"
+    ],
+    "primary_location": "United States",
+    "remote": true,
+    "salary_status": "Not disclosed",
+    "salary_min": null,
+    "salary_max": null,
+    "salary_currency": null,
+    "salary_period": null,
+    "sap_focus": "SAP mentioned",
+    "role_family": "Support / Operations",
+    "seniority": "Lead / Manager",
+    "modules": [
+      "Unspecified SAP"
+    ],
+    "skills": [],
+    "description_excerpt": "Tines is the complete environment for enterprise AI, trusted by organizations like Reddit, SAP, Mars, Fin, and Headspace. Tines gives all teams a safe, scalable way to turn their expertise into software, whatever their technical background. Since its founding in 2018, Tines has enabled over 600 enterprise customers to run their most important work, where reliability and security aren't optional. From IT and business ",
+    "match_terms": [
+      "SAP"
+    ]
+  },
+  {
+    "id": "e9a40aa665ac2085",
+    "source": "jobicy",
+    "title": "Staff GRC Analyst",
+    "company": "Tines",
+    "url": "https://jobicy.com/jobs/172314-staff-grc-analyst-2",
+    "posted_at": "2026-12-28T00:02:33+00:00",
+    "locations": [
+      "United States"
+    ],
+    "primary_location": "United States",
+    "remote": true,
+    "salary_status": "Disclosed",
+    "salary_min": 215000,
+    "salary_max": 230000,
+    "salary_currency": "USD",
+    "salary_period": "annual",
+    "sap_focus": "SAP module/technical requirement",
+    "role_family": "Basis / Security",
+    "seniority": "Lead / Manager",
+    "modules": [
+      "Basis / Security"
+    ],
+    "skills": [
+      "GRC / Security"
+    ],
+    "description_excerpt": "Tines is the complete environment for enterprise AI, trusted by organizations like Reddit, SAP, Mars, Fin, and Headspace. Tines gives all teams a safe, scalable way to turn their expertise into software, whatever their technical background. Since its founding in 2018, Tines has enabled over 600 enterprise customers to run their most important work, where reliability and security aren't optional. From IT and business ",
+    "match_terms": [
+      "SAP"
+    ]
+  },
+  {
+    "id": "8bd605e640ddf219",
+    "source": "jobicy",
+    "title": "Business Analyst (Mexico Based) - Global Services Company",
+    "company": "Truelogic",
+    "url": "https://jobicy.com/jobs/172055-business-analyst-mexico-based-global-services-company-2",
+    "posted_at": "2026-12-27T02:41:22+00:00",
+    "locations": [
+      "Mexico"
+    ],
+    "primary_location": "Mexico",
+    "remote": true,
+    "salary_status": "Not disclosed",
+    "salary_min": null,
+    "salary_max": null,
+    "salary_currency": null,
+    "salary_period": null,
+    "sap_focus": "SAP module/technical requirement",
+    "role_family": "Technical / Development",
+    "seniority": "Lead / Manager",
+    "modules": [
+      "S/4HANA"
+    ],
+    "skills": [
+      "S/4HANA",
+      "Agile / Scrum",
+      "English"
+    ],
+    "description_excerpt": "About Truelogic At Truelogic we are a leading provider of nearshore staff augmentation services headquartered in New York. For over two decades, we’ve been delivering top-tier technology solutions to companies of all sizes, from innovative startups to industry leaders, helping them achieve their digital transformation goals. Our team of 600+ highly skilled tech professionals, based in Latin America, drives digital di",
+    "match_terms": [
+      "SAP",
+      "S/4HANA"
+    ]
+  },
+  {
+    "id": "0673372be846d5a0",
+    "source": "jobicy",
+    "title": "Event Manager - Contract",
+    "company": "WalkMe",
+    "url": "https://jobicy.com/jobs/172248-event-manager-contract",
+    "posted_at": "2026-12-27T19:08:19+00:00",
+    "locations": [
+      "United States"
+    ],
+    "primary_location": "United States",
+    "remote": true,
+    "salary_status": "Not disclosed",
+    "salary_min": null,
+    "salary_max": null,
+    "salary_currency": null,
+    "salary_period": null,
+    "sap_focus": "SAP mentioned",
+    "role_family": "Functional Consulting",
+    "seniority": "Lead / Manager",
+    "modules": [
+      "Unspecified SAP"
+    ],
+    "skills": [],
+    "description_excerpt": "Industry leader? Well, how about an industry creator?! WalkMe , an SAP company, pioneered the world's leading Digital Adoption Platform, helping organizations navigate change across any application or system. Today it is the platform that drives AI adoption across the enterprise. Enterprise work stays fragmented across applications, and that fragmentation compounds as AI advances. Traditional training and vendor-prov",
     "match_terms": [
       "SAP"
     ]
@@ -706,6 +858,35 @@
     "salary_status": "Disclosed",
     "salary_min": 130000,
     "salary_max": 140000,
+    "salary_currency": "USD",
+    "salary_period": "annual",
+    "sap_focus": "SAP mentioned",
+    "role_family": "Data / Analytics",
+    "seniority": "Lead / Manager",
+    "modules": [
+      "Unspecified SAP"
+    ],
+    "skills": [],
+    "description_excerpt": "iFIT ’s vision is to create the world's most holistic health and fitness platform, integrating all elements of health - physical fitness, mental health, nutrition and active recovery - into a seamless interactive experience. We develop proprietary software that learns and adjusts to the habits of each person as it delivers immersive content that guides them on their own individual fitness journey. We are currently se",
+    "match_terms": [
+      "SAP"
+    ]
+  },
+  {
+    "id": "5a333a478397268d",
+    "source": "jobicy",
+    "title": "Sr. Manager, Supply Planning",
+    "company": "iFIT",
+    "url": "https://jobicy.com/jobs/172312-sr-manager-supply-planning",
+    "posted_at": "2026-12-28T00:02:14+00:00",
+    "locations": [
+      "United States"
+    ],
+    "primary_location": "United States",
+    "remote": true,
+    "salary_status": "Disclosed",
+    "salary_min": 135000,
+    "salary_max": 145000,
     "salary_currency": "USD",
     "salary_period": "annual",
     "sap_focus": "SAP mentioned",
@@ -1308,6 +1489,39 @@
     ]
   },
   {
+    "id": "60ed081688361afe",
+    "source": "remotefirst",
+    "title": "Finance Systems Senior Analyst",
+    "company": "Apollo.io",
+    "url": "https://remotefirstjobs.com/companies/apollo-io/jobs/finance-systems-senior-analyst-906870",
+    "posted_at": null,
+    "locations": [
+      "United States"
+    ],
+    "primary_location": "United States",
+    "remote": true,
+    "salary_status": "Not disclosed",
+    "salary_min": null,
+    "salary_max": null,
+    "salary_currency": null,
+    "salary_period": null,
+    "sap_focus": "SAP module/technical requirement",
+    "role_family": "Technical / Development",
+    "seniority": "Senior",
+    "modules": [
+      "MM / Procurement"
+    ],
+    "skills": [
+      "Ariba",
+      "Concur"
+    ],
+    "description_excerpt": "We’re seeking a Finance Systems Senior Analyst to join our Finance team. You will own the systems behind every purchase request, vendor, contract, invoice, corporate card, and trip at Apollo: Zip, Navan, Brex, Ramp, and the buy side of Ironclad, plus their integrations with NetSuite. This is a hands-on role for someone who thinks like a finance operator and works like a systems administrator. You’ll configure workflo",
+    "match_terms": [
+      "Ariba",
+      "Concur"
+    ]
+  },
+  {
     "id": "b41251f458efb59d",
     "source": "remotefirst",
     "title": "Enterprise Account Executive - US",
@@ -1771,6 +1985,35 @@
       "UI5",
       "BTP",
       "HANA"
+    ]
+  },
+  {
+    "id": "d99c00c30796e9d9",
+    "source": "remotefirst",
+    "title": "Sr. Logistics Enablement Manager",
+    "company": "Bevi",
+    "url": "https://remotefirstjobs.com/companies/bevi/jobs/sr-logistics-enablement-manager-907232",
+    "posted_at": null,
+    "locations": [
+      "United States"
+    ],
+    "primary_location": "United States",
+    "remote": true,
+    "salary_status": "Disclosed",
+    "salary_min": 117045,
+    "salary_max": 144585,
+    "salary_currency": null,
+    "salary_period": null,
+    "sap_focus": "SAP mentioned",
+    "role_family": "Data / Analytics",
+    "seniority": "Lead / Manager",
+    "modules": [
+      "Unspecified SAP"
+    ],
+    "skills": [],
+    "description_excerpt": "Bevi is on a mission to transform how beverages are delivered and consumed. Our connected beverage platform eliminates the need for single-use bottles and cans, making it easy, fun, and sustainable to stay hydrated. As the category leader in IoT-enabled beverage technology, we’re building a future where Bevi machines are everywhere people live, work, and connect. We’ve raised over $160M in venture capital, serve thou",
+    "match_terms": [
+      "SAP"
     ]
   },
   {
@@ -3068,6 +3311,125 @@
     ],
     "skills": [],
     "description_excerpt": "Job Description CSCI is seeking an experienced Systems/Technology Analyst to support a Financial Management System Consolidation Analysis and Roadmap initiative. These professionals will play a critical role in evaluating existing financial management technology environments, identifying system and integration opportunities, assessing modernization approaches, and developing actionable implementation roadmaps. The id",
+    "match_terms": [
+      "SAP"
+    ]
+  },
+  {
+    "id": "14cc4cef016c951c",
+    "source": "remotefirst",
+    "title": "Partner Success Manager - Solutions Architect",
+    "company": "CaptivateIQ",
+    "url": "https://remotefirstjobs.com/companies/captivateiq/jobs/partner-success-manager-solutions-architect-906759",
+    "posted_at": null,
+    "locations": [
+      "United States",
+      "Canada"
+    ],
+    "primary_location": "United States",
+    "remote": true,
+    "salary_status": "Not disclosed",
+    "salary_min": null,
+    "salary_max": null,
+    "salary_currency": null,
+    "salary_period": null,
+    "sap_focus": "SAP mentioned",
+    "role_family": "Architecture",
+    "seniority": "Lead / Manager",
+    "modules": [
+      "Unspecified SAP"
+    ],
+    "skills": [],
+    "description_excerpt": "CaptivateIQ is transforming the way companies plan, manage, and optimize sales performance. We started by revolutionizing incentive compensation management, and now we’re expanding our platform to solve broader sales planning challenges. Recognized by industry analysts like Forrester and G2 and backed by top-tier investors, including Sequoia, ICONIQ, Accel, and Sapphire Ventures, we empower high-growth companies like",
+    "match_terms": [
+      "SAP"
+    ]
+  },
+  {
+    "id": "ba60ad302e08e2be",
+    "source": "remotefirst",
+    "title": "Principal Professional Services Consultant",
+    "company": "CaptivateIQ",
+    "url": "https://remotefirstjobs.com/companies/captivateiq/jobs/principal-professional-services-consultant-906752",
+    "posted_at": null,
+    "locations": [
+      "United States",
+      "Canada"
+    ],
+    "primary_location": "United States",
+    "remote": true,
+    "salary_status": "Not disclosed",
+    "salary_min": null,
+    "salary_max": null,
+    "salary_currency": null,
+    "salary_period": null,
+    "sap_focus": "SAP mentioned",
+    "role_family": "Data / Analytics",
+    "seniority": "Lead / Manager",
+    "modules": [
+      "Unspecified SAP"
+    ],
+    "skills": [],
+    "description_excerpt": "CaptivateIQ is transforming the way companies plan, manage, and optimize sales performance. We started by revolutionizing incentive compensation management, and now we’re expanding our platform to solve broader sales planning challenges. Recognized by industry analysts like Forrester and G2 and backed by top-tier investors, including Sequoia, ICONIQ, Accel, and Sapphire Ventures, we empower high-growth companies like",
+    "match_terms": [
+      "SAP"
+    ]
+  },
+  {
+    "id": "b1d8c2782643813d",
+    "source": "remotefirst",
+    "title": "Senior Professional Services Consultant",
+    "company": "CaptivateIQ",
+    "url": "https://remotefirstjobs.com/companies/captivateiq/jobs/senior-professional-services-consultant-906786",
+    "posted_at": null,
+    "locations": [
+      "United States",
+      "Canada"
+    ],
+    "primary_location": "United States",
+    "remote": true,
+    "salary_status": "Not disclosed",
+    "salary_min": null,
+    "salary_max": null,
+    "salary_currency": null,
+    "salary_period": null,
+    "sap_focus": "SAP mentioned",
+    "role_family": "Data / Analytics",
+    "seniority": "Senior",
+    "modules": [
+      "Unspecified SAP"
+    ],
+    "skills": [],
+    "description_excerpt": "CaptivateIQ is transforming the way companies plan, manage, and optimize sales performance. We started by revolutionizing incentive compensation management, and now we’re expanding our platform to solve broader sales planning challenges. Recognized by industry analysts like Forrester and G2 and backed by top-tier investors, including Sequoia, ICONIQ, Accel, and Sapphire Ventures, we empower high-growth companies like",
+    "match_terms": [
+      "SAP"
+    ]
+  },
+  {
+    "id": "79679e97571de2ea",
+    "source": "remotefirst",
+    "title": "Senior Technical Solutions Consultant",
+    "company": "CaptivateIQ",
+    "url": "https://remotefirstjobs.com/companies/captivateiq/jobs/senior-technical-solutions-consultant-906810",
+    "posted_at": null,
+    "locations": [
+      "Poland"
+    ],
+    "primary_location": "Poland",
+    "remote": true,
+    "salary_status": "Not disclosed",
+    "salary_min": null,
+    "salary_max": null,
+    "salary_currency": null,
+    "salary_period": null,
+    "sap_focus": "SAP mentioned",
+    "role_family": "Data / Analytics",
+    "seniority": "Senior",
+    "modules": [
+      "Unspecified SAP"
+    ],
+    "skills": [],
+    "description_excerpt": "As a Senior Technical Solutions Consultant , you’ll play a key role on our Global Support team, helping customers solve complex technical challenges across CaptivateIQ’s platform. You’ll take ownership of challenging issues involving calculations, configuration, data modeling, integrations , and product functionality. You will be working closely with customers and internal teams to identify root causes and deliver ef",
     "match_terms": [
       "SAP"
     ]
@@ -4918,37 +5280,6 @@
     ]
   },
   {
-    "id": "e88875e4e0f237d5",
-    "source": "remotefirst",
-    "title": "Maintenance Warranty and Repairable Clerk - Remote work",
-    "company": "Dexterra Group",
-    "url": "https://remotefirstjobs.com/companies/dexterra-group/jobs/maintenance-warranty-and-repairable-clerk-remote-work-866171",
-    "posted_at": null,
-    "locations": [
-      "Canada"
-    ],
-    "primary_location": "Canada",
-    "remote": true,
-    "salary_status": "Not disclosed",
-    "salary_min": null,
-    "salary_max": null,
-    "salary_currency": null,
-    "salary_period": null,
-    "sap_focus": "SAP mentioned",
-    "role_family": "Functional Consulting",
-    "seniority": "Mid / Unspecified",
-    "modules": [
-      "Unspecified SAP"
-    ],
-    "skills": [
-      "English"
-    ],
-    "description_excerpt": "Description de l’entreprise QUI SOMMES-NOUS? Certifiée comme Great Place to Work®, Dexterra Group est une entreprise en plein essor, financièrement solide et cotée en bourse (TSX:DXT) avec une présence étendue à travers l’Amérique du Nord. Nous visons à offrir à nos gens plus qu’un simple emploi - nous offrons des opportunités dans une culture qui promeut la stabilité, la diversité et l’inclusion, la camaraderie, la ",
-    "match_terms": [
-      "SAP"
-    ]
-  },
-  {
     "id": "c9a6d2dd88650cda",
     "source": "remotefirst",
     "title": "QA Automation Engineer, Oracle ERP",
@@ -5041,6 +5372,64 @@
     ],
     "skills": [],
     "description_excerpt": "About Distru Distru is the #1 ERP in the cannabis industry with $15B in sales processed through our platform. We’ve built a battle-tested ERP and B2B eCommerce platform that powers inventory, manufacturing, sales, and logistics, and we’re now building AI infrastructure on top of it to give commercial businesses their all-in-one AI stack. We’re growing and profitable, with 5 ⁄ 5 stars on Glassdoor. Our investors inclu",
+    "match_terms": [
+      "SAP"
+    ]
+  },
+  {
+    "id": "a01bdacd69532374",
+    "source": "remotefirst",
+    "title": "Ethics & Compliance Lead, Operations & AI (x/f/m)",
+    "company": "Doctolib",
+    "url": "https://remotefirstjobs.com/companies/doctolib/jobs/ethics-compliance-lead-operations-ai-xfm-906722",
+    "posted_at": null,
+    "locations": [
+      "France"
+    ],
+    "primary_location": "France",
+    "remote": true,
+    "salary_status": "Not disclosed",
+    "salary_min": null,
+    "salary_max": null,
+    "salary_currency": null,
+    "salary_period": null,
+    "sap_focus": "SAP mentioned",
+    "role_family": "Data / Analytics",
+    "seniority": "Lead / Manager",
+    "modules": [
+      "Unspecified SAP"
+    ],
+    "skills": [],
+    "description_excerpt": "L’équipe L’équipe Ethics & Compliance de Doctolib, rattachée à la Direction juridique, contribue à faire de l’intégrité un élément essentiel de notre développement, dans nos relations avec les professionnels de santé, nos partenaires, nos fournisseurs et les acteurs publics, en France, en Allemagne, en Italie et aux Pays-Bas. Alors que Doctolib poursuit sa croissance, nous renforçons notre programme d’éthique et de c",
+    "match_terms": [
+      "SAP"
+    ]
+  },
+  {
+    "id": "c1a4da4a854338ca",
+    "source": "remotefirst",
+    "title": "General Accountant Lead & Analyst (x/f/m)",
+    "company": "Doctolib",
+    "url": "https://remotefirstjobs.com/companies/doctolib/jobs/general-accountant-lead-analyst-xfm-906552",
+    "posted_at": null,
+    "locations": [
+      "France"
+    ],
+    "primary_location": "France",
+    "remote": true,
+    "salary_status": "Not disclosed",
+    "salary_min": null,
+    "salary_max": null,
+    "salary_currency": null,
+    "salary_period": null,
+    "sap_focus": "SAP mentioned",
+    "role_family": "Data / Analytics",
+    "seniority": "Lead / Manager",
+    "modules": [
+      "Unspecified SAP"
+    ],
+    "skills": [],
+    "description_excerpt": "Vos missions Notre équipe Finance SSC (Shared Service Center) réinvente la comptabilité chez Doctolib. Là où la plupart des entreprises commencent à peine à mentionner l’IA dans leurs fiches de poste comptables, nous l’intégrons déjà au cœur de nos processus. Nous sommes en avance sur le marché — et nous assumons cette ambition. Nous recherchons un(e) General Accountant Lead & Analyst pour rejoindre l’équipe General ",
     "match_terms": [
       "SAP"
     ]
@@ -7116,6 +7505,64 @@
     ]
   },
   {
+    "id": "64c662deb4f5b086",
+    "source": "remotefirst",
+    "title": "Structural Project Manager",
+    "company": "LPA, Inc.",
+    "url": "https://remotefirstjobs.com/companies/lpa-inc/jobs/structural-project-manager-906844",
+    "posted_at": null,
+    "locations": [
+      "United States"
+    ],
+    "primary_location": "United States",
+    "remote": true,
+    "salary_status": "Not disclosed",
+    "salary_min": null,
+    "salary_max": null,
+    "salary_currency": null,
+    "salary_period": null,
+    "sap_focus": "SAP mentioned",
+    "role_family": "Project / Program",
+    "seniority": "Lead / Manager",
+    "modules": [
+      "Unspecified SAP"
+    ],
+    "skills": [],
+    "description_excerpt": "Join the firm AIA calls “a trailblazer in sustainable, high-performance architecture.” Winner of the AIA 2025 Firm Award, we’re an integrated collective of designers and researchers united in a mission to eliminate carbon emissions and build a more equitable, livable future. LPA is seeking a passionate and ambitious Structural Engineering Project Manager to lead a team in the design and management of major projects. ",
+    "match_terms": [
+      "SAP"
+    ]
+  },
+  {
+    "id": "f4bd316d52f87502",
+    "source": "remotefirst",
+    "title": "Structural Project Manager",
+    "company": "LPA, Inc.",
+    "url": "https://remotefirstjobs.com/companies/lpa-inc/jobs/structural-project-manager-906634",
+    "posted_at": null,
+    "locations": [
+      "United States"
+    ],
+    "primary_location": "United States",
+    "remote": true,
+    "salary_status": "Not disclosed",
+    "salary_min": null,
+    "salary_max": null,
+    "salary_currency": null,
+    "salary_period": null,
+    "sap_focus": "SAP mentioned",
+    "role_family": "Project / Program",
+    "seniority": "Lead / Manager",
+    "modules": [
+      "Unspecified SAP"
+    ],
+    "skills": [],
+    "description_excerpt": "Join the firm AIA calls “a trailblazer in sustainable, high-performance architecture.” Winner of the AIA 2025 Firm Award, we’re an integrated collective of designers and researchers united in a mission to eliminate carbon emissions and build a more equitable, livable future. LPA is seeking a passionate and ambitious Structural Engineering Project Manager to lead a team in the design and management of major projects. ",
+    "match_terms": [
+      "SAP"
+    ]
+  },
+  {
     "id": "0cc45b901389ccfb",
     "source": "remotefirst",
     "title": "Senior Integration Engineer",
@@ -7342,35 +7789,6 @@
       "SAP",
       "S/4HANA",
       "BTP"
-    ]
-  },
-  {
-    "id": "180042d16120bd56",
-    "source": "remotefirst",
-    "title": "Sales Engineer - US Remote",
-    "company": "M-Files",
-    "url": "https://remotefirstjobs.com/companies/m-files/jobs/sales-engineer-us-remote-872824",
-    "posted_at": null,
-    "locations": [
-      "United States"
-    ],
-    "primary_location": "United States",
-    "remote": true,
-    "salary_status": "Not disclosed",
-    "salary_min": null,
-    "salary_max": null,
-    "salary_currency": null,
-    "salary_period": null,
-    "sap_focus": "SAP mentioned",
-    "role_family": "Technical / Development",
-    "seniority": "Lead / Manager",
-    "modules": [
-      "Unspecified SAP"
-    ],
-    "skills": [],
-    "description_excerpt": "APPLICATION DEADLINE: We encourage you to apply soon if interested, this role will be taken offline based on applicant volume. Who We Are M-Files is the leading platform for AI-native information management. Its metadata-driven architecture, embedded workflow engine and built-in AI (including the Aino assistant) let customers find information faster, automate business processes, and strengthen security and compliance",
-    "match_terms": [
-      "SAP"
     ]
   },
   {
@@ -10646,35 +11064,6 @@
     ]
   },
   {
-    "id": "f2947a229c54d891",
-    "source": "remotefirst",
-    "title": "Senior Staff Consultant ,SAP Analytics Data Manageme",
-    "company": "Nagarro",
-    "url": "https://remotefirstjobs.com/companies/nagarro/jobs/senior-staff-consultant-sap-analytics-data-manageme-873044",
-    "posted_at": null,
-    "locations": [
-      "India"
-    ],
-    "primary_location": "India",
-    "remote": true,
-    "salary_status": "Not disclosed",
-    "salary_min": null,
-    "salary_max": null,
-    "salary_currency": null,
-    "salary_period": null,
-    "sap_focus": "Core SAP delivery role",
-    "role_family": "Data / Analytics",
-    "seniority": "Lead / Manager",
-    "modules": [
-      "Unspecified SAP"
-    ],
-    "skills": [],
-    "description_excerpt": "Company Description 👋🏼 We’re Nagarro. We are a digital product engineering company that is scaling in a big way! We build products, services, and experiences that inspire, excite, and delight. We work at scale — across all devices and digital mediums, and our people exist everywhere in the world (18,000+ experts across 33 countries, to be exact). Our work culture is dynamic and non-hierarchical. We’re looking for gre",
-    "match_terms": [
-      "SAP"
-    ]
-  },
-  {
     "id": "0034c718383ab1b8",
     "source": "remotefirst",
     "title": "Senior Staff Consultant ,SAP Basis",
@@ -10702,35 +11091,6 @@
     "match_terms": [
       "SAP",
       "SAP Basis"
-    ]
-  },
-  {
-    "id": "dad623fafe03b777",
-    "source": "remotefirst",
-    "title": "Senior Staff Consultant ,SAP Financial Management",
-    "company": "Nagarro",
-    "url": "https://remotefirstjobs.com/companies/nagarro/jobs/senior-staff-consultant-sap-financial-management-867304",
-    "posted_at": null,
-    "locations": [
-      "Worldwide / Not specified"
-    ],
-    "primary_location": "Worldwide / Not specified",
-    "remote": true,
-    "salary_status": "Not disclosed",
-    "salary_min": null,
-    "salary_max": null,
-    "salary_currency": null,
-    "salary_period": null,
-    "sap_focus": "Core SAP delivery role",
-    "role_family": "Functional Consulting",
-    "seniority": "Lead / Manager",
-    "modules": [
-      "Unspecified SAP"
-    ],
-    "skills": [],
-    "description_excerpt": "Company Description 👋🏼 We’re Nagarro. We are a digital product engineering company that is scaling in a big way! We build products, services, and experiences that inspire, excite, and delight. We work at scale — across all devices and digital mediums, and our people exist everywhere in the world (18,000+ experts across 33 countries, to be exact). Our work culture is dynamic and non-hierarchical. We’re looking for gre",
-    "match_terms": [
-      "SAP"
     ]
   },
   {
@@ -11429,37 +11789,6 @@
     ]
   },
   {
-    "id": "329683cb5dbff248",
-    "source": "remotefirst",
-    "title": "Salesforce Data Architect, Revenue Solutions",
-    "company": "NeuraFlash",
-    "url": "https://remotefirstjobs.com/companies/neuraflash/jobs/salesforce-data-architect-revenue-solutions-867416",
-    "posted_at": null,
-    "locations": [
-      "United States"
-    ],
-    "primary_location": "United States",
-    "remote": true,
-    "salary_status": "Not disclosed",
-    "salary_min": null,
-    "salary_max": null,
-    "salary_currency": null,
-    "salary_period": null,
-    "sap_focus": "SAP mentioned",
-    "role_family": "Architecture",
-    "seniority": "Mid / Unspecified",
-    "modules": [
-      "Unspecified SAP"
-    ],
-    "skills": [
-      "Agile / Scrum"
-    ],
-    "description_excerpt": "Why NeuraFlash, Part of Accenture: At NeuraFlash, Part of Accenture, we are redefining the future of business through the power of AI and groundbreaking technologies like Agentforce. As a trusted leader in AI, AWS, and Salesforce innovation, we craft intelligent solutions—integrating Salesforce Einstein, Service Cloud Voice, Amazon Connect, Agentforce and more—to revolutionize workflows, elevate customer experiences,",
-    "match_terms": [
-      "SAP"
-    ]
-  },
-  {
     "id": "cb320334a7b618df",
     "source": "remotefirst",
     "title": "Salesforce Technical Architect",
@@ -11536,37 +11865,6 @@
     "salary_status": "Disclosed",
     "salary_min": 94400,
     "salary_max": 266300,
-    "salary_currency": null,
-    "salary_period": null,
-    "sap_focus": "SAP mentioned",
-    "role_family": "Architecture",
-    "seniority": "Mid / Unspecified",
-    "modules": [
-      "Unspecified SAP"
-    ],
-    "skills": [
-      "English"
-    ],
-    "description_excerpt": "Why NeuraFlash, Part of Accenture: At NeuraFlash, Part of Accenture, we are redefining the future of business through the power of AI and groundbreaking technologies like Agentforce. As a trusted leader in AI, AWS, and Salesforce innovation, we craft intelligent solutions—integrating Salesforce Einstein, Service Cloud Voice, Amazon Connect, Agentforce and more—to revolutionize workflows, elevate customer experiences,",
-    "match_terms": [
-      "SAP"
-    ]
-  },
-  {
-    "id": "d11f895cde2b0fae",
-    "source": "remotefirst",
-    "title": "Salesforce Technical Architect",
-    "company": "NeuraFlash",
-    "url": "https://remotefirstjobs.com/companies/neuraflash/jobs/salesforce-technical-architect-871406",
-    "posted_at": null,
-    "locations": [
-      "Canada"
-    ],
-    "primary_location": "Canada",
-    "remote": true,
-    "salary_status": "Not disclosed",
-    "salary_min": null,
-    "salary_max": null,
     "salary_currency": null,
     "salary_period": null,
     "sap_focus": "SAP mentioned",
@@ -12082,11 +12380,74 @@
     ]
   },
   {
-    "id": "219bf7d77770583b",
+    "id": "7ec0db0a66c1007d",
     "source": "remotefirst",
-    "title": "Forward Deployed Engineer",
-    "company": "PartsBase Inc.",
-    "url": "https://remotefirstjobs.com/companies/partsbase-inc/jobs/forward-deployed-engineer-872947",
+    "title": "Business Development Representative - Poland & Eastern Europe",
+    "company": "Parloa",
+    "url": "https://remotefirstjobs.com/companies/parloa/jobs/business-development-representative-poland-eastern-europe-907122",
+    "posted_at": null,
+    "locations": [
+      "Germany"
+    ],
+    "primary_location": "Germany",
+    "remote": true,
+    "salary_status": "Not disclosed",
+    "salary_min": null,
+    "salary_max": null,
+    "salary_currency": null,
+    "salary_period": null,
+    "sap_focus": "SAP module/technical requirement",
+    "role_family": "Basis / Security",
+    "seniority": "Lead / Manager",
+    "modules": [
+      "Basis / Security"
+    ],
+    "skills": [
+      "GRC / Security",
+      "English"
+    ],
+    "description_excerpt": "About Parloa Parloa’s mission is to make every customer conversation feel effortless for both customers and the companies serving them. As agentic AI accelerates, Parloans are shaping the foundation of a new era in customer experience, one where customer support is no longer transactions, but meaningful exchanges. It is not just a vision; Parloa has powered over ONE BILLION interactions between global enterprise bran",
+    "match_terms": [
+      "SAP"
+    ]
+  },
+  {
+    "id": "320e16f522beef51",
+    "source": "remotefirst",
+    "title": "CEO Office Associate",
+    "company": "Parloa",
+    "url": "https://remotefirstjobs.com/companies/parloa/jobs/ceo-office-associate-907162",
+    "posted_at": null,
+    "locations": [
+      "Germany"
+    ],
+    "primary_location": "Germany",
+    "remote": true,
+    "salary_status": "Not disclosed",
+    "salary_min": null,
+    "salary_max": null,
+    "salary_currency": null,
+    "salary_period": null,
+    "sap_focus": "SAP module/technical requirement",
+    "role_family": "Basis / Security",
+    "seniority": "Junior",
+    "modules": [
+      "Basis / Security"
+    ],
+    "skills": [
+      "GRC / Security"
+    ],
+    "description_excerpt": "About Parloa Parloa’s mission is to make every customer conversation feel effortless for both customers and the companies serving them. As agentic AI accelerates, Parloans are shaping the foundation of a new era in customer experience, one where customer support is no longer transactions, but meaningful exchanges. It is not just a vision; Parloa has powered over ONE BILLION interactions between global enterprise bran",
+    "match_terms": [
+      "SAP"
+    ]
+  },
+  {
+    "id": "3a04c72165b36ac7",
+    "source": "remotefirst",
+    "title": "Deployment Strategist",
+    "company": "Parloa",
+    "url": "https://remotefirstjobs.com/companies/parloa/jobs/deployment-strategist-907111",
     "posted_at": null,
     "locations": [
       "United States"
@@ -12098,16 +12459,383 @@
     "salary_max": null,
     "salary_currency": null,
     "salary_period": null,
-    "sap_focus": "SAP mentioned",
-    "role_family": "Technical / Development",
-    "seniority": "Mid / Unspecified",
+    "sap_focus": "SAP module/technical requirement",
+    "role_family": "Basis / Security",
+    "seniority": "Lead / Manager",
     "modules": [
-      "Unspecified SAP"
+      "Basis / Security"
     ],
     "skills": [
+      "GRC / Security"
+    ],
+    "description_excerpt": "About Parloa Parloa’s mission is to make every customer conversation feel effortless for both customers and the companies serving them. As agentic AI accelerates, Parloans are shaping the foundation of a new era in customer experience, one where customer support is no longer transactions, but meaningful exchanges. It is not just a vision; Parloa has powered over ONE BILLION interactions between global enterprise bran",
+    "match_terms": [
+      "SAP"
+    ]
+  },
+  {
+    "id": "1190c34b42d92a85",
+    "source": "remotefirst",
+    "title": "Forward Deployed Engineer",
+    "company": "Parloa",
+    "url": "https://remotefirstjobs.com/companies/parloa/jobs/forward-deployed-engineer-907188",
+    "posted_at": null,
+    "locations": [
+      "United States"
+    ],
+    "primary_location": "United States",
+    "remote": true,
+    "salary_status": "Not disclosed",
+    "salary_min": null,
+    "salary_max": null,
+    "salary_currency": null,
+    "salary_period": null,
+    "sap_focus": "SAP module/technical requirement",
+    "role_family": "Basis / Security",
+    "seniority": "Mid / Unspecified",
+    "modules": [
+      "Basis / Security"
+    ],
+    "skills": [
+      "GRC / Security"
+    ],
+    "description_excerpt": "About Parloa Parloa’s mission is to make every customer conversation feel effortless for both customers and the companies serving them. As agentic AI accelerates, Parloans are shaping the foundation of a new era in customer experience, one where customer support is no longer transactions, but meaningful exchanges. It is not just a vision; Parloa has powered over ONE BILLION interactions between global enterprise bran",
+    "match_terms": [
+      "SAP"
+    ]
+  },
+  {
+    "id": "a09f5d70b9c53bad",
+    "source": "remotefirst",
+    "title": "Lead Business Continuity",
+    "company": "Parloa",
+    "url": "https://remotefirstjobs.com/companies/parloa/jobs/lead-business-continuity-907107",
+    "posted_at": null,
+    "locations": [
+      "Germany"
+    ],
+    "primary_location": "Germany",
+    "remote": true,
+    "salary_status": "Not disclosed",
+    "salary_min": null,
+    "salary_max": null,
+    "salary_currency": null,
+    "salary_period": null,
+    "sap_focus": "SAP module/technical requirement",
+    "role_family": "Basis / Security",
+    "seniority": "Lead / Manager",
+    "modules": [
+      "Basis / Security"
+    ],
+    "skills": [
+      "GRC / Security"
+    ],
+    "description_excerpt": "About Parloa Parloa’s mission is to make every customer conversation feel effortless for both customers and the companies serving them. As agentic AI accelerates, Parloans are shaping the foundation of a new era in customer experience, one where customer support is no longer transactions, but meaningful exchanges. It is not just a vision; Parloa has powered over ONE BILLION interactions between global enterprise bran",
+    "match_terms": [
+      "SAP"
+    ]
+  },
+  {
+    "id": "8a7710e23ddb8672",
+    "source": "remotefirst",
+    "title": "Principal Platform Engineer",
+    "company": "Parloa",
+    "url": "https://remotefirstjobs.com/companies/parloa/jobs/principal-platform-engineer-907091",
+    "posted_at": null,
+    "locations": [
+      "Germany"
+    ],
+    "primary_location": "Germany",
+    "remote": true,
+    "salary_status": "Not disclosed",
+    "salary_min": null,
+    "salary_max": null,
+    "salary_currency": null,
+    "salary_period": null,
+    "sap_focus": "SAP module/technical requirement",
+    "role_family": "Basis / Security",
+    "seniority": "Lead / Manager",
+    "modules": [
+      "Basis / Security"
+    ],
+    "skills": [
+      "GRC / Security"
+    ],
+    "description_excerpt": "About Parloa Parloa’s mission is to make every customer conversation feel effortless for both customers and the companies serving them. As agentic AI accelerates, Parloans are shaping the foundation of a new era in customer experience, one where customer support is no longer transactions, but meaningful exchanges. It is not just a vision; Parloa has powered over ONE BILLION interactions between global enterprise bran",
+    "match_terms": [
+      "SAP"
+    ]
+  },
+  {
+    "id": "664e1bb0c370d756",
+    "source": "remotefirst",
+    "title": "SAP Integration Architect",
+    "company": "Parloa",
+    "url": "https://remotefirstjobs.com/companies/parloa/jobs/sap-integration-architect-907089",
+    "posted_at": null,
+    "locations": [
+      "United States"
+    ],
+    "primary_location": "United States",
+    "remote": true,
+    "salary_status": "Not disclosed",
+    "salary_min": null,
+    "salary_max": null,
+    "salary_currency": null,
+    "salary_period": null,
+    "sap_focus": "Core SAP delivery role",
+    "role_family": "Architecture",
+    "seniority": "Mid / Unspecified",
+    "modules": [
+      "S/4HANA",
+      "ABAP / Development",
+      "BTP / Integration",
+      "Basis / Security",
+      "HANA / Data",
+      "CRM / CX / Commerce"
+    ],
+    "skills": [
+      "ABAP",
+      "S/4HANA",
+      "SAP BTP",
+      "CPI / Integration Suite",
+      "PI/PO",
+      "OData",
+      "RAP / CAP",
+      "IDoc",
+      "SAP BW / BI",
+      "SAP Analytics Cloud",
+      "Datasphere",
+      "GRC / Security"
+    ],
+    "description_excerpt": "About Parloa Parloa’s mission is to make every customer conversation feel effortless for both customers and the companies serving them. As agentic AI accelerates, Parloans are shaping the foundation of a new era in customer experience, one where customer support is no longer transactions, but meaningful exchanges. It is not just a vision; Parloa has powered over ONE BILLION interactions between global enterprise bran",
+    "match_terms": [
+      "SAP",
+      "S/4HANA",
+      "ABAP",
+      "BTP",
+      "BW/4HANA",
+      "Hybris / Commerce Cloud",
+      "SAP Analytics Cloud",
+      "IDoc"
+    ]
+  },
+  {
+    "id": "0dd796119816a167",
+    "source": "remotefirst",
+    "title": "Senior Enterprise Engagement Manager",
+    "company": "Parloa",
+    "url": "https://remotefirstjobs.com/companies/parloa/jobs/senior-enterprise-engagement-manager-907084",
+    "posted_at": null,
+    "locations": [
+      "United States"
+    ],
+    "primary_location": "United States",
+    "remote": true,
+    "salary_status": "Not disclosed",
+    "salary_min": null,
+    "salary_max": null,
+    "salary_currency": null,
+    "salary_period": null,
+    "sap_focus": "SAP module/technical requirement",
+    "role_family": "Project / Program",
+    "seniority": "Lead / Manager",
+    "modules": [
+      "Basis / Security"
+    ],
+    "skills": [
+      "GRC / Security"
+    ],
+    "description_excerpt": "About Parloa Parloa’s mission is to make every customer conversation feel effortless for both customers and the companies serving them. As agentic AI accelerates, Parloans are shaping the foundation of a new era in customer experience, one where customer support is no longer transactions, but meaningful exchanges. It is not just a vision; Parloa has powered over ONE BILLION interactions between global enterprise bran",
+    "match_terms": [
+      "SAP"
+    ]
+  },
+  {
+    "id": "fb092e094ae9cfe7",
+    "source": "remotefirst",
+    "title": "Senior IS&T Governance Partner",
+    "company": "Parloa",
+    "url": "https://remotefirstjobs.com/companies/parloa/jobs/senior-ist-governance-partner-907146",
+    "posted_at": null,
+    "locations": [
+      "United States"
+    ],
+    "primary_location": "United States",
+    "remote": true,
+    "salary_status": "Not disclosed",
+    "salary_min": null,
+    "salary_max": null,
+    "salary_currency": null,
+    "salary_period": null,
+    "sap_focus": "SAP module/technical requirement",
+    "role_family": "Basis / Security",
+    "seniority": "Senior",
+    "modules": [
+      "Basis / Security"
+    ],
+    "skills": [
+      "GRC / Security"
+    ],
+    "description_excerpt": "About Parloa Parloa’s mission is to make every customer conversation feel effortless for both customers and the companies serving them. As agentic AI accelerates, Parloans are shaping the foundation of a new era in customer experience, one where customer support is no longer transactions, but meaningful exchanges. It is not just a vision; Parloa has powered over ONE BILLION interactions between global enterprise bran",
+    "match_terms": [
+      "SAP"
+    ]
+  },
+  {
+    "id": "b92c1a6ab8c16fd1",
+    "source": "remotefirst",
+    "title": "Senior Legal Compliance Counsel",
+    "company": "Parloa",
+    "url": "https://remotefirstjobs.com/companies/parloa/jobs/senior-legal-compliance-counsel-907102",
+    "posted_at": null,
+    "locations": [
+      "Germany"
+    ],
+    "primary_location": "Germany",
+    "remote": true,
+    "salary_status": "Not disclosed",
+    "salary_min": null,
+    "salary_max": null,
+    "salary_currency": null,
+    "salary_period": null,
+    "sap_focus": "SAP module/technical requirement",
+    "role_family": "Basis / Security",
+    "seniority": "Senior",
+    "modules": [
+      "Basis / Security"
+    ],
+    "skills": [
+      "GRC / Security",
+      "German"
+    ],
+    "description_excerpt": "About Parloa Parloa’s mission is to make every customer conversation feel effortless for both customers and the companies serving them. As agentic AI accelerates, Parloans are shaping the foundation of a new era in customer experience, one where customer support is no longer transactions, but meaningful exchanges. It is not just a vision; Parloa has powered over ONE BILLION interactions between global enterprise bran",
+    "match_terms": [
+      "SAP"
+    ]
+  },
+  {
+    "id": "3ce3450af66c4ca1",
+    "source": "remotefirst",
+    "title": "Senior Partnerships Sales Manager (Eastern Europe)",
+    "company": "Parloa",
+    "url": "https://remotefirstjobs.com/companies/parloa/jobs/senior-partnerships-sales-manager-eastern-europe-907105",
+    "posted_at": null,
+    "locations": [
+      "Germany"
+    ],
+    "primary_location": "Germany",
+    "remote": true,
+    "salary_status": "Not disclosed",
+    "salary_min": null,
+    "salary_max": null,
+    "salary_currency": null,
+    "salary_period": null,
+    "sap_focus": "SAP module/technical requirement",
+    "role_family": "Basis / Security",
+    "seniority": "Lead / Manager",
+    "modules": [
+      "Basis / Security"
+    ],
+    "skills": [
+      "GRC / Security",
       "English"
     ],
-    "description_excerpt": "Company Overview : PartsBase Inc. is the world’s largest online Aviation Marketplace and Community. Our global community is comprised of over 6,500 companies accessing our technology in over 140+ countries & territories. We work with some of the biggest brands in aviation including Delta, Northrop Gruman, AvAir, Heico, Chevron, Air France Industries, and Air Australia. PartsBase offers a FULLY remote environment wher",
+    "description_excerpt": "About Parloa Parloa’s mission is to make every customer conversation feel effortless for both customers and the companies serving them. As agentic AI accelerates, Parloans are shaping the foundation of a new era in customer experience, one where customer support is no longer transactions, but meaningful exchanges. It is not just a vision; Parloa has powered over ONE BILLION interactions between global enterprise bran",
+    "match_terms": [
+      "SAP"
+    ]
+  },
+  {
+    "id": "d134d097e9434be1",
+    "source": "remotefirst",
+    "title": "Social & Influence Lead",
+    "company": "Parloa",
+    "url": "https://remotefirstjobs.com/companies/parloa/jobs/social-influence-lead-907083",
+    "posted_at": null,
+    "locations": [
+      "United States"
+    ],
+    "primary_location": "United States",
+    "remote": true,
+    "salary_status": "Not disclosed",
+    "salary_min": null,
+    "salary_max": null,
+    "salary_currency": null,
+    "salary_period": null,
+    "sap_focus": "SAP module/technical requirement",
+    "role_family": "Basis / Security",
+    "seniority": "Lead / Manager",
+    "modules": [
+      "Basis / Security"
+    ],
+    "skills": [
+      "GRC / Security"
+    ],
+    "description_excerpt": "About Parloa Parloa’s mission is to make every customer conversation feel effortless for both customers and the companies serving them. As agentic AI accelerates, Parloans are shaping the foundation of a new era in customer experience, one where customer support is no longer transactions, but meaningful exchanges. It is not just a vision; Parloa has powered over ONE BILLION interactions between global enterprise bran",
+    "match_terms": [
+      "SAP"
+    ]
+  },
+  {
+    "id": "1eadbc4921561a09",
+    "source": "remotefirst",
+    "title": "Strategic Engagement Manager",
+    "company": "Parloa",
+    "url": "https://remotefirstjobs.com/companies/parloa/jobs/strategic-engagement-manager-907088",
+    "posted_at": null,
+    "locations": [
+      "Germany",
+      "United Kingdom"
+    ],
+    "primary_location": "Germany",
+    "remote": true,
+    "salary_status": "Not disclosed",
+    "salary_min": null,
+    "salary_max": null,
+    "salary_currency": null,
+    "salary_period": null,
+    "sap_focus": "SAP module/technical requirement",
+    "role_family": "Project / Program",
+    "seniority": "Lead / Manager",
+    "modules": [
+      "Basis / Security"
+    ],
+    "skills": [
+      "GRC / Security"
+    ],
+    "description_excerpt": "About Parloa Parloa’s mission is to make every customer conversation feel effortless for both customers and the companies serving them. As agentic AI accelerates, Parloans are shaping the foundation of a new era in customer experience, one where customer support is no longer transactions, but meaningful exchanges. It is not just a vision; Parloa has powered over ONE BILLION interactions between global enterprise bran",
+    "match_terms": [
+      "SAP"
+    ]
+  },
+  {
+    "id": "ed11b2b87fd75f09",
+    "source": "remotefirst",
+    "title": "Strategic Engagement Manager",
+    "company": "Parloa",
+    "url": "https://remotefirstjobs.com/companies/parloa/jobs/strategic-engagement-manager-907077",
+    "posted_at": null,
+    "locations": [
+      "United States"
+    ],
+    "primary_location": "United States",
+    "remote": true,
+    "salary_status": "Not disclosed",
+    "salary_min": null,
+    "salary_max": null,
+    "salary_currency": null,
+    "salary_period": null,
+    "sap_focus": "SAP module/technical requirement",
+    "role_family": "Project / Program",
+    "seniority": "Lead / Manager",
+    "modules": [
+      "Basis / Security"
+    ],
+    "skills": [
+      "GRC / Security"
+    ],
+    "description_excerpt": "About Parloa Parloa’s mission is to make every customer conversation feel effortless for both customers and the companies serving them. As agentic AI accelerates, Parloans are shaping the foundation of a new era in customer experience, one where customer support is no longer transactions, but meaningful exchanges. It is not just a vision; Parloa has powered over ONE BILLION interactions between global enterprise bran",
     "match_terms": [
       "SAP"
     ]
@@ -12591,35 +13319,6 @@
       "German"
     ],
     "description_excerpt": "Join Pigment: The AI Platform Redefining Business Planning Pigment is the AI-powered business planning and performance management platform built for agility and scale. We connect people, data, and processes in one intuitive platform, with AI agents that work alongside every team, from Finance to HR, to build, adapt, and align strategic plans in real time. Founded in 2019, Pigment is one of the fastest-growing SaaS co",
-    "match_terms": [
-      "SAP"
-    ]
-  },
-  {
-    "id": "23e5a7612257ff85",
-    "source": "remotefirst",
-    "title": "Application Systems Analyst III",
-    "company": "PingWind",
-    "url": "https://remotefirstjobs.com/companies/pingwind-inc/jobs/application-systems-analyst-iii-866363",
-    "posted_at": null,
-    "locations": [
-      "Worldwide / Not specified"
-    ],
-    "primary_location": "Worldwide / Not specified",
-    "remote": true,
-    "salary_status": "Disclosed",
-    "salary_min": 77000,
-    "salary_max": 107000,
-    "salary_currency": null,
-    "salary_period": null,
-    "sap_focus": "SAP mentioned",
-    "role_family": "Technical / Development",
-    "seniority": "Lead / Manager",
-    "modules": [
-      "Unspecified SAP"
-    ],
-    "skills": [],
-    "description_excerpt": "Location: Remote Required Clearance: Active Public Trust Certifications: DoD 8570 Information Assurance Technical Level II (IAT Level II) Certification required. Required Education: Highschool Diploma/GED Required Experience: Minimum of 7–10 years of progressively responsible experience in systems analysis, enterprise application support, or business systems management. Experience with Flexera FNMS (FlexNet Manager S",
     "match_terms": [
       "SAP"
     ]
@@ -14640,35 +15339,6 @@
     ]
   },
   {
-    "id": "1f8f21b06ba74554",
-    "source": "remotefirst",
-    "title": "Project Manager II",
-    "company": "Tines",
-    "url": "https://remotefirstjobs.com/companies/tines/jobs/project-manager-ii-873360",
-    "posted_at": null,
-    "locations": [
-      "Ireland"
-    ],
-    "primary_location": "Ireland",
-    "remote": true,
-    "salary_status": "Not disclosed",
-    "salary_min": null,
-    "salary_max": null,
-    "salary_currency": null,
-    "salary_period": null,
-    "sap_focus": "SAP mentioned",
-    "role_family": "Project / Program",
-    "seniority": "Lead / Manager",
-    "modules": [
-      "Unspecified SAP"
-    ],
-    "skills": [],
-    "description_excerpt": "Tines is the intelligent workflow company that powers some of the world’s most important workflows. Tines has been supporting IT and security teams from a diverse range of customers, including Canva, Reddit, SAP, Coinbase, Mars, Fin (Intercom), and McKesson. Tines 3B, launched in 2026, is the next generation of Tines – a single, secure environment for every team’s apps, agents and automations. As an integrator across",
-    "match_terms": [
-      "SAP"
-    ]
-  },
-  {
     "id": "58748f55ba8faf79",
     "source": "remotefirst",
     "title": "Regional Vice President of Sales - North Central",
@@ -14954,130 +15624,6 @@
     ],
     "skills": [],
     "description_excerpt": "Tines is the intelligent workflow company that powers some of the world’s most important workflows. Tines has been supporting IT and security teams from a diverse range of customers, including Canva, Reddit, SAP, Coinbase, Mars, Fin (Intercom), and McKesson. Tines 3B, launched in 2026, is the next generation of Tines – a single, secure environment for every team’s apps, agents and automations. As an integrator across",
-    "match_terms": [
-      "SAP"
-    ]
-  },
-  {
-    "id": "6f86bd448b5ade30",
-    "source": "remotefirst",
-    "title": "Technical Support Engineer II - Federal",
-    "company": "Tines",
-    "url": "https://remotefirstjobs.com/companies/tines/jobs/technical-support-engineer-ii-federal-872556",
-    "posted_at": null,
-    "locations": [
-      "United States"
-    ],
-    "primary_location": "United States",
-    "remote": true,
-    "salary_status": "Not disclosed",
-    "salary_min": null,
-    "salary_max": null,
-    "salary_currency": null,
-    "salary_period": null,
-    "sap_focus": "SAP mentioned",
-    "role_family": "Technical / Development",
-    "seniority": "Mid / Unspecified",
-    "modules": [
-      "Unspecified SAP"
-    ],
-    "skills": [],
-    "description_excerpt": "Tines is the intelligent workflow company that powers some of the world’s most important workflows. Tines has been supporting IT and security teams from a diverse range of customers, including Canva, Reddit, SAP, Coinbase, Mars, Fin (Intercom), and McKesson. Tines 3B, launched in 2026, is the next generation of Tines – a single, secure environment for every team’s apps, agents and automations. As an integrator across",
-    "match_terms": [
-      "SAP"
-    ]
-  },
-  {
-    "id": "3e260272ca715d22",
-    "source": "remotefirst",
-    "title": "Accounting Professionals (Sales & Collection)",
-    "company": "Trendyol Group",
-    "url": "https://remotefirstjobs.com/companies/trendyol-group/jobs/accounting-professionals-sales-collection-871072",
-    "posted_at": null,
-    "locations": [
-      "Turkey"
-    ],
-    "primary_location": "Turkey",
-    "remote": true,
-    "salary_status": "Not disclosed",
-    "salary_min": null,
-    "salary_max": null,
-    "salary_currency": null,
-    "salary_period": null,
-    "sap_focus": "SAP mentioned",
-    "role_family": "Data / Analytics",
-    "seniority": "Lead / Manager",
-    "modules": [
-      "Unspecified SAP"
-    ],
-    "skills": [
-      "English"
-    ],
-    "description_excerpt": "About the Team At Trendyol Finance, we drive financial clarity, sustainability, and smart decision-making at every level of the business. As a strategic partner to commercial teams, we bridge data with action—ensuring efficiency, compliance, and long-term value creation. From budgeting to forecasting, we turn numbers into insights that shape Trendyol’s growth journey in a fast-moving ecosystem. About The Role In this",
-    "match_terms": [
-      "SAP"
-    ]
-  },
-  {
-    "id": "4fed40c88698d589",
-    "source": "remotefirst",
-    "title": "International Accounting Professionals",
-    "company": "Trendyol Group",
-    "url": "https://remotefirstjobs.com/companies/trendyol-group/jobs/international-accounting-professionals-869880",
-    "posted_at": null,
-    "locations": [
-      "Turkey"
-    ],
-    "primary_location": "Turkey",
-    "remote": true,
-    "salary_status": "Not disclosed",
-    "salary_min": null,
-    "salary_max": null,
-    "salary_currency": null,
-    "salary_period": null,
-    "sap_focus": "SAP mentioned",
-    "role_family": "Data / Analytics",
-    "seniority": "Mid / Unspecified",
-    "modules": [
-      "Unspecified SAP"
-    ],
-    "skills": [
-      "English"
-    ],
-    "description_excerpt": "About the Team At Trendyol Finance, we drive financial clarity, sustainability, and smart decision-making at every level of the business. As a strategic partner to commercial teams, we bridge data with action—ensuring efficiency, compliance, and long-term value creation. From budgeting to forecasting, we turn numbers into insights that shape Trendyol’s growth journey in a fast-moving ecosystem. About The Role You wil",
-    "match_terms": [
-      "SAP"
-    ]
-  },
-  {
-    "id": "b4adca2eb2f062b9",
-    "source": "remotefirst",
-    "title": "SAP FICO Consultant",
-    "company": "Trimetis",
-    "url": "https://remotefirstjobs.com/companies/trimetis-ag/jobs/sap-fico-consultant-868094",
-    "posted_at": null,
-    "locations": [
-      "Worldwide / Not specified"
-    ],
-    "primary_location": "Worldwide / Not specified",
-    "remote": true,
-    "salary_status": "Not disclosed",
-    "salary_min": null,
-    "salary_max": null,
-    "salary_currency": null,
-    "salary_period": null,
-    "sap_focus": "Core SAP delivery role",
-    "role_family": "Functional Consulting",
-    "seniority": "Mid / Unspecified",
-    "modules": [
-      "FI / CO / FICO"
-    ],
-    "skills": [
-      "FICO",
-      "English",
-      "German"
-    ],
-    "description_excerpt": "Description Trimetis Services Egypt is looking for an experienced SAP FICO Consultant to join our team and work on a dynamic project for a leading global professional services firm . The successful candidate will be responsible for supporting and optimizing SAP Finance and Controlling processes, resolving business and system-related issues, and contributing to continuous improvements and system enhancements. Key Resp",
     "match_terms": [
       "SAP"
     ]
