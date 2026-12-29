@@ -1,29 +1,32 @@
 [
   {
-    "id": "a630b414a243321d",
+    "id": "bf7756c7ea5fa1b7",
     "source": "jobicy",
-    "title": "Cloud Resilience Architect",
-    "company": "Commvault",
-    "url": "https://jobicy.com/jobs/170864-cloud-resilience-architect",
-    "posted_at": "2026-12-23T13:06:53+00:00",
+    "title": "Director, Enterprise IT",
+    "company": "Airalo",
+    "url": "https://jobicy.com/jobs/172631-director-enterprise-it",
+    "posted_at": "2026-12-28T19:25:53+00:00",
     "locations": [
-      "Canada"
+      "Spain",
+      "United Kingdom"
     ],
-    "primary_location": "Canada",
+    "primary_location": "Spain",
     "remote": true,
     "salary_status": "Disclosed",
-    "salary_min": 136850,
-    "salary_max": 185150,
-    "salary_currency": "CAD",
+    "salary_min": 95200,
+    "salary_max": 142800,
+    "salary_currency": "GBP",
     "salary_period": "annual",
     "sap_focus": "SAP mentioned",
-    "role_family": "Architecture",
-    "seniority": "Mid / Unspecified",
+    "role_family": "Technical / Development",
+    "seniority": "Lead / Manager",
     "modules": [
       "Unspecified SAP"
     ],
-    "skills": [],
-    "description_excerpt": "Recruitment Fraud Alert We’ve learned that scammers are impersonating Commvault team members—including HR and leadership—via email or text. These bad actors may conduct fake interviews and ask for personal information, such as your social security number. What to know: Commvault does not conduct interviews by email or text. We will never ask you to submit sensitive documents (including banking information, SSN, etc) ",
+    "skills": [
+      "English"
+    ],
+    "description_excerpt": "Help Us Build The Future of Travel At Airalo , we're making it easier for people to stay connected wherever they travel. As the world's first eSIM store, we help millions of travelers access affordable mobile data in 200+ countries and regions around the world. Today, we're a team of 400+ people across 60+ countries, building a product used by travelers every day. We've grown quickly, but we've worked hard to keep wh",
     "match_terms": [
       "SAP"
     ]
@@ -119,38 +122,6 @@
     ]
   },
   {
-    "id": "9d37bcefcad45b0e",
-    "source": "jobicy",
-    "title": "QA Automation Engineer, Oracle ERP",
-    "company": "Discord",
-    "url": "https://jobicy.com/jobs/170297-qa-automation-engineer-oracle-erp",
-    "posted_at": "2026-12-21T10:49:47+00:00",
-    "locations": [
-      "United States"
-    ],
-    "primary_location": "United States",
-    "remote": true,
-    "salary_status": "Disclosed",
-    "salary_min": 156000,
-    "salary_max": 175500,
-    "salary_currency": "USD",
-    "salary_period": "annual",
-    "sap_focus": "SAP module/technical requirement",
-    "role_family": "Technical / Development",
-    "seniority": "Mid / Unspecified",
-    "modules": [
-      "S/4HANA"
-    ],
-    "skills": [
-      "S/4HANA"
-    ],
-    "description_excerpt": "Discord has a highly engaged community of millions of daily active users who use the platform for many different reasons, but there’s one thing that nearly everyone does: play video games. Discord plays a uniquely important role in the future of gaming, and we are focused on making it easier and more fun for people to hang out before, during, and after playing games. We are seeking a QA Automation Engineer to join Di",
-    "match_terms": [
-      "SAP",
-      "S/4HANA"
-    ]
-  },
-  {
     "id": "1992e621797736a3",
     "source": "jobicy",
     "title": "IMMEDIATE HIRE-Ivalua Consultant",
@@ -242,30 +213,32 @@
     ]
   },
   {
-    "id": "a18e9bd18bc3c067",
+    "id": "f47339acb60a7641",
     "source": "jobicy",
-    "title": "Senior AI Applications Engineer, Finance",
-    "company": "Instacart",
-    "url": "https://jobicy.com/jobs/170608-senior-ai-applications-engineer-finance",
-    "posted_at": "2026-12-23T02:54:32+00:00",
+    "title": "Senior Cost Analyst",
+    "company": "Lambda",
+    "url": "https://jobicy.com/jobs/172522-senior-cost-analyst",
+    "posted_at": "2026-12-28T15:42:06+00:00",
     "locations": [
-      "Canada"
+      "United States"
     ],
-    "primary_location": "Canada",
+    "primary_location": "United States",
     "remote": true,
     "salary_status": "Disclosed",
-    "salary_min": 144000,
-    "salary_max": 152000,
-    "salary_currency": "CAD",
+    "salary_min": 153000,
+    "salary_max": 204000,
+    "salary_currency": "USD",
     "salary_period": "annual",
-    "sap_focus": "SAP mentioned",
+    "sap_focus": "SAP module/technical requirement",
     "role_family": "Technical / Development",
-    "seniority": "Senior",
+    "seniority": "Lead / Manager",
     "modules": [
-      "Unspecified SAP"
+      "BTP / Integration"
     ],
-    "skills": [],
-    "description_excerpt": "We're transforming the grocery industry At Instacart , we invite the world to share love through food because we believe everyone should have access to the food they love and more time to enjoy it together. Where others see a simple need for grocery delivery, we see exciting complexity and endless opportunity to serve the varied needs of our community. We work to deliver an essential service that customers rely on to",
+    "skills": [
+      "CPI / Integration Suite"
+    ],
+    "description_excerpt": "Lambda , The Superintelligence Cloud, is a leader in AI cloud infrastructure serving tens of thousands of customers. Our customers range from AI researchers to enterprises and hyperscalers. Lambda's mission is to make compute as ubiquitous as electricity and give everyone the power of superintelligence. One person, one GPU. If you'd like to build the world's best AI cloud, join us. The Cost Analyst tracks, analyzes, ",
     "match_terms": [
       "SAP"
     ]
@@ -300,6 +273,38 @@
     "match_terms": [
       "SAP",
       "S/4HANA"
+    ]
+  },
+  {
+    "id": "d230a2169ca0118a",
+    "source": "jobicy",
+    "title": "Senior Financial Control Analyst, 9 Month Fixed Term Contract",
+    "company": "Monzo",
+    "url": "https://jobicy.com/jobs/172483-senior-financial-control-analyst-9-month-fixed-term-contract",
+    "posted_at": "2026-12-28T13:17:48+00:00",
+    "locations": [
+      "United Kingdom"
+    ],
+    "primary_location": "United Kingdom",
+    "remote": true,
+    "salary_status": "Disclosed",
+    "salary_min": 56000,
+    "salary_max": 75000,
+    "salary_currency": "GBP",
+    "salary_period": "annual",
+    "sap_focus": "SAP module/technical requirement",
+    "role_family": "Data / Analytics",
+    "seniority": "Senior",
+    "modules": [
+      "HANA / Data"
+    ],
+    "skills": [
+      "SAP HANA"
+    ],
+    "description_excerpt": "🚀 We’re on a mission to make money work for everyone. We’re waving goodbye to the complicated and confusing ways of traditional banking. After starting as a prepaid card, our product offering has grown a lot in the last 10 years in the UK. As well as personal and business bank accounts, we offer joint accounts , accounts for 16-17 year olds , a free kids account and credit cards in the UK, with more exciting things t",
+    "match_terms": [
+      "SAP",
+      "HANA"
     ]
   },
   {
@@ -401,33 +406,34 @@
     ]
   },
   {
-    "id": "6663897e08734d4e",
+    "id": "2d67dafa49202998",
     "source": "jobicy",
-    "title": "Integrations Developer",
-    "company": "StackAdapt",
-    "url": "https://jobicy.com/jobs/170788-integrations-developer",
-    "posted_at": "2026-12-23T09:19:59+00:00",
+    "title": "Integrations Architect, Enterprise Applications",
+    "company": "SolarWinds",
+    "url": "https://jobicy.com/jobs/172621-integrations-architect-enterprise-applications",
+    "posted_at": "2026-12-28T18:16:23+00:00",
     "locations": [
-      "Canada",
       "United States"
     ],
-    "primary_location": "Canada",
+    "primary_location": "United States",
     "remote": true,
     "salary_status": "Disclosed",
-    "salary_min": 84000,
-    "salary_max": 115500,
+    "salary_min": 140000,
+    "salary_max": 175000,
     "salary_currency": "USD",
     "salary_period": "annual",
-    "sap_focus": "SAP mentioned",
-    "role_family": "Technical / Development",
-    "seniority": "Mid / Unspecified",
+    "sap_focus": "SAP module/technical requirement",
+    "role_family": "Architecture",
+    "seniority": "Lead / Manager",
     "modules": [
-      "Unspecified SAP"
+      "HCM / SuccessFactors"
     ],
-    "skills": [],
-    "description_excerpt": "StackAdapt is the leading technology company that empowers marketers to reach, engage, and convert audiences with precision. With 465 billion automated optimizations per second, the AI-powered StackAdapt Marketing Platform seamlessly connects brand and performance marketing to drive measurable results across the entire customer journey. The most forward-thinking marketers choose StackAdapt to orchestrate high-impact ",
+    "skills": [
+      "SuccessFactors"
+    ],
+    "description_excerpt": "At SolarWinds , we’re a people-first company. Our purpose is to enrich the lives of the people we serve—including our employees, customers, shareholders, partners, and communities. Join us in our mission to help customers accelerate business transformation with simple, powerful, and secure solutions. The ideal candidate thrives in an innovative, fast-paced environment and is collaborative, accountable, ready, and emp",
     "match_terms": [
-      "SAP"
+      "SuccessFactors"
     ]
   },
   {
@@ -1460,35 +1466,6 @@
     ]
   },
   {
-    "id": "ddc5055d4fa41e43",
-    "source": "remotefirst",
-    "title": "Regional Sales Manager (RSM) - PNW (Remote)",
-    "company": "Anvilogic",
-    "url": "https://remotefirstjobs.com/companies/anvilogic/jobs/regional-sales-manager-rsm-pnw-remote-877372",
-    "posted_at": null,
-    "locations": [
-      "United States"
-    ],
-    "primary_location": "United States",
-    "remote": true,
-    "salary_status": "Disclosed",
-    "salary_min": 280000,
-    "salary_max": 360000,
-    "salary_currency": null,
-    "salary_period": null,
-    "sap_focus": "SAP mentioned",
-    "role_family": "Data / Analytics",
-    "seniority": "Lead / Manager",
-    "modules": [
-      "Unspecified SAP"
-    ],
-    "skills": [],
-    "description_excerpt": "Security operations no longer scale through manual work. Anvilogic is the Agentic SecOps platform: onboard, search, detect, and investigate, on the stack a team already has. Our AI agents do the work, with human approval gates built in, across SIEMs and security data lakes like Snowflake and Databricks. Nothing gets ripped out. Founded by security practitioners and data scientists, Anvilogic is backed by top-tier inv",
-    "match_terms": [
-      "SAP"
-    ]
-  },
-  {
     "id": "60ed081688361afe",
     "source": "remotefirst",
     "title": "Finance Systems Senior Analyst",
@@ -2141,6 +2118,49 @@
     ]
   },
   {
+    "id": "e6301b3e44044ef8",
+    "source": "remotefirst",
+    "title": "JP_R149_BGSW_SDS_SAP SD/LE Consultant / SAPファンクショナルコンサルタント",
+    "company": "Bosch",
+    "url": "https://remotefirstjobs.com/companies/bosch/jobs/jpr149bgswsdssap-sdle-consultant-sap-908441",
+    "posted_at": null,
+    "locations": [
+      "Japan"
+    ],
+    "primary_location": "Japan",
+    "remote": true,
+    "salary_status": "Not disclosed",
+    "salary_min": null,
+    "salary_max": null,
+    "salary_currency": null,
+    "salary_period": null,
+    "sap_focus": "SAP module/technical requirement",
+    "role_family": "Technical / Development",
+    "seniority": "Lead / Manager",
+    "modules": [
+      "S/4HANA",
+      "BTP / Integration",
+      "Fiori / UI5",
+      "HANA / Data",
+      "SD / Sales"
+    ],
+    "skills": [
+      "S/4HANA",
+      "SAP HANA",
+      "SAP Fiori",
+      "IDoc",
+      "SAP SD"
+    ],
+    "description_excerpt": "Company Description Bosch Global Software Technologies Private Limited is a 100% owned subsidiary of Robert Bosch GmbH, one of the world’s leading global supplier of technology and services, offering end-to-end Engineering, IT and Business Solutions. With over 22,700 associates, it’s the largest software development center of Bosch, outside Germany, indicating that it is the Technology Powerhouse of Bosch in India wi",
+    "match_terms": [
+      "SAP",
+      "S/4HANA",
+      "Fiori",
+      "HANA",
+      "IDoc"
+    ]
+  },
+  {
     "id": "579c2ca625cb21c4",
     "source": "remotefirst",
     "title": "JUNIOR SALES CONTROLLING ANALYST - LOGISTICS (35891)",
@@ -2705,6 +2725,45 @@
     ]
   },
   {
+    "id": "4844dd73014b2b12",
+    "source": "remotefirst",
+    "title": "【BGSJ】BGSW_SDS_SAP PPDS Consultant (JP_R148) / SAPファンクショナルコンサルタント",
+    "company": "Bosch",
+    "url": "https://remotefirstjobs.com/companies/bosch/jobs/bgsjbgswsdssap-ppds-consultant-jpr148-sap-908580",
+    "posted_at": null,
+    "locations": [
+      "Japan"
+    ],
+    "primary_location": "Japan",
+    "remote": true,
+    "salary_status": "Not disclosed",
+    "salary_min": null,
+    "salary_max": null,
+    "salary_currency": null,
+    "salary_period": null,
+    "sap_focus": "SAP module/technical requirement",
+    "role_family": "Technical / Development",
+    "seniority": "Senior",
+    "modules": [
+      "S/4HANA",
+      "Fiori / UI5",
+      "HANA / Data"
+    ],
+    "skills": [
+      "S/4HANA",
+      "SAP HANA",
+      "SAP Fiori",
+      "English"
+    ],
+    "description_excerpt": "Company Description Bosch Global Software Technologies Private Limited is a 100% owned subsidiary of Robert Bosch GmbH, one of the world’s leading global supplier of technology and services, offering end-to-end Engineering, IT and Business Solutions. With over 22,700 associates, it’s the largest software development center of Bosch, outside Germany, indicating that it is the Technology Powerhouse of Bosch in India wi",
+    "match_terms": [
+      "SAP",
+      "S/4HANA",
+      "Fiori",
+      "HANA"
+    ]
+  },
+  {
     "id": "86066a15f2fac6ad",
     "source": "remotefirst",
     "title": "Project Owner/Manager - (Full-time)",
@@ -2829,37 +2888,6 @@
     ],
     "skills": [
       "English"
-    ],
-    "description_excerpt": "Mavericks Wanted When was the last time you achieved the impossible? If that thought feels overwhelming, you might want to pause here, but if it sparks excitement…read on In 2015, we pioneered a “moneyball for biotech” approach, pooling projects and promising early-stage research from academia together under one financial umbrella to reduce risk and unleash innovation. This model allows science and small teams of exp",
-    "match_terms": [
-      "SAP"
-    ]
-  },
-  {
-    "id": "3ea37cc16aef14f1",
-    "source": "remotefirst",
-    "title": "Senior Director, Head of Quality & Responsible Person, International",
-    "company": "BridgeBio",
-    "url": "https://remotefirstjobs.com/companies/bridgebio/jobs/senior-director-head-of-quality-responsible-person-international-881071",
-    "posted_at": null,
-    "locations": [
-      "Netherlands"
-    ],
-    "primary_location": "Netherlands",
-    "remote": true,
-    "salary_status": "Not disclosed",
-    "salary_min": null,
-    "salary_max": null,
-    "salary_currency": null,
-    "salary_period": null,
-    "sap_focus": "SAP module/technical requirement",
-    "role_family": "Basis / Security",
-    "seniority": "Lead / Manager",
-    "modules": [
-      "Basis / Security"
-    ],
-    "skills": [
-      "GRC / Security"
     ],
     "description_excerpt": "Mavericks Wanted When was the last time you achieved the impossible? If that thought feels overwhelming, you might want to pause here, but if it sparks excitement…read on In 2015, we pioneered a “moneyball for biotech” approach, pooling projects and promising early-stage research from academia together under one financial umbrella to reduce risk and unleash innovation. This model allows science and small teams of exp",
     "match_terms": [
@@ -3435,37 +3463,6 @@
     ]
   },
   {
-    "id": "09d34691cbb84b2c",
-    "source": "remotefirst",
-    "title": "Applied AI Value Architect",
-    "company": "Celonis",
-    "url": "https://remotefirstjobs.com/companies/celonis/jobs/applied-ai-value-architect-874893",
-    "posted_at": null,
-    "locations": [
-      "Canada"
-    ],
-    "primary_location": "Canada",
-    "remote": true,
-    "salary_status": "Disclosed",
-    "salary_min": 93870,
-    "salary_max": 107382,
-    "salary_currency": null,
-    "salary_period": null,
-    "sap_focus": "SAP mentioned",
-    "role_family": "Architecture",
-    "seniority": "Mid / Unspecified",
-    "modules": [
-      "Unspecified SAP"
-    ],
-    "skills": [
-      "English"
-    ],
-    "description_excerpt": "Celonis is the trusted platform to industrialize Enterprise AI. At our core is the Celonis Context Model — which combines process data, business knowledge, and intelligence into a living digital twin of the enterprise that AI can actually understand, turning AI’s operational blind spots into operational clarity. World’s leading companies trust Celonis and its global ecosystem of partners to make their AI agents, peop",
-    "match_terms": [
-      "SAP"
-    ]
-  },
-  {
     "id": "55e000b864b866ce",
     "source": "remotefirst",
     "title": "Client Value Partner, Electrical & Industrial Manufacturing",
@@ -3495,37 +3492,6 @@
     "match_terms": [
       "SAP",
       "S/4HANA"
-    ]
-  },
-  {
-    "id": "3f366ce9915a9b94",
-    "source": "remotefirst",
-    "title": "Senior AI Applied Value Architect",
-    "company": "Celonis",
-    "url": "https://remotefirstjobs.com/companies/celonis/jobs/senior-ai-applied-value-architect-874888",
-    "posted_at": null,
-    "locations": [
-      "Canada"
-    ],
-    "primary_location": "Canada",
-    "remote": true,
-    "salary_status": "Disclosed",
-    "salary_min": 127294,
-    "salary_max": 145073,
-    "salary_currency": null,
-    "salary_period": null,
-    "sap_focus": "SAP mentioned",
-    "role_family": "Architecture",
-    "seniority": "Senior",
-    "modules": [
-      "Unspecified SAP"
-    ],
-    "skills": [
-      "English"
-    ],
-    "description_excerpt": "Celonis is the trusted platform to industrialize Enterprise AI. At our core is the Celonis Context Model — which combines process data, business knowledge, and intelligence into a living digital twin of the enterprise that AI can actually understand, turning AI’s operational blind spots into operational clarity. World’s leading companies trust Celonis and its global ecosystem of partners to make their AI agents, peop",
-    "match_terms": [
-      "SAP"
     ]
   },
   {
@@ -3648,6 +3614,35 @@
       "German"
     ],
     "description_excerpt": "Celonis is the trusted platform to industrialize Enterprise AI. At our core is the Celonis Context Model — which combines process data, business knowledge, and intelligence into a living digital twin of the enterprise that AI can actually understand, turning AI’s operational blind spots into operational clarity. World’s leading companies trust Celonis and its global ecosystem of partners to make their AI agents, peop",
+    "match_terms": [
+      "SAP"
+    ]
+  },
+  {
+    "id": "f779987753b435b2",
+    "source": "remotefirst",
+    "title": "Technical Architect – Retail Planning",
+    "company": "Centric Software",
+    "url": "https://remotefirstjobs.com/companies/centric-software/jobs/technical-architect-retail-planning-908350",
+    "posted_at": null,
+    "locations": [
+      "United States"
+    ],
+    "primary_location": "United States",
+    "remote": true,
+    "salary_status": "Not disclosed",
+    "salary_min": null,
+    "salary_max": null,
+    "salary_currency": null,
+    "salary_period": null,
+    "sap_focus": "SAP mentioned",
+    "role_family": "Architecture",
+    "seniority": "Mid / Unspecified",
+    "modules": [
+      "Unspecified SAP"
+    ],
+    "skills": [],
+    "description_excerpt": "About Centric Software: Centric Software® is a global leader, providing an innovative and AI-enabled product-concept-to-commercialization platform for retailers, brands and manufacturers of all sizes. We equip retail, fashion, luxury, footwear, outdoor, home and consumer goods brands with pioneering best-of-breed solutions to plan, design, develop, source, comply, buy, make, price, allocate, sell and replenish produc",
     "match_terms": [
       "SAP"
     ]
@@ -4278,39 +4273,6 @@
     ]
   },
   {
-    "id": "83a779f4c4f115d3",
-    "source": "remotefirst",
-    "title": "Import Declarant- German Speaker (TechHub)",
-    "company": "Customs Support",
-    "url": "https://remotefirstjobs.com/companies/customs-support/jobs/import-declarant-german-speaker-techhub-875074",
-    "posted_at": null,
-    "locations": [
-      "Worldwide / Not specified"
-    ],
-    "primary_location": "Worldwide / Not specified",
-    "remote": true,
-    "salary_status": "Not disclosed",
-    "salary_min": null,
-    "salary_max": null,
-    "salary_currency": null,
-    "salary_period": null,
-    "sap_focus": "SAP module/technical requirement",
-    "role_family": "Data / Analytics",
-    "seniority": "Mid / Unspecified",
-    "modules": [
-      "TM / GTS / Supply Chain"
-    ],
-    "skills": [
-      "SAP GTS",
-      "English",
-      "German"
-    ],
-    "description_excerpt": "Description About Customs Support Group Customs Support Group (CSG) is the European market leader in customs services, operating across 14 countries. CSG is owned by private equity and a fast-growing, dynamic, data-driven company, dedicated to expanding its presence through strong organic growth and strategic acquisitions. Its key priorities include digital transformation, operational excellence and customer experien",
-    "match_terms": [
-      "SAP"
-    ]
-  },
-  {
     "id": "23325809bb0f9c9b",
     "source": "remotefirst",
     "title": "O2C Specialist Credit Control AR",
@@ -4335,6 +4297,35 @@
     ],
     "skills": [],
     "description_excerpt": "Description Customs Support Netherlands is a growing company operating within an international group structure. We are seeking an experienced credit management employee to support our finance team with executing and optimizing credit management processes. Key Responsibilities: · Primary focus is the collection of receivables from our customers by actively contacting customers by phone, email and via our credit manage",
+    "match_terms": [
+      "SAP"
+    ]
+  },
+  {
+    "id": "8b0426e906fd2aa7",
+    "source": "remotefirst",
+    "title": "Associate Director, Tax",
+    "company": "Cytokinetics",
+    "url": "https://remotefirstjobs.com/companies/cytokinetics/jobs/associate-director-tax-907559",
+    "posted_at": null,
+    "locations": [
+      "United States"
+    ],
+    "primary_location": "United States",
+    "remote": true,
+    "salary_status": "Disclosed",
+    "salary_min": 198000,
+    "salary_max": 231000,
+    "salary_currency": null,
+    "salary_period": null,
+    "sap_focus": "SAP mentioned",
+    "role_family": "Data / Analytics",
+    "seniority": "Junior",
+    "modules": [
+      "Unspecified SAP"
+    ],
+    "skills": [],
+    "description_excerpt": "Cytokinetics is a specialty cardiovascular biopharmaceutical company, building on its over 25 years of pioneering scientific innovations in muscle biology, and advancing a pipeline of potential new medicines for patients suffering from diseases of cardiac muscle dysfunction. The Associate Director, Tax serves as a key business partner to the Senior Director, Tax and supports the implementation and execution of the co",
     "match_terms": [
       "SAP"
     ]
@@ -4903,35 +4894,6 @@
     ]
   },
   {
-    "id": "3ca3c46b70ab1ead",
-    "source": "remotefirst",
-    "title": "Architecte Network & Security – Hybrid & Multi-Cloud (H/F)",
-    "company": "Devoteam",
-    "url": "https://remotefirstjobs.com/companies/devoteam/jobs/architecte-network-security-hybrid-multicloud-hf-882597",
-    "posted_at": null,
-    "locations": [
-      "France"
-    ],
-    "primary_location": "France",
-    "remote": true,
-    "salary_status": "Not disclosed",
-    "salary_min": null,
-    "salary_max": null,
-    "salary_currency": null,
-    "salary_period": null,
-    "sap_focus": "SAP mentioned",
-    "role_family": "Technical / Development",
-    "seniority": "Mid / Unspecified",
-    "modules": [
-      "Unspecified SAP"
-    ],
-    "skills": [],
-    "description_excerpt": "Description de l’entreprise Devoteam est une entreprise de conseil en technologies, cloud, cyber, IA et développement durable. Avec plus de 11 000 collaborateurs dans plus de 25 pays, nous guidons nos clients depuis près de 30 ans dans la transformation technologique de leurs activités. En France, nous sommes 4500 Digital Architects répartis dans + de 50 tribus d’expertises et coachés par + de 400 managers experts. N",
-    "match_terms": [
-      "SAP"
-    ]
-  },
-  {
     "id": "0a718c5c509d4008",
     "source": "remotefirst",
     "title": "Energy Process Operations Specialit (m/w/d)",
@@ -5377,6 +5339,39 @@
     ]
   },
   {
+    "id": "1210335d479480c7",
+    "source": "remotefirst",
+    "title": "Accountant for Europe (hybrid in Warsaw) with Turkish",
+    "company": "Docplanner",
+    "url": "https://remotefirstjobs.com/companies/docplanner/jobs/accountant-for-europe-hybrid-in-warsaw-with-turkish-907668",
+    "posted_at": null,
+    "locations": [
+      "Poland"
+    ],
+    "primary_location": "Poland",
+    "remote": true,
+    "salary_status": "Not disclosed",
+    "salary_min": null,
+    "salary_max": null,
+    "salary_currency": null,
+    "salary_period": null,
+    "sap_focus": "SAP mentioned",
+    "role_family": "Functional Consulting",
+    "seniority": "Mid / Unspecified",
+    "modules": [
+      "Unspecified SAP"
+    ],
+    "skills": [
+      "Agile / Scrum",
+      "English",
+      "German"
+    ],
+    "description_excerpt": "Company Description At Docplanner Group, we’re on a mission to help people live longer, healthier lives. As the world’s largest healthcare platform, each month, we connect 24 million patients with 280k doctors across 13 countries (through brands like ZnanyLekarz, Doctoralia, MioDottore, DoktorTakvimi, and jameda). Our marketplaces, SaaS and AI tools simplify daily tasks and help doctors, clinics and hospitals work mo",
+    "match_terms": [
+      "SAP"
+    ]
+  },
+  {
     "id": "a01bdacd69532374",
     "source": "remotefirst",
     "title": "Ethics & Compliance Lead, Operations & AI (x/f/m)",
@@ -5499,35 +5494,6 @@
     "match_terms": [
       "SAP",
       "S/4HANA"
-    ]
-  },
-  {
-    "id": "6001abaa8b259ce4",
-    "source": "remotefirst",
-    "title": "Enterprise Inside Sales Account Executive",
-    "company": "Dozuki",
-    "url": "https://remotefirstjobs.com/companies/dozuki/jobs/enterprise-inside-sales-account-executive-880951",
-    "posted_at": null,
-    "locations": [
-      "Worldwide / Not specified"
-    ],
-    "primary_location": "Worldwide / Not specified",
-    "remote": true,
-    "salary_status": "Disclosed",
-    "salary_min": 75000,
-    "salary_max": 90000,
-    "salary_currency": null,
-    "salary_period": null,
-    "sap_focus": "SAP mentioned",
-    "role_family": "Data / Analytics",
-    "seniority": "Senior",
-    "modules": [
-      "Unspecified SAP"
-    ],
-    "skills": [],
-    "description_excerpt": "About Dozuki Dozuki empowers the frontline workforce with the expert knowledge, skills, and support they need to perform work safely, and to controlled standards. We enable manufacturing companies to connect their processes, their people, and their platforms to drive frontline digital transformation. About the Role Dozuki delivers immediate, high-value operational impact from day one. In this role, you build on that ",
-    "match_terms": [
-      "SAP"
     ]
   },
   {
@@ -5690,30 +5656,32 @@
     ]
   },
   {
-    "id": "37d8f77191723499",
+    "id": "45439a897bad7371",
     "source": "remotefirst",
-    "title": "Senior Solutions Consultant",
-    "company": "Elite Technology",
-    "url": "https://remotefirstjobs.com/companies/elite-technology/jobs/senior-solutions-consultant-879403",
+    "title": "Payroll Accountant",
+    "company": "Eneba",
+    "url": "https://remotefirstjobs.com/companies/eneba/jobs/payroll-accountant-907653",
     "posted_at": null,
     "locations": [
-      "United States"
+      "Lithuania"
     ],
-    "primary_location": "United States",
+    "primary_location": "Lithuania",
     "remote": true,
     "salary_status": "Disclosed",
-    "salary_min": 130500,
-    "salary_max": 145000,
+    "salary_min": 37483,
+    "salary_max": 48193,
     "salary_currency": null,
     "salary_period": null,
     "sap_focus": "SAP mentioned",
     "role_family": "Data / Analytics",
-    "seniority": "Senior",
+    "seniority": "Mid / Unspecified",
     "modules": [
       "Unspecified SAP"
     ],
-    "skills": [],
-    "description_excerpt": "Elite is the trusted automation platform for law firm operations across most of the world’s largest and most successful law firms. Elite has guided firms through every technology shift and today delivers the only cloud-native SaaS platform that unifies financial, invoice, time, and data management into a single system of action. With embedded AI, predictive analytics, and integrated payments, Elite’s products enable ",
+    "skills": [
+      "English"
+    ],
+    "description_excerpt": "About Eneba At Eneba, we’re building an open, safe and sustainable marketplace for the gamers of today and tomorrow. Our marketplace supports close to 20m+ active users (and growing fast!), provides a level of trust, safety and market accessibility unparalleled to none. We’re proud of what we’ve accomplished in such a short time and look forward to sharing this journey with you. Join us as we continue to scale, diver",
     "match_terms": [
       "SAP"
     ]
@@ -5745,37 +5713,6 @@
       "GRC / Security"
     ],
     "description_excerpt": "About the opportunity EnergyHub helps utilities build large, valuable virtual power plants (VPPs) from the distributed energy resources their customers own, whatever the type. A VPP is only as big as the number of customers who join it and stay, and only as valuable as the flexible capacity it delivers at a cost the utility can justify. We are hiring a Director of Product to own that growth. The Programs & Customers ",
-    "match_terms": [
-      "SAP"
-    ]
-  },
-  {
-    "id": "f9e1c12821e90ad8",
-    "source": "remotefirst",
-    "title": "Senior Tax Manager",
-    "company": "Eqvilent",
-    "url": "https://remotefirstjobs.com/companies/eqvilent/jobs/senior-tax-manager-875071",
-    "posted_at": null,
-    "locations": [
-      "Worldwide / Not specified"
-    ],
-    "primary_location": "Worldwide / Not specified",
-    "remote": true,
-    "salary_status": "Not disclosed",
-    "salary_min": null,
-    "salary_max": null,
-    "salary_currency": null,
-    "salary_period": null,
-    "sap_focus": "SAP mentioned",
-    "role_family": "Other SAP-Related",
-    "seniority": "Lead / Manager",
-    "modules": [
-      "Unspecified SAP"
-    ],
-    "skills": [
-      "English"
-    ],
-    "description_excerpt": "We are looking for a highly organized and efficient Senior Tax Manager with over 5 years of experience, a proven track record of success, and a passion for providing exceptional tax services for our companies around the world. Our ideal candidate should possess excellent problem-solving and communication skills, with a focus on accuracy and attention to detail, and have a proven ability to work under pressure and con",
     "match_terms": [
       "SAP"
     ]
@@ -5929,36 +5866,6 @@
     ]
   },
   {
-    "id": "b244fa64144ff8de",
-    "source": "remotefirst",
-    "title": "Manager, Sales Engineering Specialists",
-    "company": "Fivetran",
-    "url": "https://remotefirstjobs.com/companies/fivetran/jobs/manager-sales-engineering-specialists-879986",
-    "posted_at": null,
-    "locations": [
-      "United States",
-      "Spain"
-    ],
-    "primary_location": "United States",
-    "remote": true,
-    "salary_status": "Disclosed",
-    "salary_min": 212004,
-    "salary_max": 294450,
-    "salary_currency": null,
-    "salary_period": null,
-    "sap_focus": "SAP module/technical requirement",
-    "role_family": "Data / Analytics",
-    "seniority": "Lead / Manager",
-    "modules": [
-      "EWM / WM / Logistics"
-    ],
-    "skills": [],
-    "description_excerpt": "From Fivetran’s founding until now, our mission has remained the same: to make access to data as simple and reliable as electricity. With Fivetran, customer data arrives in their warehouses, canonical and ready to query, with no engineering or maintenance required. We’re proud that more organizations continue to leverage our technology every day to become truly data-driven. About Us Fivetran and dbt Labs are bringing",
-    "match_terms": [
-      "SAP"
-    ]
-  },
-  {
     "id": "0b0dbf0d7ecd99b8",
     "source": "remotefirst",
     "title": "Technical Support Engineer - English & Mandarin",
@@ -6016,35 +5923,6 @@
       "English"
     ],
     "description_excerpt": "About Us Our leading SaaS-based Global Employment Platform™ enables clients to expand into over 180 countries quickly and efficiently, without the complexities of establishing local entities. At G-P, we’re dedicated to breaking down barriers to global business and creating opportunities for everyone, everywhere. Our diverse, remote-first teams are essential to our success. We empower our Dream Team members with flexi",
-    "match_terms": [
-      "SAP"
-    ]
-  },
-  {
-    "id": "f5ad7adef0f1d7e3",
-    "source": "remotefirst",
-    "title": "Accounts Payable Accountant/Auditor",
-    "company": "GHJ",
-    "url": "https://remotefirstjobs.com/companies/ghj/jobs/accounts-payable-accountantauditor-878048",
-    "posted_at": null,
-    "locations": [
-      "United States"
-    ],
-    "primary_location": "United States",
-    "remote": true,
-    "salary_status": "Disclosed",
-    "salary_min": 62400,
-    "salary_max": 74880,
-    "salary_currency": null,
-    "salary_period": null,
-    "sap_focus": "SAP mentioned",
-    "role_family": "Data / Analytics",
-    "seniority": "Mid / Unspecified",
-    "modules": [
-      "Unspecified SAP"
-    ],
-    "skills": [],
-    "description_excerpt": "A well-established food manufacturing organization is seeking an experiencedSAP Process & Accounts Payable Analyst to support a high-impact process improvement initiative within its Accounts Payable function. This role will focus on analyzing invoice and transaction exceptions, identifying the root causes of processing failures, and helping improve automation and first-time processing rates within SAP. The ideal cand",
     "match_terms": [
       "SAP"
     ]
@@ -6191,35 +6069,6 @@
     "sap_focus": "SAP mentioned",
     "role_family": "Data / Analytics",
     "seniority": "Mid / Unspecified",
-    "modules": [
-      "Unspecified SAP"
-    ],
-    "skills": [],
-    "description_excerpt": "At gFiber, we believe that great internet has the power to drive innovation, strengthen communities, enable the impossible, and do all the everyday things that make all of our world go round. And the job of creating better internet is never done - so we’re growing! Our team is committed to building a place where people who want to make a difference can grow their careers and find their spot to belong. The application",
-    "match_terms": [
-      "SAP"
-    ]
-  },
-  {
-    "id": "feafe07652a731cc",
-    "source": "remotefirst",
-    "title": "Procurement Operations and Helpdesk Manager",
-    "company": "Google Fiber",
-    "url": "https://remotefirstjobs.com/companies/google-fiber/jobs/procurement-operations-and-helpdesk-manager-882883",
-    "posted_at": null,
-    "locations": [
-      "Worldwide / Not specified"
-    ],
-    "primary_location": "Worldwide / Not specified",
-    "remote": true,
-    "salary_status": "Disclosed",
-    "salary_min": 106400,
-    "salary_max": 171700,
-    "salary_currency": null,
-    "salary_period": null,
-    "sap_focus": "SAP mentioned",
-    "role_family": "Technical / Development",
-    "seniority": "Lead / Manager",
     "modules": [
       "Unspecified SAP"
     ],
@@ -6537,6 +6386,167 @@
     ],
     "skills": [],
     "description_excerpt": "Location: This position is remote within US Eastern Standard Time About Finance. Client Finance at Huge helps shape how we price, staff, and deliver client work. We partner with commercial and delivery leaders before commitments are made, monitor economics as work progresses, and challenge forecasts so leaders can act early. As we enter a high-growth phase focused on margin expansion, and innovative delivery and pric",
+    "match_terms": [
+      "SAP"
+    ]
+  },
+  {
+    "id": "5be316cd6f1e9e6b",
+    "source": "remotefirst",
+    "title": "Configuration Specialist",
+    "company": "ICEYE",
+    "url": "https://remotefirstjobs.com/companies/iceye/jobs/configuration-specialist-908551",
+    "posted_at": null,
+    "locations": [
+      "Finland"
+    ],
+    "primary_location": "Finland",
+    "remote": true,
+    "salary_status": "Not disclosed",
+    "salary_min": null,
+    "salary_max": null,
+    "salary_currency": null,
+    "salary_period": null,
+    "sap_focus": "SAP mentioned",
+    "role_family": "Data / Analytics",
+    "seniority": "Lead / Manager",
+    "modules": [
+      "Unspecified SAP"
+    ],
+    "skills": [
+      "Agile / Scrum",
+      "English"
+    ],
+    "description_excerpt": "Role highlights: Configuration Specialist Location: Espoo, Finland Department: Manufacturing Assurance; Global Manufacturing Organisation Reports to: Configuration and Change Team Lead Employment type: Permanent Workplace model: Hybrid Employment is subject to applicable security screening (incl. SUPO, where required) Why this role matters: We are looking for a detail-oriented Configuration Specialist to support our ",
+    "match_terms": [
+      "SAP"
+    ]
+  },
+  {
+    "id": "fad0d0d6ee154476",
+    "source": "remotefirst",
+    "title": "Global Source to Pay Process Owner",
+    "company": "ICEYE",
+    "url": "https://remotefirstjobs.com/companies/iceye/jobs/global-source-to-pay-process-owner-908588",
+    "posted_at": null,
+    "locations": [
+      "Finland"
+    ],
+    "primary_location": "Finland",
+    "remote": true,
+    "salary_status": "Not disclosed",
+    "salary_min": null,
+    "salary_max": null,
+    "salary_currency": null,
+    "salary_period": null,
+    "sap_focus": "SAP mentioned",
+    "role_family": "Technical / Development",
+    "seniority": "Lead / Manager",
+    "modules": [
+      "Unspecified SAP"
+    ],
+    "skills": [
+      "Agile / Scrum"
+    ],
+    "description_excerpt": "Role highlights: Global Source to Pay Process Owner Location: Warsaw (Poland) / Espoo (Finland) Department: Financial Operations Reports to: Global Head of Financial Operations Employment type: Permanent Workplace model: Hybrid Employment is subject to applicable security screening (incl. SUPO, where required) Why this role matters: You will own one harmonised source to pay process across Europe, MEA and APAC. You wi",
+    "match_terms": [
+      "SAP"
+    ]
+  },
+  {
+    "id": "ce4b891c49b7d841",
+    "source": "remotefirst",
+    "title": "Director ERP Program Delivery******Directeur du programme PRE",
+    "company": "IPEX by Aliaxis",
+    "url": "https://remotefirstjobs.com/companies/ipex-by-aliaxis/jobs/director-erp-program-deliverydirecteur-du-programme-pre-908641",
+    "posted_at": null,
+    "locations": [
+      "Worldwide / Not specified"
+    ],
+    "primary_location": "Worldwide / Not specified",
+    "remote": true,
+    "salary_status": "Not disclosed",
+    "salary_min": null,
+    "salary_max": null,
+    "salary_currency": null,
+    "salary_period": null,
+    "sap_focus": "SAP module/technical requirement",
+    "role_family": "Technical / Development",
+    "seniority": "Lead / Manager",
+    "modules": [
+      "S/4HANA",
+      "BTP / Integration"
+    ],
+    "skills": [
+      "S/4HANA",
+      "SAP BTP",
+      "English"
+    ],
+    "description_excerpt": "Version anglaise ci-dessous | English version below IPEX est l’un des principaux fournisseurs nord-américains de systèmes de canalisations en plastique de pointe. Notre mission est de façonner un avenir meilleur en reliant les collectivités à l’eau et à l’énergie. Nous sommes actuellement à la recherche d’un Directeur du programme PRE pour se joindre à notre équipe. Ce poste est basé à Oakville (Ontario) ou Montréal ",
+    "match_terms": [
+      "SAP",
+      "S/4HANA",
+      "BTP"
+    ]
+  },
+  {
+    "id": "e157f069085b130b",
+    "source": "remotefirst",
+    "title": "Master Data Governance Steward***Responsable de la gouvernance des données de base",
+    "company": "IPEX by Aliaxis",
+    "url": "https://remotefirstjobs.com/companies/ipex-by-aliaxis/jobs/master-data-governance-stewardresponsable-de-la-gouvernance-des-donnes-de-base-908610",
+    "posted_at": null,
+    "locations": [
+      "Worldwide / Not specified"
+    ],
+    "primary_location": "Worldwide / Not specified",
+    "remote": true,
+    "salary_status": "Disclosed",
+    "salary_min": 56690,
+    "salary_max": 70846,
+    "salary_currency": null,
+    "salary_period": null,
+    "sap_focus": "SAP module/technical requirement",
+    "role_family": "Data / Analytics",
+    "seniority": "Lead / Manager",
+    "modules": [
+      "MDG / Master Data"
+    ],
+    "skills": [
+      "MDG"
+    ],
+    "description_excerpt": "This is a 12-month contract position IPEX is one of the North American leading providers of advanced plastic piping systems. Our mission is to shape a better tomorrow by connecting people with water and energy. We currently have an exciting opportunity as a Data Governance Steward. This role is based in our Montreal, QC or Oakville, ON office and reports to the Manager, Master Data Governance & Management. Do not mis",
+    "match_terms": [
+      "SAP"
+    ]
+  },
+  {
+    "id": "d22052e810b06de7",
+    "source": "remotefirst",
+    "title": "Supply Planning Lead***Leader de la chaîne d’approvisionnement",
+    "company": "IPEX by Aliaxis",
+    "url": "https://remotefirstjobs.com/companies/ipex-by-aliaxis/jobs/supply-planning-leadleader-de-la-chane-dapprovisionnement-908724",
+    "posted_at": null,
+    "locations": [
+      "Worldwide / Not specified"
+    ],
+    "primary_location": "Worldwide / Not specified",
+    "remote": true,
+    "salary_status": "Disclosed",
+    "salary_min": 56690,
+    "salary_max": 70846,
+    "salary_currency": null,
+    "salary_period": null,
+    "sap_focus": "SAP mentioned",
+    "role_family": "Data / Analytics",
+    "seniority": "Lead / Manager",
+    "modules": [
+      "Unspecified SAP"
+    ],
+    "skills": [
+      "English"
+    ],
+    "description_excerpt": "IPEX is one of the North American leading providers of advanced plastic piping systems. Our mission is to shape a better tomorrow by connecting people with water and energy. We currently have an exciting opportunity as a Supply Planning Lead. This role can be based at our office in Oakville, ON or Montreal, QC and will report to the Supply Planning Manager. Do not miss the opportunity to join a diverse group of peopl",
     "match_terms": [
       "SAP"
     ]
@@ -6890,38 +6900,6 @@
       "ABAP",
       "Fiori",
       "BTP"
-    ]
-  },
-  {
-    "id": "c7deb43513cbdf8e",
-    "source": "remotefirst",
-    "title": "Senior Analyst Supply Chain (SAP APO/IBP)",
-    "company": "Jack Link's Protein Snacks",
-    "url": "https://remotefirstjobs.com/companies/jack-link-s-protein-snacks/jobs/senior-analyst-supply-chain-sap-apoibp-874865",
-    "posted_at": null,
-    "locations": [
-      "Netherlands"
-    ],
-    "primary_location": "Netherlands",
-    "remote": true,
-    "salary_status": "Not disclosed",
-    "salary_min": null,
-    "salary_max": null,
-    "salary_currency": null,
-    "salary_period": null,
-    "sap_focus": "Core SAP delivery role",
-    "role_family": "Technical / Development",
-    "seniority": "Senior",
-    "modules": [
-      "TM / GTS / Supply Chain"
-    ],
-    "skills": [
-      "Agile / Scrum",
-      "English"
-    ],
-    "description_excerpt": "Company Description At Link Snacks , we show up hungry, roll up our sleeves, plaid or otherwise, and dive straight into the hard work. We don’t hide from challenges; we hunt them down. We push harder, move faster, and take the kinds of big swings that built this business in the North Woods of Wisconsin four decades ago. We’re everyday people who deliver extraordinary results. Innovation, creativity, and urgency aren’",
-    "match_terms": [
-      "SAP"
     ]
   },
   {
@@ -7687,35 +7665,6 @@
     ]
   },
   {
-    "id": "f5b304523e6f0811",
-    "source": "remotefirst",
-    "title": "Business Development Executive",
-    "company": "M&S Consulting",
-    "url": "https://remotefirstjobs.com/companies/m-and-s-consulting/jobs/business-development-executive-875872",
-    "posted_at": null,
-    "locations": [
-      "Worldwide / Not specified"
-    ],
-    "primary_location": "Worldwide / Not specified",
-    "remote": true,
-    "salary_status": "Not disclosed",
-    "salary_min": null,
-    "salary_max": null,
-    "salary_currency": null,
-    "salary_period": null,
-    "sap_focus": "SAP mentioned",
-    "role_family": "Support / Operations",
-    "seniority": "Mid / Unspecified",
-    "modules": [
-      "Unspecified SAP"
-    ],
-    "skills": [],
-    "description_excerpt": "About M&S M&S is a systems integrator that helps commercial and public sector organizations get more value from their technology. Our product is our people: we deliver assessment and advisory services, AI-forward development and configuration, and managed services. We work across the leading enterprise vendors/platforms, including Salesforce, AWS, Microsoft, Oracle, SAP, Atlassian, Snowflake, and Anthropic. We also o",
-    "match_terms": [
-      "SAP"
-    ]
-  },
-  {
     "id": "90880f0e5de14694",
     "source": "remotefirst",
     "title": "SAP Integration Consultant - M-Files SAP Connector | EMEA (FIN/SWE/NOR/GER/UK)",
@@ -7863,35 +7812,6 @@
     ]
   },
   {
-    "id": "80bea8e00f069bea",
-    "source": "remotefirst",
-    "title": "Biostatistician - Home Based (SA)",
-    "company": "MMS",
-    "url": "https://remotefirstjobs.com/companies/mms/jobs/biostatistician-home-based-sa-879078",
-    "posted_at": null,
-    "locations": [
-      "South Africa"
-    ],
-    "primary_location": "South Africa",
-    "remote": true,
-    "salary_status": "Not disclosed",
-    "salary_min": null,
-    "salary_max": null,
-    "salary_currency": null,
-    "salary_period": null,
-    "sap_focus": "SAP mentioned",
-    "role_family": "Data / Analytics",
-    "seniority": "Mid / Unspecified",
-    "modules": [
-      "Unspecified SAP"
-    ],
-    "skills": [],
-    "description_excerpt": "Are you looking to join a company where your contributions truly matter, and where you’ll be part of a supportive, innovative team? MMS is a award-winning, data-focused clinical research organization (CRO). We pride ourselves on being a Great Place to Work certified organization, recognized for our exceptional culture and industry best employee retention rate. We support the pharmaceutical, biotech, and medical devic",
-    "match_terms": [
-      "SAP"
-    ]
-  },
-  {
     "id": "1a58ba7868bbca39",
     "source": "remotefirst",
     "title": "Finance Assistant",
@@ -7982,35 +7902,6 @@
     "description_excerpt": "JOB TITLE: Proposal Coordinator II DEPARTMENT: Strategic Sourcing REPORTS TO: Strategic Bids & Contracts Team Manager FLSA STATUS: Exempt JOB TYPE: Full Time LOCATION: Remote (USA Only) COMPENSATION: Compensation will be commensurate with the scope of the role, responsibilities, and the skills and experience of the selected candidate ADDITIONAL COMPENSATION: Annual bonus opportunity | Annual merit pay review APPLICAT",
     "match_terms": [
       "Ariba"
-    ]
-  },
-  {
-    "id": "1fd50d7a89cd830d",
-    "source": "remotefirst",
-    "title": "Academic Counselor for MiaPrep Online High School (MOHS)",
-    "company": "Miacademy",
-    "url": "https://remotefirstjobs.com/companies/miaplaza-inc/jobs/academic-counselor-for-miaprep-online-high-school-mohs-883055",
-    "posted_at": null,
-    "locations": [
-      "Worldwide / Not specified"
-    ],
-    "primary_location": "Worldwide / Not specified",
-    "remote": true,
-    "salary_status": "Disclosed",
-    "salary_min": 51896,
-    "salary_max": 72945,
-    "salary_currency": null,
-    "salary_period": null,
-    "sap_focus": "SAP mentioned",
-    "role_family": "Data / Analytics",
-    "seniority": "Lead / Manager",
-    "modules": [
-      "Unspecified SAP"
-    ],
-    "skills": [],
-    "description_excerpt": "Description Location : 100% remote within the U.S. (any U.S. time zone) Classification : Full-time, non-exempt employee Salary : $24.95 - $35.07 per hour Welcome to Miaplaza! Our vision is to elevate online learning by applying the most successful approaches in virtual education to create an accessible and inclusive homeschool curriculum platform where all students can be successful! MiaPrep Online High School (MOHS)",
-    "match_terms": [
-      "SAP"
     ]
   },
   {
@@ -8195,38 +8086,6 @@
     ],
     "skills": [],
     "description_excerpt": "The Senior Tax Analyst is a hands-on member of the Indirect Tax team, owning the day-to-day preparation and reconciliation of VAT/GST filings across EMEA, APAC and LATAM. Reporting to the VAT Manager, you will support compliance, resolve transactional tax issues, and help improve the processes and systems that drive accurate indirect tax reporting in a fast-paced, global environment. We are looking to speak to candid",
-    "match_terms": [
-      "SAP"
-    ]
-  },
-  {
-    "id": "9acef77a2f5712cb",
-    "source": "remotefirst",
-    "title": "Staff Technical Program Manager, IT Audit & Governance",
-    "company": "MongoDB",
-    "url": "https://remotefirstjobs.com/companies/mongodb/jobs/staff-technical-program-manager-it-audit-governance-880359",
-    "posted_at": null,
-    "locations": [
-      "United States"
-    ],
-    "primary_location": "United States",
-    "remote": true,
-    "salary_status": "Disclosed",
-    "salary_min": 151000,
-    "salary_max": 297000,
-    "salary_currency": null,
-    "salary_period": null,
-    "sap_focus": "SAP module/technical requirement",
-    "role_family": "Project / Program",
-    "seniority": "Lead / Manager",
-    "modules": [
-      "Basis / Security"
-    ],
-    "skills": [
-      "GRC / Security",
-      "Agile / Scrum"
-    ],
-    "description_excerpt": "We’re looking for a senior, hands-on leader to own IT audit and governance across all of our applications, infrastructure, and systems. You’ll be accountable for keeping IT audit-ready every day: SOX ITGCs and ITACs, plus the broader audit and governance obligations that touch the technology stack (SOC reports, ISO, security and regulatory audits). This role is about accountability and execution. You’ll work with cro",
     "match_terms": [
       "SAP"
     ]
@@ -9181,6 +9040,38 @@
     ]
   },
   {
+    "id": "9f6735c3ed9111e9",
+    "source": "remotefirst",
+    "title": "Associate Staff Engineer, Hybris",
+    "company": "Nagarro",
+    "url": "https://remotefirstjobs.com/companies/nagarro/jobs/associate-staff-engineer-hybris-907826",
+    "posted_at": null,
+    "locations": [
+      "India"
+    ],
+    "primary_location": "India",
+    "remote": true,
+    "salary_status": "Not disclosed",
+    "salary_min": null,
+    "salary_max": null,
+    "salary_currency": null,
+    "salary_period": null,
+    "sap_focus": "SAP module/technical requirement",
+    "role_family": "Technical / Development",
+    "seniority": "Junior",
+    "modules": [
+      "CRM / CX / Commerce"
+    ],
+    "skills": [
+      "Agile / Scrum"
+    ],
+    "description_excerpt": "Company Description 👋🏼 We’re Nagarro. We are a digital product engineering company that is scaling in a big way! We build products, services, and experiences that inspire, excite, and delight. We work at scale — across all devices and digital mediums, and our people exist everywhere in the world (18,000+ experts across 33 countries, to be exact). Our work culture is dynamic and non-hierarchical. We’re looking for gre",
+    "match_terms": [
+      "SAP",
+      "Hybris / Commerce Cloud"
+    ]
+  },
+  {
     "id": "43219a0e78303e4a",
     "source": "remotefirst",
     "title": "Backup System Engineer (m/w/d)",
@@ -9497,39 +9388,6 @@
     ]
   },
   {
-    "id": "79965772d92d6c0e",
-    "source": "remotefirst",
-    "title": "SAP FI/CO Senior Consultant (m/f/d)",
-    "company": "Nagarro",
-    "url": "https://remotefirstjobs.com/companies/nagarro/jobs/sap-fico-senior-consultant-mfd-882892",
-    "posted_at": null,
-    "locations": [
-      "Germany"
-    ],
-    "primary_location": "Germany",
-    "remote": true,
-    "salary_status": "Not disclosed",
-    "salary_min": null,
-    "salary_max": null,
-    "salary_currency": null,
-    "salary_period": null,
-    "sap_focus": "Core SAP delivery role",
-    "role_family": "Functional Consulting",
-    "seniority": "Senior",
-    "modules": [
-      "FI / CO / FICO"
-    ],
-    "skills": [
-      "FICO",
-      "English",
-      "German"
-    ],
-    "description_excerpt": "Company Description 👋🏼 We’re Nagarro. We are a digital product engineering company that is scaling in a big way! We build products, services, and experiences that inspire, excite, and delight. We work at scale — across all devices and digital mediums, and our people exist everywhere in the world (18,000 experts across 37 countries, to be exact). Our work culture is dynamic and non-hierarchical. Nagarro’s global SAP b",
-    "match_terms": [
-      "SAP"
-    ]
-  },
-  {
     "id": "fcdf798bd567db96",
     "source": "remotefirst",
     "title": "SAP FICA Consultant with German",
@@ -9723,38 +9581,6 @@
     ]
   },
   {
-    "id": "6fa2f894a4b18e0d",
-    "source": "remotefirst",
-    "title": "SAP HCM Payroll Consultant (m/f/d)",
-    "company": "Nagarro",
-    "url": "https://remotefirstjobs.com/companies/nagarro/jobs/sap-hcm-payroll-consultant-mfd-882902",
-    "posted_at": null,
-    "locations": [
-      "Germany"
-    ],
-    "primary_location": "Germany",
-    "remote": true,
-    "salary_status": "Not disclosed",
-    "salary_min": null,
-    "salary_max": null,
-    "salary_currency": null,
-    "salary_period": null,
-    "sap_focus": "Core SAP delivery role",
-    "role_family": "Functional Consulting",
-    "seniority": "Mid / Unspecified",
-    "modules": [
-      "HCM / SuccessFactors"
-    ],
-    "skills": [
-      "English",
-      "German"
-    ],
-    "description_excerpt": "Company Description 👋🏼 We’re Nagarro. We are a digital product engineering company that is scaling in a big way! We build products, services, and experiences that inspire, excite, and delight. We work at scale — across all devices and digital mediums, and our people exist everywhere in the world (18,000 experts across 38 countries, to be exact). Our work culture is dynamic and non-hierarchical. Nagarro’s global SAP b",
-    "match_terms": [
-      "SAP"
-    ]
-  },
-  {
     "id": "a536698ebd6db71c",
     "source": "remotefirst",
     "title": "SAP HXM Payroll Consultant",
@@ -9924,108 +9750,6 @@
     "match_terms": [
       "SAP",
       "S/4HANA"
-    ]
-  },
-  {
-    "id": "b78652d014c333f4",
-    "source": "remotefirst",
-    "title": "SAP QM Consultant",
-    "company": "Nagarro",
-    "url": "https://remotefirstjobs.com/companies/nagarro/jobs/sap-qm-consultant-879317",
-    "posted_at": null,
-    "locations": [
-      "Hungary"
-    ],
-    "primary_location": "Hungary",
-    "remote": true,
-    "salary_status": "Not disclosed",
-    "salary_min": null,
-    "salary_max": null,
-    "salary_currency": null,
-    "salary_period": null,
-    "sap_focus": "Core SAP delivery role",
-    "role_family": "Functional Consulting",
-    "seniority": "Mid / Unspecified",
-    "modules": [
-      "PP / QM / Manufacturing"
-    ],
-    "skills": [
-      "SAP PP",
-      "SAP QM",
-      "English",
-      "German"
-    ],
-    "description_excerpt": "Company Description 👋🏼 We’re Nagarro. We are a digital product engineering company that is scaling in a big way! We build products, services, and experiences that inspire, excite, and delight. We work at scale — across all devices and digital mediums, and our people exist everywhere in the world (18 000+ experts across 39 countries, to be exact). Our work culture is dynamic and non-hierarchical. We’re looking for gre",
-    "match_terms": [
-      "SAP"
-    ]
-  },
-  {
-    "id": "949d6854be1b5071",
-    "source": "remotefirst",
-    "title": "SAP QM Consultant",
-    "company": "Nagarro",
-    "url": "https://remotefirstjobs.com/companies/nagarro/jobs/sap-qm-consultant-879314",
-    "posted_at": null,
-    "locations": [
-      "Poland"
-    ],
-    "primary_location": "Poland",
-    "remote": true,
-    "salary_status": "Not disclosed",
-    "salary_min": null,
-    "salary_max": null,
-    "salary_currency": null,
-    "salary_period": null,
-    "sap_focus": "Core SAP delivery role",
-    "role_family": "Functional Consulting",
-    "seniority": "Mid / Unspecified",
-    "modules": [
-      "PP / QM / Manufacturing"
-    ],
-    "skills": [
-      "SAP PP",
-      "SAP QM",
-      "English",
-      "German"
-    ],
-    "description_excerpt": "Company Description 👋🏼 We’re Nagarro. We are a digital product engineering company that is scaling in a big way! We build products, services, and experiences that inspire, excite, and delight. We work at scale — across all devices and digital mediums, and our people exist everywhere in the world (18 000+ experts across 39 countries, to be exact). Our work culture is dynamic and non-hierarchical. We’re looking for gre",
-    "match_terms": [
-      "SAP"
-    ]
-  },
-  {
-    "id": "637e3f2f23e19996",
-    "source": "remotefirst",
-    "title": "SAP QM Consultant",
-    "company": "Nagarro",
-    "url": "https://remotefirstjobs.com/companies/nagarro/jobs/sap-qm-consultant-879312",
-    "posted_at": null,
-    "locations": [
-      "Romania"
-    ],
-    "primary_location": "Romania",
-    "remote": true,
-    "salary_status": "Not disclosed",
-    "salary_min": null,
-    "salary_max": null,
-    "salary_currency": null,
-    "salary_period": null,
-    "sap_focus": "Core SAP delivery role",
-    "role_family": "Functional Consulting",
-    "seniority": "Mid / Unspecified",
-    "modules": [
-      "PP / QM / Manufacturing"
-    ],
-    "skills": [
-      "SAP PP",
-      "SAP QM",
-      "English",
-      "German"
-    ],
-    "description_excerpt": "Company Description 👋🏼 We’re Nagarro. We are a digital product engineering company that is scaling in a big way! We build products, services, and experiences that inspire, excite, and delight. We work at scale — across all devices and digital mediums, and our people exist everywhere in the world (18 000+ experts across 39 countries, to be exact). Our work culture is dynamic and non-hierarchical. We’re looking for gre",
-    "match_terms": [
-      "SAP"
     ]
   },
   {
@@ -10269,35 +9993,35 @@
     ]
   },
   {
-    "id": "e763b872838c8545",
+    "id": "69b1b5d1baabe4dc",
     "source": "remotefirst",
-    "title": "Senior Linux Engineer",
+    "title": "Senior Engineer, Hybris",
     "company": "Nagarro",
-    "url": "https://remotefirstjobs.com/companies/nagarro/jobs/senior-linux-engineer-881128",
+    "url": "https://remotefirstjobs.com/companies/nagarro/jobs/senior-engineer-hybris-907769",
     "posted_at": null,
     "locations": [
-      "Germany"
+      "Sri Lanka"
     ],
-    "primary_location": "Germany",
+    "primary_location": "Sri Lanka",
     "remote": true,
     "salary_status": "Not disclosed",
     "salary_min": null,
     "salary_max": null,
     "salary_currency": null,
     "salary_period": null,
-    "sap_focus": "SAP mentioned",
+    "sap_focus": "SAP module/technical requirement",
     "role_family": "Technical / Development",
     "seniority": "Senior",
     "modules": [
-      "Unspecified SAP"
+      "CRM / CX / Commerce"
     ],
     "skills": [
-      "English",
-      "German"
+      "Agile / Scrum"
     ],
-    "description_excerpt": "Company Description In the SAP division of Nagarro, we bundle our expertise for critical business applications, complex ERP landscapes & end-to-end solutions. As a leading force in innovation, we stand as the go-to full-service SAP partner for both medium-sized enterprises and large international corporations. Nagarro helps future-proof your business through a forward-thinking, fluidic, and CARING mindset. We excel a",
+    "description_excerpt": "Company Description 👋🏼 We’re Nagarro. We are a digital product engineering company that is scaling in a big way! We build products, services, and experiences that inspire, excite, and delight. We work at scale — across all devices and digital mediums, and our people exist everywhere in the world (18,000+ experts across 33 countries, to be exact). Our work culture is dynamic and non-hierarchical. We’re looking for gre",
     "match_terms": [
-      "SAP"
+      "SAP",
+      "Hybris / Commerce Cloud"
     ]
   },
   {
@@ -11064,11 +10788,11 @@
     ]
   },
   {
-    "id": "0034c718383ab1b8",
+    "id": "faba81060ee8d58e",
     "source": "remotefirst",
-    "title": "Senior Staff Consultant ,SAP Basis",
+    "title": "Senior Staff Consultant ,SAP Analytics Data Manageme",
     "company": "Nagarro",
-    "url": "https://remotefirstjobs.com/companies/nagarro/jobs/senior-staff-consultant-sap-basis-874710",
+    "url": "https://remotefirstjobs.com/companies/nagarro/jobs/senior-staff-consultant-sap-analytics-data-manageme-907756",
     "posted_at": null,
     "locations": [
       "India"
@@ -11081,16 +10805,15 @@
     "salary_currency": null,
     "salary_period": null,
     "sap_focus": "Core SAP delivery role",
-    "role_family": "Basis / Security",
+    "role_family": "Data / Analytics",
     "seniority": "Lead / Manager",
     "modules": [
-      "Basis / Security"
+      "Unspecified SAP"
     ],
     "skills": [],
     "description_excerpt": "Company Description 👋🏼 We’re Nagarro. We are a digital product engineering company that is scaling in a big way! We build products, services, and experiences that inspire, excite, and delight. We work at scale — across all devices and digital mediums, and our people exist everywhere in the world (18,000+ experts across 33 countries, to be exact). Our work culture is dynamic and non-hierarchical. We’re looking for gre",
     "match_terms": [
-      "SAP",
-      "SAP Basis"
+      "SAP"
     ]
   },
   {
@@ -11877,38 +11600,6 @@
       "English"
     ],
     "description_excerpt": "Why NeuraFlash, Part of Accenture: At NeuraFlash, Part of Accenture, we are redefining the future of business through the power of AI and groundbreaking technologies like Agentforce. As a trusted leader in AI, AWS, and Salesforce innovation, we craft intelligent solutions—integrating Salesforce Einstein, Service Cloud Voice, Amazon Connect, Agentforce and more—to revolutionize workflows, elevate customer experiences,",
-    "match_terms": [
-      "SAP"
-    ]
-  },
-  {
-    "id": "91d93dfce58e48c5",
-    "source": "remotefirst",
-    "title": "Global Billing Manager",
-    "company": "New Era Technology",
-    "url": "https://remotefirstjobs.com/companies/new-era-technology/jobs/global-billing-manager-882819",
-    "posted_at": null,
-    "locations": [
-      "Worldwide / Not specified"
-    ],
-    "primary_location": "Worldwide / Not specified",
-    "remote": true,
-    "salary_status": "Disclosed",
-    "salary_min": 110000,
-    "salary_max": 150000,
-    "salary_currency": null,
-    "salary_period": null,
-    "sap_focus": "SAP module/technical requirement",
-    "role_family": "Basis / Security",
-    "seniority": "Lead / Manager",
-    "modules": [
-      "Basis / Security"
-    ],
-    "skills": [
-      "GRC / Security",
-      "English"
-    ],
-    "description_excerpt": "Join New Era Technology, where People First is at the heart of everything we do. With a global team of over 3,000 professionals, we’re committed to creating a workplace where everyone feels valued, empowered, and inspired to grow. Our mission is to securely connect people, places, and information with end-to-end technology solutions at scale. At New Era, you’ll join a team-oriented culture that prioritizes your perso",
     "match_terms": [
       "SAP"
     ]
@@ -13324,66 +13015,6 @@
     ]
   },
   {
-    "id": "cf88bbc7d3c6bfd7",
-    "source": "remotefirst",
-    "title": "Senior Inside Sales Representative",
-    "company": "Pivot + Edge",
-    "url": "https://remotefirstjobs.com/companies/pivot-plus-edge/jobs/senior-inside-sales-representative-881003",
-    "posted_at": null,
-    "locations": [
-      "Worldwide / Not specified"
-    ],
-    "primary_location": "Worldwide / Not specified",
-    "remote": true,
-    "salary_status": "Not disclosed",
-    "salary_min": null,
-    "salary_max": null,
-    "salary_currency": null,
-    "salary_period": null,
-    "sap_focus": "SAP mentioned",
-    "role_family": "Functional Consulting",
-    "seniority": "Lead / Manager",
-    "modules": [
-      "Unspecified SAP"
-    ],
-    "skills": [],
-    "description_excerpt": "Description About Macnica Macnica Americas, Inc. is the North American division of Macnica Fuji Electronics Holdings, Inc. a $10 billion technology solutions provider with a stronghold in semiconductor distribution. Macnica excels in customizing solutions to client requirements and leveraging skilled engineers to expedite product development without compromising outcomes for our clients. Learn more about the Macnica ",
-    "match_terms": [
-      "SAP"
-    ]
-  },
-  {
-    "id": "e89ddab86c6fd3e3",
-    "source": "remotefirst",
-    "title": "Senior Clinical Data Manager",
-    "company": "Precision Medicine Group",
-    "url": "https://remotefirstjobs.com/companies/precision-medicine-group/jobs/senior-clinical-data-manager-876522",
-    "posted_at": null,
-    "locations": [
-      "Mexico"
-    ],
-    "primary_location": "Mexico",
-    "remote": true,
-    "salary_status": "Not disclosed",
-    "salary_min": null,
-    "salary_max": null,
-    "salary_currency": null,
-    "salary_period": null,
-    "sap_focus": "SAP mentioned",
-    "role_family": "Data / Analytics",
-    "seniority": "Lead / Manager",
-    "modules": [
-      "Unspecified SAP"
-    ],
-    "skills": [
-      "English"
-    ],
-    "description_excerpt": "We’re expanding across Mexico, Brazil, Argentina, Colombia, Chile , and Peru , and we’re looking for an experienced Clinical Data Manager to help build the foundation of our growing LATAM Data Management team, ensuring the delivery of high-quality clinical data that drives successful clinical trials and accelerates innovative therapies to patients. Position Summary: The Senior Clinical Data Manager/Principal Clinical",
-    "match_terms": [
-      "SAP"
-    ]
-  },
-  {
     "id": "50b204c480739e27",
     "source": "remotefirst",
     "title": "Senior Manager, Data Management",
@@ -13475,38 +13106,6 @@
     ]
   },
   {
-    "id": "ad5839a042b467b1",
-    "source": "remotefirst",
-    "title": "Rebates Specialist",
-    "company": "Public Group",
-    "url": "https://remotefirstjobs.com/companies/public-group/jobs/rebates-specialist-878202",
-    "posted_at": null,
-    "locations": [
-      "Greece"
-    ],
-    "primary_location": "Greece",
-    "remote": true,
-    "salary_status": "Not disclosed",
-    "salary_min": null,
-    "salary_max": null,
-    "salary_currency": null,
-    "salary_period": null,
-    "sap_focus": "SAP module/technical requirement",
-    "role_family": "Data / Analytics",
-    "seniority": "Mid / Unspecified",
-    "modules": [
-      "HANA / Data"
-    ],
-    "skills": [
-      "SAP BW / BI",
-      "English"
-    ],
-    "description_excerpt": "Why Join Us? It’s More Than a Job in Retail, It’s Your Story. At Public Group, we believe in the power of our people in a sustainable way. That’s why we’re not just focused on what you do, but who you become. We’re committed to fueling your growth, because when you win, we all win. Imagine a place where you feel supported, valued, and empowered to make a real difference. A place where you can build a career you love,",
-    "match_terms": [
-      "SAP"
-    ]
-  },
-  {
     "id": "6741c094f4332991",
     "source": "remotefirst",
     "title": "Director, Strategic Sourcing & Procurement - 1175",
@@ -13541,6 +13140,35 @@
       "SAP",
       "S/4HANA",
       "Ariba"
+    ]
+  },
+  {
+    "id": "b041f2dbfd43dd55",
+    "source": "remotefirst",
+    "title": "Forward Deployed Palantir Solutions Lead",
+    "company": "Rackspace Technology",
+    "url": "https://remotefirstjobs.com/companies/rackspace-technology/jobs/forward-deployed-palantir-solutions-lead-908751",
+    "posted_at": null,
+    "locations": [
+      "United States"
+    ],
+    "primary_location": "United States",
+    "remote": true,
+    "salary_status": "Disclosed",
+    "salary_min": 192610,
+    "salary_max": 338993,
+    "salary_currency": null,
+    "salary_period": null,
+    "sap_focus": "SAP mentioned",
+    "role_family": "Technical / Development",
+    "seniority": "Lead / Manager",
+    "modules": [
+      "Unspecified SAP"
+    ],
+    "skills": [],
+    "description_excerpt": "As a Forward Deployed Palantir Solutions Lead at Rackspace Technology, you will own the AI and data strategy for a portfolio of strategic enterprise accounts in either Healthcare, BFSI, Manufacturing, or Logistics/Supply Chain verticals, supporting existing customers and net-new pursuits alike. Embedded with the customer’s operational and financial leadership, you will run scope-to-build bootcamps on Palantir Foundry",
+    "match_terms": [
+      "SAP"
     ]
   },
   {
@@ -14044,35 +13672,6 @@
     ]
   },
   {
-    "id": "35b8e0f24b2a9c9d",
-    "source": "remotefirst",
-    "title": "Specialist, Information Process Planner - Logistics",
-    "company": "Scout Motors Inc.",
-    "url": "https://remotefirstjobs.com/companies/scout-motors-inc/jobs/specialist-information-process-planner-logistics-882286",
-    "posted_at": null,
-    "locations": [
-      "United States"
-    ],
-    "primary_location": "United States",
-    "remote": true,
-    "salary_status": "Disclosed",
-    "salary_min": 95000,
-    "salary_max": 120000,
-    "salary_currency": null,
-    "salary_period": null,
-    "sap_focus": "SAP module/technical requirement",
-    "role_family": "Technical / Development",
-    "seniority": "Mid / Unspecified",
-    "modules": [
-      "EWM / WM / Logistics"
-    ],
-    "skills": [],
-    "description_excerpt": "Here at Scout Motors, we’re carrying forward the heritage of one of the most iconic American vehicles in history. A vehicle dating back to 1960. One that forged the path for future generations of rugged SUVs and trucks and will do so once again. But Scout is more than just a brand, it’s a legacy steeped in a culture of exploration, caretaking, and hard work. The Scout brand is all about respect. Respect for the past ",
-    "match_terms": [
-      "SAP"
-    ]
-  },
-  {
     "id": "ae51726b0cd97e4a",
     "source": "remotefirst",
     "title": "Specialist, Logistics Cost Management",
@@ -14474,6 +14073,1447 @@
     "match_terms": [
       "SAP",
       "S/4HANA"
+    ]
+  },
+  {
+    "id": "0f0a1aae440589ab",
+    "source": "remotefirst",
+    "title": "Architect SAP Enterprise (m/w/d)",
+    "company": "Sopra Steria",
+    "url": "https://remotefirstjobs.com/companies/sopra-steria/jobs/architect-sap-enterprise-mwd-909047",
+    "posted_at": null,
+    "locations": [
+      "Worldwide / Not specified"
+    ],
+    "primary_location": "Worldwide / Not specified",
+    "remote": true,
+    "salary_status": "Not disclosed",
+    "salary_min": null,
+    "salary_max": null,
+    "salary_currency": null,
+    "salary_period": null,
+    "sap_focus": "Core SAP delivery role",
+    "role_family": "Architecture",
+    "seniority": "Mid / Unspecified",
+    "modules": [
+      "Unspecified SAP"
+    ],
+    "skills": [],
+    "description_excerpt": "Unternehmensbeschreibung Wir sind als eine der führenden europäischen Management- und Technologieberatungen ein echter Tech-Player. Wir sehen uns als Vordenker*innen, handeln und denken strategisch, entwickeln mit unseren Kunden maßgeschneiderte Lösungen, sowie präzise Prozesse und implementieren innovative Technologien. Weltweit sind wir über 50.000 tech-affine und kluge Köpfe – gemeinsam gestalten wir die Zukunft u",
+    "match_terms": [
+      "SAP"
+    ]
+  },
+  {
+    "id": "c8c482622e4b11a2",
+    "source": "remotefirst",
+    "title": "Architecte Solution - EAM / GMAO - Solutions & Expertises - Lyon",
+    "company": "Sopra Steria",
+    "url": "https://remotefirstjobs.com/companies/sopra-steria/jobs/architecte-solution-eam-gmao-solutions-expertises-lyon-909130",
+    "posted_at": null,
+    "locations": [
+      "France"
+    ],
+    "primary_location": "France",
+    "remote": true,
+    "salary_status": "Not disclosed",
+    "salary_min": null,
+    "salary_max": null,
+    "salary_currency": null,
+    "salary_period": null,
+    "sap_focus": "SAP mentioned",
+    "role_family": "Support / Operations",
+    "seniority": "Mid / Unspecified",
+    "modules": [
+      "Unspecified SAP"
+    ],
+    "skills": [
+      "Agile / Scrum"
+    ],
+    "description_excerpt": "Description de l’entreprise Sopra Steria , acteur majeur de la Tech en Europe avec 56 000 collaborateurs dans près de 30 pays, est reconnu pour ses activités de conseil, de services numériques et d’édition de logiciels. Il aide ses clients à mener leur transformation digitale et à obtenir des bénéfices concrets et durables. Le Groupe apporte une réponse globale aux enjeux de compétitivité des grandes entreprises et o",
+    "match_terms": [
+      "SAP"
+    ]
+  },
+  {
+    "id": "2e9fc8af7755e636",
+    "source": "remotefirst",
+    "title": "Architecte Solution - EAM/GMAO - Business Lines Solutions & Expertises - Ile-de-France",
+    "company": "Sopra Steria",
+    "url": "https://remotefirstjobs.com/companies/sopra-steria/jobs/architecte-solution-eamgmao-business-lines-solutions-expertises-iledefrance-908918",
+    "posted_at": null,
+    "locations": [
+      "France"
+    ],
+    "primary_location": "France",
+    "remote": true,
+    "salary_status": "Not disclosed",
+    "salary_min": null,
+    "salary_max": null,
+    "salary_currency": null,
+    "salary_period": null,
+    "sap_focus": "SAP mentioned",
+    "role_family": "Support / Operations",
+    "seniority": "Mid / Unspecified",
+    "modules": [
+      "Unspecified SAP"
+    ],
+    "skills": [
+      "Agile / Scrum"
+    ],
+    "description_excerpt": "Description de l’entreprise Sopra Steria , acteur majeur de la Tech en Europe, avec 50 000 collaborateurs dans près de 30 pays, est reconnu pour ses activités de conseil, de services et solutions numériques. Il aide ses clients à mener leur transformation digitale et à obtenir des bénéfices concrets et durables. Le Groupe apporte une réponse globale aux enjeux de compétitivité des grandes entreprises et organisations",
+    "match_terms": [
+      "SAP"
+    ]
+  },
+  {
+    "id": "f880da845208a9cf",
+    "source": "remotefirst",
+    "title": "Consultant SAP HCM (m/w/d)",
+    "company": "Sopra Steria",
+    "url": "https://remotefirstjobs.com/companies/sopra-steria/jobs/consultant-sap-hcm-mwd-908978",
+    "posted_at": null,
+    "locations": [
+      "Worldwide / Not specified"
+    ],
+    "primary_location": "Worldwide / Not specified",
+    "remote": true,
+    "salary_status": "Not disclosed",
+    "salary_min": null,
+    "salary_max": null,
+    "salary_currency": null,
+    "salary_period": null,
+    "sap_focus": "Core SAP delivery role",
+    "role_family": "Functional Consulting",
+    "seniority": "Mid / Unspecified",
+    "modules": [
+      "HCM / SuccessFactors"
+    ],
+    "skills": [],
+    "description_excerpt": "Unternehmensbeschreibung Wir sind als eine der führenden europäischen Management- und Technologieberatungen ein echter Tech-Player. Wir sehen uns als Vordenker*innen, handeln und denken strategisch, entwickeln mit unseren Kunden maßgeschneiderte Lösungen, sowie präzise Prozesse und implementieren innovative Technologien. Weltweit sind wir über 50.000 tech-affine und kluge Köpfe – gemeinsam gestalten wir die Zukunft u",
+    "match_terms": [
+      "SAP"
+    ]
+  },
+  {
+    "id": "d2f31903eeec699a",
+    "source": "remotefirst",
+    "title": "Consultant(e) Senior - Transformation digitale - Lille",
+    "company": "Sopra Steria",
+    "url": "https://remotefirstjobs.com/companies/sopra-steria/jobs/consultante-senior-transformation-digitale-lille-908891",
+    "posted_at": null,
+    "locations": [
+      "France"
+    ],
+    "primary_location": "France",
+    "remote": true,
+    "salary_status": "Not disclosed",
+    "salary_min": null,
+    "salary_max": null,
+    "salary_currency": null,
+    "salary_period": null,
+    "sap_focus": "SAP mentioned",
+    "role_family": "Functional Consulting",
+    "seniority": "Senior",
+    "modules": [
+      "Unspecified SAP"
+    ],
+    "skills": [],
+    "description_excerpt": "Description de l’entreprise Vous êtes curieux·se, motivé·e par les transformations humaines et technologiques ? Vous avez envie d’apprendre en continu au contact de nos équipes, d’être confronté·e à de nouveaux clients / contextes et à des problématiques variées ? Alors vous êtes au bon endroit. Chez Sopra Steria Next, vous rejoignez un cabinet de conseil qui s’inscrit pleinement dans les activités de conseil. Grâce ",
+    "match_terms": [
+      "SAP"
+    ]
+  },
+  {
+    "id": "eb4ec53fe18ebcbf",
+    "source": "remotefirst",
+    "title": "Consultor/a SAP BW con inglés alto",
+    "company": "Sopra Steria",
+    "url": "https://remotefirstjobs.com/companies/sopra-steria/jobs/consultora-sap-bw-con-ingls-alto-908788",
+    "posted_at": null,
+    "locations": [
+      "Spain"
+    ],
+    "primary_location": "Spain",
+    "remote": true,
+    "salary_status": "Not disclosed",
+    "salary_min": null,
+    "salary_max": null,
+    "salary_currency": null,
+    "salary_period": null,
+    "sap_focus": "SAP-titled role",
+    "role_family": "Technical / Development",
+    "seniority": "Mid / Unspecified",
+    "modules": [
+      "S/4HANA",
+      "ABAP / Development",
+      "HANA / Data"
+    ],
+    "skills": [
+      "ABAP",
+      "S/4HANA",
+      "SAP HANA",
+      "CDS Views",
+      "SAP BW / BI"
+    ],
+    "description_excerpt": "Descripción de la empresa Porque trabajar en Sopra Steria, también es sentir Sopra Steria . Somos un reconocido líder europeo en consultoría, servicios digitales y desarrollo de software, con cerca de 56.000 empleados en casi 30 países y más de 4.000 en España. Nos enfocamos en las personas, en su formación y desarrollo profesional, lo que nos impulsa a crecer y mejorar constantemente. Tenemos pasión por lo digital y",
+    "match_terms": [
+      "SAP",
+      "S/4HANA",
+      "ABAP",
+      "HANA",
+      "BW/4HANA"
+    ]
+  },
+  {
+    "id": "147bd942b653c47f",
+    "source": "remotefirst",
+    "title": "Consultor/a SAP MM-WM",
+    "company": "Sopra Steria",
+    "url": "https://remotefirstjobs.com/companies/sopra-steria/jobs/consultora-sap-mmwm-909036",
+    "posted_at": null,
+    "locations": [
+      "Spain"
+    ],
+    "primary_location": "Spain",
+    "remote": true,
+    "salary_status": "Not disclosed",
+    "salary_min": null,
+    "salary_max": null,
+    "salary_currency": null,
+    "salary_period": null,
+    "sap_focus": "SAP-titled role",
+    "role_family": "Other SAP-Related",
+    "seniority": "Mid / Unspecified",
+    "modules": [
+      "MM / Procurement",
+      "EWM / WM / Logistics"
+    ],
+    "skills": [
+      "SAP MM"
+    ],
+    "description_excerpt": "Descripción de la empresa Porque trabajar en Sopra Steria, también es sentir Sopra Steria . Somos un reconocido líder europeo en consultoría, servicios digitales y desarrollo de software, con cerca de 56.000 empleados en casi 30 países y más de 4.000 en España. Nos enfocamos en las personas, en su formación y desarrollo profesional, lo que nos impulsa a crecer y mejorar constantemente. Tenemos pasión por lo digital y",
+    "match_terms": [
+      "SAP"
+    ]
+  },
+  {
+    "id": "24e2999ca30b1f2c",
+    "source": "remotefirst",
+    "title": "Data Engineer - Data Factory - Services Financiers - Nantes",
+    "company": "Sopra Steria",
+    "url": "https://remotefirstjobs.com/companies/sopra-steria/jobs/data-engineer-data-factory-services-financiers-nantes-909245",
+    "posted_at": null,
+    "locations": [
+      "France"
+    ],
+    "primary_location": "France",
+    "remote": true,
+    "salary_status": "Not disclosed",
+    "salary_min": null,
+    "salary_max": null,
+    "salary_currency": null,
+    "salary_period": null,
+    "sap_focus": "SAP module/technical requirement",
+    "role_family": "Technical / Development",
+    "seniority": "Mid / Unspecified",
+    "modules": [
+      "HANA / Data"
+    ],
+    "skills": [
+      "SAP BW / BI"
+    ],
+    "description_excerpt": "Description de l’entreprise Sopra Steria , acteur majeur de la Tech en Europe, avec 51 000 collaborateurs dans près de 30 pays, est reconnu pour ses activités de conseil, de services et solutions numériques. Il aide ses clients à mener leur transformation digitale et à obtenir des bénéfices concrets et durables. Le Groupe apporte une réponse globale aux enjeux de compétitivité des grandes entreprises et organisations",
+    "match_terms": [
+      "SAP"
+    ]
+  },
+  {
+    "id": "64c5abd687bd51d0",
+    "source": "remotefirst",
+    "title": "Developer SAP CML / CMS (m/w/d)",
+    "company": "Sopra Steria",
+    "url": "https://remotefirstjobs.com/companies/sopra-steria/jobs/developer-sap-cml-cms-mwd-908975",
+    "posted_at": null,
+    "locations": [
+      "Worldwide / Not specified"
+    ],
+    "primary_location": "Worldwide / Not specified",
+    "remote": true,
+    "salary_status": "Not disclosed",
+    "salary_min": null,
+    "salary_max": null,
+    "salary_currency": null,
+    "salary_period": null,
+    "sap_focus": "Core SAP delivery role",
+    "role_family": "Technical / Development",
+    "seniority": "Mid / Unspecified",
+    "modules": [
+      "ABAP / Development"
+    ],
+    "skills": [
+      "ABAP"
+    ],
+    "description_excerpt": "Unternehmensbeschreibung Wir sind als eine der führenden europäischen Management- und Technologieberatungen ein echter Tech-Player. Wir sehen uns als Vordenker*innen, handeln und denken strategisch, entwickeln mit unseren Kunden maßgeschneiderte Lösungen, sowie präzise Prozesse und implementieren innovative Technologien. Weltweit sind wir über 50.000 tech-affine und kluge Köpfe – gemeinsam gestalten wir die Zukunft u",
+    "match_terms": [
+      "SAP",
+      "ABAP"
+    ]
+  },
+  {
+    "id": "659e372c3f794af1",
+    "source": "remotefirst",
+    "title": "Developer SAP Integration (m/w/d)",
+    "company": "Sopra Steria",
+    "url": "https://remotefirstjobs.com/companies/sopra-steria/jobs/developer-sap-integration-mwd-908976",
+    "posted_at": null,
+    "locations": [
+      "Worldwide / Not specified"
+    ],
+    "primary_location": "Worldwide / Not specified",
+    "remote": true,
+    "salary_status": "Not disclosed",
+    "salary_min": null,
+    "salary_max": null,
+    "salary_currency": null,
+    "salary_period": null,
+    "sap_focus": "Core SAP delivery role",
+    "role_family": "Technical / Development",
+    "seniority": "Mid / Unspecified",
+    "modules": [
+      "ABAP / Development",
+      "BTP / Integration",
+      "Fiori / UI5"
+    ],
+    "skills": [
+      "ABAP",
+      "SAP BTP",
+      "SAP Fiori",
+      "CPI / Integration Suite"
+    ],
+    "description_excerpt": "Unternehmensbeschreibung Wir sind als eine der führenden europäischen Management- und Technologieberatungen ein echter Tech-Player. Wir sehen uns als Vordenker*innen, handeln und denken strategisch, entwickeln mit unseren Kunden maßgeschneiderte Lösungen, sowie präzise Prozesse und implementieren innovative Technologien. Weltweit sind wir über 50.000 tech-affine und kluge Köpfe – gemeinsam gestalten wir die Zukunft u",
+    "match_terms": [
+      "SAP",
+      "ABAP",
+      "Fiori",
+      "BTP"
+    ]
+  },
+  {
+    "id": "e18450db65a36c92",
+    "source": "remotefirst",
+    "title": "Full MBR Modeler",
+    "company": "Sopra Steria",
+    "url": "https://remotefirstjobs.com/companies/sopra-steria/jobs/full-mbr-modeler-908864",
+    "posted_at": null,
+    "locations": [
+      "Belgium"
+    ],
+    "primary_location": "Belgium",
+    "remote": true,
+    "salary_status": "Not disclosed",
+    "salary_min": null,
+    "salary_max": null,
+    "salary_currency": null,
+    "salary_period": null,
+    "sap_focus": "SAP mentioned",
+    "role_family": "Other SAP-Related",
+    "seniority": "Mid / Unspecified",
+    "modules": [
+      "Unspecified SAP"
+    ],
+    "skills": [],
+    "description_excerpt": "Beschrijving van het bedrijf Sopra Steria biedt op maat gemaakte, end-to-end technologische en softwareoplossingen voor bedrijven om klanten te helpen gedurfde keuzes te maken en resultaten te behalen. En met succes! Met meer dan 51.000 collega’s in bijna 30 landen zijn wij de toonaangevende leverancier van digitale oplossingen in Europa. Sommige van de meest succesvolle bedrijven in Europa vertrouwen op onze technol",
+    "match_terms": [
+      "SAP"
+    ]
+  },
+  {
+    "id": "6f38102a42598a8b",
+    "source": "remotefirst",
+    "title": "Full MBR Modeler",
+    "company": "Sopra Steria",
+    "url": "https://remotefirstjobs.com/companies/sopra-steria/jobs/full-mbr-modeler-908708",
+    "posted_at": null,
+    "locations": [
+      "Belgium"
+    ],
+    "primary_location": "Belgium",
+    "remote": true,
+    "salary_status": "Not disclosed",
+    "salary_min": null,
+    "salary_max": null,
+    "salary_currency": null,
+    "salary_period": null,
+    "sap_focus": "SAP mentioned",
+    "role_family": "Technical / Development",
+    "seniority": "Mid / Unspecified",
+    "modules": [
+      "Unspecified SAP"
+    ],
+    "skills": [],
+    "description_excerpt": "Company Description Sopra Steria offers tailored, end-to-end corporate technology and software solutions to help clients make bold choices and deliver results. Successfully so! With more than 51.000 colleagues in 30 countries, we rank as Europe’s leading digital solutions provider. Some of the most successful companies in Europe rely on our technology due to our commitment to innovation, collaboration, and value in b",
+    "match_terms": [
+      "SAP"
+    ]
+  },
+  {
+    "id": "990b9567ee88447a",
+    "source": "remotefirst",
+    "title": "HR Support Officer [26194]",
+    "company": "Sopra Steria",
+    "url": "https://remotefirstjobs.com/companies/sopra-steria/jobs/hr-support-officer-26194-909042",
+    "posted_at": null,
+    "locations": [
+      "Netherlands"
+    ],
+    "primary_location": "Netherlands",
+    "remote": true,
+    "salary_status": "Not disclosed",
+    "salary_min": null,
+    "salary_max": null,
+    "salary_currency": null,
+    "salary_period": null,
+    "sap_focus": "SAP module/technical requirement",
+    "role_family": "Support / Operations",
+    "seniority": "Lead / Manager",
+    "modules": [
+      "HCM / SuccessFactors"
+    ],
+    "skills": [
+      "SuccessFactors",
+      "English"
+    ],
+    "description_excerpt": "Company Description HE Space is a successful international space company, specialised in providing managed services and human resources to the international space sector for over 40 years. We hire space experts all over Europe across the whole spectrum of space-related activities, from engineering to science, software development, operations, marketing, finance and administration. Our employees contribute towards a w",
+    "match_terms": [
+      "SAP",
+      "SuccessFactors"
+    ]
+  },
+  {
+    "id": "b9bc7ee136ab9c9f",
+    "source": "remotefirst",
+    "title": "Integration Architect SAP SuccessFactors / SAP HCM (m/w/d)",
+    "company": "Sopra Steria",
+    "url": "https://remotefirstjobs.com/companies/sopra-steria/jobs/integration-architect-sap-successfactors-sap-hcm-mwd-908973",
+    "posted_at": null,
+    "locations": [
+      "Germany"
+    ],
+    "primary_location": "Germany",
+    "remote": true,
+    "salary_status": "Not disclosed",
+    "salary_min": null,
+    "salary_max": null,
+    "salary_currency": null,
+    "salary_period": null,
+    "sap_focus": "Core SAP delivery role",
+    "role_family": "Architecture",
+    "seniority": "Mid / Unspecified",
+    "modules": [
+      "ABAP / Development",
+      "BTP / Integration",
+      "FI / CO / FICO",
+      "HCM / SuccessFactors"
+    ],
+    "skills": [
+      "ABAP",
+      "SAP BTP",
+      "FICO",
+      "SuccessFactors"
+    ],
+    "description_excerpt": "Unternehmensbeschreibung Wir sind als eine der führenden europäischen Management- und Technologieberatungen ein echter Tech-Player. Wir sehen uns als Vordenker*innen, handeln und denken strategisch, entwickeln mit unseren Kunden maßgeschneiderte Lösungen, sowie präzise Prozesse und implementieren innovative Technologien. Weltweit sind wir über 50.000 tech-affine und kluge Köpfe – gemeinsam gestalten wir die Zukunft u",
+    "match_terms": [
+      "SAP",
+      "ABAP",
+      "SuccessFactors",
+      "BTP"
+    ]
+  },
+  {
+    "id": "8ed7b54a19f708b0",
+    "source": "remotefirst",
+    "title": "Lead Expert Master Data Management / Logistik im Bereich Defence (m/w/d)",
+    "company": "Sopra Steria",
+    "url": "https://remotefirstjobs.com/companies/sopra-steria/jobs/lead-expert-master-data-management-logistik-im-bereich-defence-mwd-909004",
+    "posted_at": null,
+    "locations": [
+      "Worldwide / Not specified"
+    ],
+    "primary_location": "Worldwide / Not specified",
+    "remote": true,
+    "salary_status": "Not disclosed",
+    "salary_min": null,
+    "salary_max": null,
+    "salary_currency": null,
+    "salary_period": null,
+    "sap_focus": "SAP module/technical requirement",
+    "role_family": "Data / Analytics",
+    "seniority": "Lead / Manager",
+    "modules": [
+      "HCM / SuccessFactors"
+    ],
+    "skills": [],
+    "description_excerpt": "Unternehmensbeschreibung Wir sind als eine der führenden europäischen Management- und Technologieberatungen ein echter Tech-Player. Wir sehen uns als Vordenker*innen, handeln und denken strategisch, entwickeln mit unseren Kunden maßgeschneiderte Lösungen, sowie präzise Prozesse und implementieren innovative Technologien. Weltweit sind wir über 50.000 tech-affine und kluge Köpfe – gemeinsam gestalten wir die Zukunft u",
+    "match_terms": [
+      "SAP"
+    ]
+  },
+  {
+    "id": "06e00bb8b0f9a091",
+    "source": "remotefirst",
+    "title": "One Identity Manager Developer / IAM Engineer (m/w/d)",
+    "company": "Sopra Steria",
+    "url": "https://remotefirstjobs.com/companies/sopra-steria/jobs/one-identity-manager-developer-iam-engineer-mwd-908953",
+    "posted_at": null,
+    "locations": [
+      "Germany"
+    ],
+    "primary_location": "Germany",
+    "remote": true,
+    "salary_status": "Not disclosed",
+    "salary_min": null,
+    "salary_max": null,
+    "salary_currency": null,
+    "salary_period": null,
+    "sap_focus": "SAP module/technical requirement",
+    "role_family": "Technical / Development",
+    "seniority": "Lead / Manager",
+    "modules": [
+      "HCM / SuccessFactors"
+    ],
+    "skills": [
+      "SuccessFactors",
+      "German"
+    ],
+    "description_excerpt": "Unternehmensbeschreibung Wir sind als eine der führenden europäischen Management- und Technologieberatungen ein echter Tech-Player. Wir sehen uns als Vordenker*innen, handeln und denken strategisch, entwickeln mit unseren Kunden maßgeschneiderte Lösungen, sowie präzise Prozesse und implementieren innovative Technologien. Weltweit sind wir über 50.000 tech-affine und kluge Köpfe – gemeinsam gestalten wir die Zukunft u",
+    "match_terms": [
+      "SAP",
+      "SuccessFactors"
+    ]
+  },
+  {
+    "id": "06aa56652d54da55",
+    "source": "remotefirst",
+    "title": "Recruitment Support Officer [26193]",
+    "company": "Sopra Steria",
+    "url": "https://remotefirstjobs.com/companies/sopra-steria/jobs/recruitment-support-officer-26193-909133",
+    "posted_at": null,
+    "locations": [
+      "Netherlands"
+    ],
+    "primary_location": "Netherlands",
+    "remote": true,
+    "salary_status": "Not disclosed",
+    "salary_min": null,
+    "salary_max": null,
+    "salary_currency": null,
+    "salary_period": null,
+    "sap_focus": "SAP module/technical requirement",
+    "role_family": "Data / Analytics",
+    "seniority": "Mid / Unspecified",
+    "modules": [
+      "HCM / SuccessFactors"
+    ],
+    "skills": [
+      "SuccessFactors",
+      "English"
+    ],
+    "description_excerpt": "Company Description CS GROUP has been successfully providing digital end-to-end systems and engineering services for more than 40 years. With over 2000 employees worldwide, we combine advanced and unique skills in both information technology and space data engineering. We combine entrepreneurial agility with cutting-edge technological expertise. CS GROUP is a leading provider of operational systems and an important a",
+    "match_terms": [
+      "SAP",
+      "SuccessFactors"
+    ]
+  },
+  {
+    "id": "b6718de69bff1e8f",
+    "source": "remotefirst",
+    "title": "SAP ABAP & MDG Technical Lead",
+    "company": "Sopra Steria",
+    "url": "https://remotefirstjobs.com/companies/sopra-steria/jobs/sap-abap-mdg-technical-lead-909309",
+    "posted_at": null,
+    "locations": [
+      "India"
+    ],
+    "primary_location": "India",
+    "remote": true,
+    "salary_status": "Not disclosed",
+    "salary_min": null,
+    "salary_max": null,
+    "salary_currency": null,
+    "salary_period": null,
+    "sap_focus": "Core SAP delivery role",
+    "role_family": "Technical / Development",
+    "seniority": "Lead / Manager",
+    "modules": [
+      "ABAP / Development",
+      "Fiori / UI5",
+      "HANA / Data",
+      "MDG / Master Data"
+    ],
+    "skills": [
+      "ABAP",
+      "SAP HANA",
+      "SAP Fiori",
+      "SAPUI5 / UI5",
+      "MDG"
+    ],
+    "description_excerpt": "Company Description About Sopra Steria Sopra Steria, a major Tech player in Europe with 51,000 employees in nearly 30 countries, is recognised for its consulting, digital services and solutions. It helps its clients drive their digital transformation and obtain tangible and sustainable benefits. The Group provides end-to-end solutions to make large companies and organisations more competitive by combining in-depth kn",
+    "match_terms": [
+      "SAP",
+      "ABAP",
+      "Fiori",
+      "UI5",
+      "HANA"
+    ]
+  },
+  {
+    "id": "ac2f793053bc3f84",
+    "source": "remotefirst",
+    "title": "SAP ABAP S4 HANA Technical Lead",
+    "company": "Sopra Steria",
+    "url": "https://remotefirstjobs.com/companies/sopra-steria/jobs/sap-abap-s4-hana-technical-lead-909178",
+    "posted_at": null,
+    "locations": [
+      "India"
+    ],
+    "primary_location": "India",
+    "remote": true,
+    "salary_status": "Not disclosed",
+    "salary_min": null,
+    "salary_max": null,
+    "salary_currency": null,
+    "salary_period": null,
+    "sap_focus": "Core SAP delivery role",
+    "role_family": "Technical / Development",
+    "seniority": "Lead / Manager",
+    "modules": [
+      "S/4HANA",
+      "ABAP / Development",
+      "HANA / Data"
+    ],
+    "skills": [
+      "ABAP",
+      "S/4HANA",
+      "SAP HANA"
+    ],
+    "description_excerpt": "Company Description About Sopra Steria Sopra Steria, a major Tech player in Europe with 51,000 employees in nearly 30 countries, is recognised for its consulting, digital services and solutions. It helps its clients drive their digital transformation and obtain tangible and sustainable benefits. The Group provides end-to-end solutions to make large companies and organisations more competitive by combining in-depth kn",
+    "match_terms": [
+      "SAP",
+      "S/4HANA",
+      "ABAP",
+      "HANA"
+    ]
+  },
+  {
+    "id": "9330a10b89f9a19e",
+    "source": "remotefirst",
+    "title": "SAP Deputy Line Manager Aeroline (m/w/d)",
+    "company": "Sopra Steria",
+    "url": "https://remotefirstjobs.com/companies/sopra-steria/jobs/sap-deputy-line-manager-aeroline-mwd-909341",
+    "posted_at": null,
+    "locations": [
+      "Germany"
+    ],
+    "primary_location": "Germany",
+    "remote": true,
+    "salary_status": "Not disclosed",
+    "salary_min": null,
+    "salary_max": null,
+    "salary_currency": null,
+    "salary_period": null,
+    "sap_focus": "Core SAP delivery role",
+    "role_family": "Other SAP-Related",
+    "seniority": "Lead / Manager",
+    "modules": [
+      "Unspecified SAP"
+    ],
+    "skills": [],
+    "description_excerpt": "Unternehmensbeschreibung Wir sind als eine der führenden europäischen Management- und Technologieberatungen ein echter Tech-Player. Wir sehen uns als Vordenker*innen, handeln und denken strategisch, entwickeln mit unseren Kunden maßgeschneiderte Lösungen, sowie präzise Prozesse und implementieren innovative Technologien. Weltweit sind wir über 50.000 tech-affine und kluge Köpfe – gemeinsam gestalten wir die Zukunft u",
+    "match_terms": [
+      "SAP"
+    ]
+  },
+  {
+    "id": "4cf60225537d83da",
+    "source": "remotefirst",
+    "title": "SAP Functional Consultant",
+    "company": "Sopra Steria",
+    "url": "https://remotefirstjobs.com/companies/sopra-steria/jobs/sap-functional-consultant-908779",
+    "posted_at": null,
+    "locations": [
+      "Poland"
+    ],
+    "primary_location": "Poland",
+    "remote": true,
+    "salary_status": "Disclosed",
+    "salary_min": 52297,
+    "salary_max": 69729,
+    "salary_currency": null,
+    "salary_period": null,
+    "sap_focus": "Core SAP delivery role",
+    "role_family": "Data / Analytics",
+    "seniority": "Mid / Unspecified",
+    "modules": [
+      "EWM / WM / Logistics"
+    ],
+    "skills": [
+      "SAP EWM",
+      "Agile / Scrum",
+      "English",
+      "German"
+    ],
+    "description_excerpt": "Company Description Sopra Steria is one of the largest players in the tech industry in Europe, known for its consulting, digital services and software development. We operate in nearly 30 countries in the world, hiring more than 55,000 employees. The Polish branch, as the Global Delivery Center, operates in Katowice since 2007 and has been growing ever since. Currently, our team consists of around 1,000 specialists. ",
+    "match_terms": [
+      "SAP"
+    ]
+  },
+  {
+    "id": "6461ddb6737f71aa",
+    "source": "remotefirst",
+    "title": "SAP Functional Consultant – Logistics",
+    "company": "Sopra Steria",
+    "url": "https://remotefirstjobs.com/companies/sopra-steria/jobs/sap-functional-consultant-logistics-908836",
+    "posted_at": null,
+    "locations": [
+      "Canada"
+    ],
+    "primary_location": "Canada",
+    "remote": true,
+    "salary_status": "Not disclosed",
+    "salary_min": null,
+    "salary_max": null,
+    "salary_currency": null,
+    "salary_period": null,
+    "sap_focus": "Core SAP delivery role",
+    "role_family": "Technical / Development",
+    "seniority": "Senior",
+    "modules": [
+      "S/4HANA",
+      "ABAP / Development",
+      "HANA / Data",
+      "MM / Procurement",
+      "EWM / WM / Logistics",
+      "TM / GTS / Supply Chain"
+    ],
+    "skills": [
+      "ABAP",
+      "S/4HANA",
+      "SAP HANA",
+      "SAP MM"
+    ],
+    "description_excerpt": "Company Description Sopra Steria is a European leader in consulting, digital services, and software development, supporting its clients in their digital transformation through innovative and collaborative solutions. With 50,000 employees in nearly 30 countries and a revenue of €5.1 billion in 2022, we are committed to achieving sustainable results and placing people at the heart of technology. The world is how we sha",
+    "match_terms": [
+      "SAP",
+      "S/4HANA",
+      "ABAP",
+      "HANA"
+    ]
+  },
+  {
+    "id": "0aca7af21c6ea597",
+    "source": "remotefirst",
+    "title": "SAP PM Consultant (Plant Maintenance)",
+    "company": "Sopra Steria",
+    "url": "https://remotefirstjobs.com/companies/sopra-steria/jobs/sap-pm-consultant-plant-maintenance-908875",
+    "posted_at": null,
+    "locations": [
+      "Canada"
+    ],
+    "primary_location": "Canada",
+    "remote": true,
+    "salary_status": "Not disclosed",
+    "salary_min": null,
+    "salary_max": null,
+    "salary_currency": null,
+    "salary_period": null,
+    "sap_focus": "Core SAP delivery role",
+    "role_family": "Technical / Development",
+    "seniority": "Mid / Unspecified",
+    "modules": [
+      "S/4HANA",
+      "FI / CO / FICO",
+      "TM / GTS / Supply Chain",
+      "PM / Asset Management"
+    ],
+    "skills": [
+      "S/4HANA",
+      "FICO"
+    ],
+    "description_excerpt": "Company Description Sopra Steria is a European leader in consulting, digital services, and software development, supporting its clients in their digital transformation through innovative and collaborative solutions. With 50,000 employees in nearly 30 countries and a revenue of €5.1 billion in 2022, we are committed to achieving sustainable results and placing people at the heart of technology. The world is how we sha",
+    "match_terms": [
+      "SAP",
+      "S/4HANA"
+    ]
+  },
+  {
+    "id": "b9e45faa166ad4af",
+    "source": "remotefirst",
+    "title": "SAP PM Consultant (Plant Maintenance)",
+    "company": "Sopra Steria",
+    "url": "https://remotefirstjobs.com/companies/sopra-steria/jobs/sap-pm-consultant-plant-maintenance-908782",
+    "posted_at": null,
+    "locations": [
+      "Canada"
+    ],
+    "primary_location": "Canada",
+    "remote": true,
+    "salary_status": "Not disclosed",
+    "salary_min": null,
+    "salary_max": null,
+    "salary_currency": null,
+    "salary_period": null,
+    "sap_focus": "Core SAP delivery role",
+    "role_family": "Technical / Development",
+    "seniority": "Mid / Unspecified",
+    "modules": [
+      "S/4HANA",
+      "FI / CO / FICO",
+      "TM / GTS / Supply Chain",
+      "PM / Asset Management"
+    ],
+    "skills": [
+      "S/4HANA",
+      "FICO"
+    ],
+    "description_excerpt": "Company Description Sopra Steria is a European leader in consulting, digital services, and software development, supporting its clients in their digital transformation through innovative and collaborative solutions. With 50,000 employees in nearly 30 countries and a revenue of €5.1 billion in 2022, we are committed to achieving sustainable results and placing people at the heart of technology. The world is how we sha",
+    "match_terms": [
+      "SAP",
+      "S/4HANA"
+    ]
+  },
+  {
+    "id": "c0b42b69fb88ee17",
+    "source": "remotefirst",
+    "title": "SAP S/4HANA Senior Technical Lead (Clean Core & SAP BTP)",
+    "company": "Sopra Steria",
+    "url": "https://remotefirstjobs.com/companies/sopra-steria/jobs/sap-s4hana-senior-technical-lead-clean-core-sap-btp-909142",
+    "posted_at": null,
+    "locations": [
+      "India"
+    ],
+    "primary_location": "India",
+    "remote": true,
+    "salary_status": "Not disclosed",
+    "salary_min": null,
+    "salary_max": null,
+    "salary_currency": null,
+    "salary_period": null,
+    "sap_focus": "Core SAP delivery role",
+    "role_family": "Technical / Development",
+    "seniority": "Lead / Manager",
+    "modules": [
+      "S/4HANA",
+      "ABAP / Development",
+      "BTP / Integration",
+      "HANA / Data"
+    ],
+    "skills": [
+      "ABAP",
+      "S/4HANA",
+      "SAP HANA",
+      "SAP BTP",
+      "CPI / Integration Suite",
+      "OData",
+      "CDS Views",
+      "RAP / CAP"
+    ],
+    "description_excerpt": "Company Description About Sopra Steria Sopra Steria, a major Tech player in Europe with 51,000 employees in nearly 30 countries, is recognised for its consulting, digital services and solutions. It helps its clients drive their digital transformation and obtain tangible and sustainable benefits. The Group provides end-to-end solutions to make large companies and organisations more competitive by combining in-depth kn",
+    "match_terms": [
+      "SAP",
+      "S/4HANA",
+      "ABAP",
+      "BTP",
+      "HANA"
+    ]
+  },
+  {
+    "id": "bc45c8f1206d1d32",
+    "source": "remotefirst",
+    "title": "SAP SD/MM Sr. Functional Analyst",
+    "company": "Sopra Steria",
+    "url": "https://remotefirstjobs.com/companies/sopra-steria/jobs/sap-sdmm-sr-functional-analyst-909127",
+    "posted_at": null,
+    "locations": [
+      "India"
+    ],
+    "primary_location": "India",
+    "remote": true,
+    "salary_status": "Not disclosed",
+    "salary_min": null,
+    "salary_max": null,
+    "salary_currency": null,
+    "salary_period": null,
+    "sap_focus": "Core SAP delivery role",
+    "role_family": "Technical / Development",
+    "seniority": "Senior",
+    "modules": [
+      "S/4HANA",
+      "ABAP / Development",
+      "BTP / Integration",
+      "MM / Procurement",
+      "SD / Sales",
+      "EWM / WM / Logistics"
+    ],
+    "skills": [
+      "ABAP",
+      "S/4HANA",
+      "IDoc",
+      "SAP MM",
+      "SAP SD"
+    ],
+    "description_excerpt": "Company Description About Sopra Steria Sopra Steria, a major Tech player in Europe with 51,000 employees in nearly 30 countries, is recognised for its consulting, digital services and solutions. It helps its clients drive their digital transformation and obtain tangible and sustainable benefits. The Group provides end-to-end solutions to make large companies and organisations more competitive by combining in-depth kn",
+    "match_terms": [
+      "SAP",
+      "S/4HANA",
+      "ABAP",
+      "IDoc"
+    ]
+  },
+  {
+    "id": "e486df3c4a424da7",
+    "source": "remotefirst",
+    "title": "SAP Solution Architect & Lead",
+    "company": "Sopra Steria",
+    "url": "https://remotefirstjobs.com/companies/sopra-steria/jobs/sap-solution-architect-lead-909173",
+    "posted_at": null,
+    "locations": [
+      "Canada"
+    ],
+    "primary_location": "Canada",
+    "remote": true,
+    "salary_status": "Not disclosed",
+    "salary_min": null,
+    "salary_max": null,
+    "salary_currency": null,
+    "salary_period": null,
+    "sap_focus": "Core SAP delivery role",
+    "role_family": "Architecture",
+    "seniority": "Lead / Manager",
+    "modules": [
+      "S/4HANA",
+      "BTP / Integration",
+      "Fiori / UI5",
+      "FI / CO / FICO",
+      "TM / GTS / Supply Chain",
+      "HCM / SuccessFactors"
+    ],
+    "skills": [
+      "S/4HANA",
+      "SAP BTP",
+      "SAP Fiori",
+      "CPI / Integration Suite",
+      "FICO",
+      "SuccessFactors"
+    ],
+    "description_excerpt": "Company Description Sopra Steria is a European leader in consulting, digital services, and software development, supporting its clients in their digital transformation through innovative and collaborative solutions. With 50,000 employees in nearly 30 countries and a revenue of €5.1 billion in 2022, we are committed to achieving sustainable results and placing people at the heart of technology. The world is how we sha",
+    "match_terms": [
+      "SAP",
+      "S/4HANA",
+      "SuccessFactors",
+      "Fiori",
+      "BTP"
+    ]
+  },
+  {
+    "id": "072fbd92f03c38eb",
+    "source": "remotefirst",
+    "title": "SAP Team Lead Aeroline (m/w/d)",
+    "company": "Sopra Steria",
+    "url": "https://remotefirstjobs.com/companies/sopra-steria/jobs/sap-team-lead-aeroline-mwd-909252",
+    "posted_at": null,
+    "locations": [
+      "Germany"
+    ],
+    "primary_location": "Germany",
+    "remote": true,
+    "salary_status": "Not disclosed",
+    "salary_min": null,
+    "salary_max": null,
+    "salary_currency": null,
+    "salary_period": null,
+    "sap_focus": "Core SAP delivery role",
+    "role_family": "Other SAP-Related",
+    "seniority": "Lead / Manager",
+    "modules": [
+      "FI / CO / FICO"
+    ],
+    "skills": [
+      "FICO"
+    ],
+    "description_excerpt": "Unternehmensbeschreibung Wir sind als eine der führenden europäischen Management- und Technologieberatungen ein echter Tech-Player. Wir sehen uns als Vordenker*innen, handeln und denken strategisch, entwickeln mit unseren Kunden maßgeschneiderte Lösungen, sowie präzise Prozesse und implementieren innovative Technologien. Weltweit sind wir über 50.000 tech-affine und kluge Köpfe – gemeinsam gestalten wir die Zukunft u",
+    "match_terms": [
+      "SAP"
+    ]
+  },
+  {
+    "id": "fdee0df838e93e76",
+    "source": "remotefirst",
+    "title": "Senior Consultant / Manager FRC (H/F)",
+    "company": "Sopra Steria",
+    "url": "https://remotefirstjobs.com/companies/sopra-steria/jobs/senior-consultant-manager-frc-hf-908780",
+    "posted_at": null,
+    "locations": [
+      "France"
+    ],
+    "primary_location": "France",
+    "remote": true,
+    "salary_status": "Not disclosed",
+    "salary_min": null,
+    "salary_max": null,
+    "salary_currency": null,
+    "salary_period": null,
+    "sap_focus": "SAP mentioned",
+    "role_family": "Data / Analytics",
+    "seniority": "Lead / Manager",
+    "modules": [
+      "Unspecified SAP"
+    ],
+    "skills": [],
+    "description_excerpt": "Description de l’entreprise Vous êtes curieux·se, motivé·e par les transformations humaines et technologiques ? Vous avez envie d’apprendre en continu au contact de nos équipes, d’être confronté·e à de nouveaux clients / contextes et à des problématiques variées ? Alors vous êtes au bon endroit. Chez Sopra Steria Next, vous rejoignez un cabinet de conseil qui s’inscrit pleinement dans les activités de conseil. Grâce ",
+    "match_terms": [
+      "SAP"
+    ]
+  },
+  {
+    "id": "dfcd38f02896ad19",
+    "source": "remotefirst",
+    "title": "Senior Consultant SAP Customer Experience (m/w/d)",
+    "company": "Sopra Steria",
+    "url": "https://remotefirstjobs.com/companies/sopra-steria/jobs/senior-consultant-sap-customer-experience-mwd-908979",
+    "posted_at": null,
+    "locations": [
+      "Germany"
+    ],
+    "primary_location": "Germany",
+    "remote": true,
+    "salary_status": "Not disclosed",
+    "salary_min": null,
+    "salary_max": null,
+    "salary_currency": null,
+    "salary_period": null,
+    "sap_focus": "Core SAP delivery role",
+    "role_family": "Technical / Development",
+    "seniority": "Senior",
+    "modules": [
+      "S/4HANA",
+      "FI / CO / FICO",
+      "CRM / CX / Commerce"
+    ],
+    "skills": [
+      "S/4HANA"
+    ],
+    "description_excerpt": "Unternehmensbeschreibung Wir sind als eine der führenden europäischen Management- und Technologieberatungen ein echter Tech-Player. Wir sehen uns als Vordenker*innen, handeln und denken strategisch, entwickeln mit unseren Kunden maßgeschneiderte Lösungen, sowie präzise Prozesse und implementieren innovative Technologien. Weltweit sind wir über 50.000 tech-affine und kluge Köpfe – gemeinsam gestalten wir die Zukunft u",
+    "match_terms": [
+      "SAP",
+      "S/4HANA",
+      "Hybris / Commerce Cloud"
+    ]
+  },
+  {
+    "id": "e069fa3524f5ba2c",
+    "source": "remotefirst",
+    "title": "Senior Consultant SAP EWM Aerospace (m/w/d)",
+    "company": "Sopra Steria",
+    "url": "https://remotefirstjobs.com/companies/sopra-steria/jobs/senior-consultant-sap-ewm-aerospace-mwd-908922",
+    "posted_at": null,
+    "locations": [
+      "Worldwide / Not specified"
+    ],
+    "primary_location": "Worldwide / Not specified",
+    "remote": true,
+    "salary_status": "Not disclosed",
+    "salary_min": null,
+    "salary_max": null,
+    "salary_currency": null,
+    "salary_period": null,
+    "sap_focus": "Core SAP delivery role",
+    "role_family": "Functional Consulting",
+    "seniority": "Senior",
+    "modules": [
+      "S/4HANA",
+      "EWM / WM / Logistics"
+    ],
+    "skills": [
+      "S/4HANA",
+      "SAP EWM"
+    ],
+    "description_excerpt": "Unternehmensbeschreibung Wir sind als eine der führenden europäischen Management- und Technologieberatungen ein echter Tech-Player. Wir sehen uns als Vordenker*innen, handeln und denken strategisch, entwickeln mit unseren Kunden maßgeschneiderte Lösungen, sowie präzise Prozesse und implementieren innovative Technologien. Weltweit sind wir über 50.000 tech-affine und kluge Köpfe – gemeinsam gestalten wir die Zukunft u",
+    "match_terms": [
+      "SAP",
+      "S/4HANA"
+    ]
+  },
+  {
+    "id": "00e07f101262b619",
+    "source": "remotefirst",
+    "title": "Senior Consultant SAP Logistics SD Aerospace (m/w/d)",
+    "company": "Sopra Steria",
+    "url": "https://remotefirstjobs.com/companies/sopra-steria/jobs/senior-consultant-sap-logistics-sd-aerospace-mwd-908977",
+    "posted_at": null,
+    "locations": [
+      "Worldwide / Not specified"
+    ],
+    "primary_location": "Worldwide / Not specified",
+    "remote": true,
+    "salary_status": "Not disclosed",
+    "salary_min": null,
+    "salary_max": null,
+    "salary_currency": null,
+    "salary_period": null,
+    "sap_focus": "Core SAP delivery role",
+    "role_family": "Functional Consulting",
+    "seniority": "Senior",
+    "modules": [
+      "S/4HANA",
+      "EWM / WM / Logistics"
+    ],
+    "skills": [
+      "S/4HANA",
+      "German"
+    ],
+    "description_excerpt": "Unternehmensbeschreibung Wir sind als eine der führenden europäischen Management- und Technologieberatungen ein echter Tech-Player. Wir sehen uns als Vordenker*innen, handeln und denken strategisch, entwickeln mit unseren Kunden maßgeschneiderte Lösungen, sowie präzise Prozesse und implementieren innovative Technologien. Weltweit sind wir über 50.000 tech-affine und kluge Köpfe – gemeinsam gestalten wir die Zukunft u",
+    "match_terms": [
+      "SAP",
+      "S/4HANA"
+    ]
+  },
+  {
+    "id": "3a6251288f0140d1",
+    "source": "remotefirst",
+    "title": "Senior Consultant SAP SuccessFactors - Employee Central Time (m/w/d)",
+    "company": "Sopra Steria",
+    "url": "https://remotefirstjobs.com/companies/sopra-steria/jobs/senior-consultant-sap-successfactors-employee-central-time-mwd-908926",
+    "posted_at": null,
+    "locations": [
+      "Worldwide / Not specified"
+    ],
+    "primary_location": "Worldwide / Not specified",
+    "remote": true,
+    "salary_status": "Not disclosed",
+    "salary_min": null,
+    "salary_max": null,
+    "salary_currency": null,
+    "salary_period": null,
+    "sap_focus": "Core SAP delivery role",
+    "role_family": "Functional Consulting",
+    "seniority": "Senior",
+    "modules": [
+      "HCM / SuccessFactors"
+    ],
+    "skills": [
+      "SuccessFactors"
+    ],
+    "description_excerpt": "Unternehmensbeschreibung Wir sind als eine der führenden europäischen Management- und Technologieberatungen ein echter Tech-Player. Wir sehen uns als Vordenker*innen, handeln und denken strategisch, entwickeln mit unseren Kunden maßgeschneiderte Lösungen, sowie präzise Prozesse und implementieren innovative Technologien. Weltweit sind wir über 50.000 tech-affine und kluge Köpfe – gemeinsam gestalten wir die Zukunft u",
+    "match_terms": [
+      "SAP",
+      "SuccessFactors"
+    ]
+  },
+  {
+    "id": "5b0e0cf8700efd4e",
+    "source": "remotefirst",
+    "title": "Senior Consultant SAP Tax and Collection Public Sector (m/w/d)",
+    "company": "Sopra Steria",
+    "url": "https://remotefirstjobs.com/companies/sopra-steria/jobs/senior-consultant-sap-tax-and-collection-public-sector-mwd-908974",
+    "posted_at": null,
+    "locations": [
+      "Worldwide / Not specified"
+    ],
+    "primary_location": "Worldwide / Not specified",
+    "remote": true,
+    "salary_status": "Not disclosed",
+    "salary_min": null,
+    "salary_max": null,
+    "salary_currency": null,
+    "salary_period": null,
+    "sap_focus": "Core SAP delivery role",
+    "role_family": "Functional Consulting",
+    "seniority": "Senior",
+    "modules": [
+      "FI / CO / FICO",
+      "SD / Sales"
+    ],
+    "skills": [
+      "FICO",
+      "SAP SD",
+      "German"
+    ],
+    "description_excerpt": "Unternehmensbeschreibung Wir sind als eine der führenden europäischen Management- und Technologieberatungen ein echter Tech-Player. Wir sehen uns als Vordenker*innen, handeln und denken strategisch, entwickeln mit unseren Kunden maßgeschneiderte Lösungen, sowie präzise Prozesse und implementieren innovative Technologien. Weltweit sind wir über 50.000 tech-affine und kluge Köpfe – gemeinsam gestalten wir die Zukunft u",
+    "match_terms": [
+      "SAP"
+    ]
+  },
+  {
+    "id": "28cdfea9662a1998",
+    "source": "remotefirst",
+    "title": "Senior Consultant Transport Digital Maintenance (m/w/d)",
+    "company": "Sopra Steria",
+    "url": "https://remotefirstjobs.com/companies/sopra-steria/jobs/senior-consultant-transport-digital-maintenance-mwd-909146",
+    "posted_at": null,
+    "locations": [
+      "Germany"
+    ],
+    "primary_location": "Germany",
+    "remote": true,
+    "salary_status": "Not disclosed",
+    "salary_min": null,
+    "salary_max": null,
+    "salary_currency": null,
+    "salary_period": null,
+    "sap_focus": "SAP module/technical requirement",
+    "role_family": "Functional Consulting",
+    "seniority": "Senior",
+    "modules": [
+      "MM / Procurement",
+      "PM / Asset Management"
+    ],
+    "skills": [
+      "SAP MM"
+    ],
+    "description_excerpt": "Unternehmensbeschreibung Wir sind als eine der führenden europäischen Management- und Technologieberatungen ein echter Tech-Player. Wir sehen uns als Vordenker*innen, handeln und denken strategisch, entwickeln mit unseren Kunden maßgeschneiderte Lösungen, sowie präzise Prozesse und implementieren innovative Technologien. Weltweit sind wir über 50.000 tech-affine und kluge Köpfe – gemeinsam gestalten wir die Zukunft u",
+    "match_terms": [
+      "SAP"
+    ]
+  },
+  {
+    "id": "4dc064fcfccb0897",
+    "source": "remotefirst",
+    "title": "Senior Consultant für SAP VIM (m/w/d)",
+    "company": "Sopra Steria",
+    "url": "https://remotefirstjobs.com/companies/sopra-steria/jobs/senior-consultant-fr-sap-vim-mwd-908970",
+    "posted_at": null,
+    "locations": [
+      "Germany"
+    ],
+    "primary_location": "Germany",
+    "remote": true,
+    "salary_status": "Not disclosed",
+    "salary_min": null,
+    "salary_max": null,
+    "salary_currency": null,
+    "salary_period": null,
+    "sap_focus": "Core SAP delivery role",
+    "role_family": "Technical / Development",
+    "seniority": "Senior",
+    "modules": [
+      "S/4HANA",
+      "BTP / Integration",
+      "Fiori / UI5"
+    ],
+    "skills": [
+      "S/4HANA",
+      "SAP BTP",
+      "SAP Fiori"
+    ],
+    "description_excerpt": "Unternehmensbeschreibung Wir sind als eine der führenden europäischen Management- und Technologieberatungen ein echter Tech-Player. Wir sehen uns als Vordenker*innen, handeln und denken strategisch, entwickeln mit unseren Kunden maßgeschneiderte Lösungen, sowie präzise Prozesse und implementieren innovative Technologien. Weltweit sind wir über 50.000 tech-affine und kluge Köpfe – gemeinsam gestalten wir die Zukunft u",
+    "match_terms": [
+      "SAP",
+      "S/4HANA",
+      "Fiori",
+      "BTP"
+    ]
+  },
+  {
+    "id": "5dc72ea848ef4da9",
+    "source": "remotefirst",
+    "title": "Senior EPM Functional Consultant – Planning & Budgeting",
+    "company": "Sopra Steria",
+    "url": "https://remotefirstjobs.com/companies/sopra-steria/jobs/senior-epm-functional-consultant-planning-budgeting-909108",
+    "posted_at": null,
+    "locations": [
+      "Italy"
+    ],
+    "primary_location": "Italy",
+    "remote": true,
+    "salary_status": "Disclosed",
+    "salary_min": 37538,
+    "salary_max": 46119,
+    "salary_currency": null,
+    "salary_period": null,
+    "sap_focus": "SAP mentioned",
+    "role_family": "Technical / Development",
+    "seniority": "Senior",
+    "modules": [
+      "Unspecified SAP"
+    ],
+    "skills": [],
+    "description_excerpt": "Descrizione dell’azienda Chi è Sopra Steria Sopra Steria, leader europeo nel settore tecnologico con 51.000 dipendenti in 30 Paesi e un fatturato di 5,6 Mld € nel 2025, realizza per aziende private e organizzazioni pubbliche progetti di trasformazione strategica, grazie a competenze distintive di consulenza, system integration, sviluppo di soluzioni software, intelligenza artificiale e cybersecurity. Il Gruppo affian",
+    "match_terms": [
+      "SAP"
+    ]
+  },
+  {
+    "id": "c600d9c3e57da905",
+    "source": "remotefirst",
+    "title": "Senior SAP Developer BW/4HANA",
+    "company": "Sopra Steria",
+    "url": "https://remotefirstjobs.com/companies/sopra-steria/jobs/senior-sap-developer-bw4hana-908934",
+    "posted_at": null,
+    "locations": [
+      "Bulgaria"
+    ],
+    "primary_location": "Bulgaria",
+    "remote": true,
+    "salary_status": "Not disclosed",
+    "salary_min": null,
+    "salary_max": null,
+    "salary_currency": null,
+    "salary_period": null,
+    "sap_focus": "Core SAP delivery role",
+    "role_family": "Technical / Development",
+    "seniority": "Senior",
+    "modules": [
+      "ABAP / Development",
+      "HANA / Data"
+    ],
+    "skills": [
+      "ABAP",
+      "SAP HANA",
+      "SAP BW / BI",
+      "Agile / Scrum",
+      "English",
+      "German"
+    ],
+    "description_excerpt": "Company Description About Sopra Steria Bulgaria Sopra Steria Bulgaria is part of the Sopra Steria Group, one of Europe’s top technology consulting companies. We partner with customers across Germany and the DACH region, delivering software engineering, digital transformation, and business consulting services through international teams and long-term customer partnerships. Joining us means being part of an internation",
+    "match_terms": [
+      "SAP",
+      "ABAP",
+      "HANA",
+      "BW/4HANA"
+    ]
+  },
+  {
+    "id": "b1d33273ecf40510",
+    "source": "remotefirst",
+    "title": "Senior SAP Functional Expert – Production",
+    "company": "Sopra Steria",
+    "url": "https://remotefirstjobs.com/companies/sopra-steria/jobs/senior-sap-functional-expert-production-908810",
+    "posted_at": null,
+    "locations": [
+      "United States"
+    ],
+    "primary_location": "United States",
+    "remote": true,
+    "salary_status": "Not disclosed",
+    "salary_min": null,
+    "salary_max": null,
+    "salary_currency": null,
+    "salary_period": null,
+    "sap_focus": "SAP-titled role",
+    "role_family": "Technical / Development",
+    "seniority": "Lead / Manager",
+    "modules": [
+      "S/4HANA",
+      "ABAP / Development",
+      "PP / QM / Manufacturing"
+    ],
+    "skills": [
+      "ABAP",
+      "S/4HANA",
+      "SAP PP",
+      "Agile / Scrum"
+    ],
+    "description_excerpt": "Company Description Sopra Steria is a European leader in consulting, digital services, and software development, supporting its clients in their digital transformation through innovative and collaborative solutions. With 50,000 employees in nearly 30 countries and a revenue of €5.1 billion in 2022, we are committed to achieving sustainable results and placing people at the heart of technology. The world is how we sha",
+    "match_terms": [
+      "SAP",
+      "S/4HANA",
+      "ABAP"
+    ]
+  },
+  {
+    "id": "42a0dc22f94d5f6b",
+    "source": "remotefirst",
+    "title": "Senior Teamleitung Enterprise Architecture & Business Process Management (m/w/d)",
+    "company": "Sopra Steria",
+    "url": "https://remotefirstjobs.com/companies/sopra-steria/jobs/senior-teamleitung-enterprise-architecture-business-process-management-mwd-909021",
+    "posted_at": null,
+    "locations": [
+      "Germany"
+    ],
+    "primary_location": "Germany",
+    "remote": true,
+    "salary_status": "Not disclosed",
+    "salary_min": null,
+    "salary_max": null,
+    "salary_currency": null,
+    "salary_period": null,
+    "sap_focus": "SAP mentioned",
+    "role_family": "Functional Consulting",
+    "seniority": "Senior",
+    "modules": [
+      "Unspecified SAP"
+    ],
+    "skills": [
+      "German"
+    ],
+    "description_excerpt": "Unternehmensbeschreibung Wer wir sind – CIMPA GmbH Als hundertprozentige Tochtergesellschaft der Sopra Steria Gruppe mit mehr als 56.000 Mitarbeiter*innen in über 30 Ländern bietet CIMPA innovative Dienstleistungen für die digitale Transformation und das Product Lifecycle Management (PLM). CIMPA bietet eines der umfassendsten Portfolios an hochwertigen PLM-Beratungs- und -Dienstleistungen auf dem Markt in den Bereich",
+    "match_terms": [
+      "SAP"
+    ]
+  },
+  {
+    "id": "492ed6ad0609188a",
+    "source": "remotefirst",
+    "title": "Tech Lead Data - Aéroline - Aix en Provence",
+    "company": "Sopra Steria",
+    "url": "https://remotefirstjobs.com/companies/sopra-steria/jobs/tech-lead-data-aroline-aix-en-provence-909154",
+    "posted_at": null,
+    "locations": [
+      "France"
+    ],
+    "primary_location": "France",
+    "remote": true,
+    "salary_status": "Not disclosed",
+    "salary_min": null,
+    "salary_max": null,
+    "salary_currency": null,
+    "salary_period": null,
+    "sap_focus": "SAP module/technical requirement",
+    "role_family": "Data / Analytics",
+    "seniority": "Lead / Manager",
+    "modules": [
+      "HANA / Data"
+    ],
+    "skills": [
+      "SAP BW / BI",
+      "Agile / Scrum"
+    ],
+    "description_excerpt": "Description de l’entreprise Sopra Steria , acteur majeur de la Tech en Europe, avec 51 000 collaborateurs dans près de 30 pays, est reconnu pour ses activités de conseil, de services et solutions numériques. Il aide ses clients à mener leur transformation digitale et à obtenir des bénéfices concrets et durables. Le Groupe apporte une réponse globale aux enjeux de compétitivité des grandes entreprises et organisations",
+    "match_terms": [
+      "SAP"
+    ]
+  },
+  {
+    "id": "e66ee177671beec8",
+    "source": "remotefirst",
+    "title": "Technical Recruiter",
+    "company": "Sopra Steria",
+    "url": "https://remotefirstjobs.com/companies/sopra-steria/jobs/technical-recruiter-908854",
+    "posted_at": null,
+    "locations": [
+      "Canada"
+    ],
+    "primary_location": "Canada",
+    "remote": true,
+    "salary_status": "Not disclosed",
+    "salary_min": null,
+    "salary_max": null,
+    "salary_currency": null,
+    "salary_period": null,
+    "sap_focus": "SAP module/technical requirement",
+    "role_family": "Basis / Security",
+    "seniority": "Mid / Unspecified",
+    "modules": [
+      "Basis / Security"
+    ],
+    "skills": [
+      "GRC / Security",
+      "English"
+    ],
+    "description_excerpt": "Company Description Sopra Steria, one of the European leaders in consulting, digital services, and software development, helps its clients drive their digital transformation and achieve tangible and sustainable benefits. We provide a comprehensive response to the competitiveness challenges faced by large companies and organizations, combining in-depth knowledge of industries and innovative technologies with a resolut",
+    "match_terms": [
+      "SAP"
     ]
   },
   {
@@ -15192,35 +16232,6 @@
     ]
   },
   {
-    "id": "62cc83a92425bafa",
-    "source": "remotefirst",
-    "title": "Area Vice President of Sales - East",
-    "company": "Tines",
-    "url": "https://remotefirstjobs.com/companies/tines/jobs/area-vice-president-of-sales-east-879910",
-    "posted_at": null,
-    "locations": [
-      "United States"
-    ],
-    "primary_location": "United States",
-    "remote": true,
-    "salary_status": "Disclosed",
-    "salary_min": 215000,
-    "salary_max": 220000,
-    "salary_currency": null,
-    "salary_period": null,
-    "sap_focus": "SAP mentioned",
-    "role_family": "Functional Consulting",
-    "seniority": "Mid / Unspecified",
-    "modules": [
-      "Unspecified SAP"
-    ],
-    "skills": [],
-    "description_excerpt": "Tines is the intelligent workflow company that powers some of the world’s most important workflows. Tines has been supporting IT and security teams from a diverse range of customers, including Canva, Reddit, SAP, Coinbase, Mars, Fin (Intercom), and McKesson. Tines 3B, launched in 2026, is the next generation of Tines – a single, secure environment for every team’s apps, agents and automations. As an integrator across",
-    "match_terms": [
-      "SAP"
-    ]
-  },
-  {
     "id": "50af57e17aded8c6",
     "source": "remotefirst",
     "title": "Engineering Manager - Government Cloud",
@@ -15305,64 +16316,6 @@
     ],
     "skills": [],
     "description_excerpt": "Tines is the complete environment for enterprise AI, trusted by organizations like Reddit, SAP, Mars, Fin, and Headspace. Tines gives all teams a safe, scalable way to turn their expertise into software, whatever their technical background. Since its founding in 2018, Tines has enabled over 600 enterprise customers to run their most important work, where reliability and security aren’t optional. From IT and business ",
-    "match_terms": [
-      "SAP"
-    ]
-  },
-  {
-    "id": "2dedb6657b219a90",
-    "source": "remotefirst",
-    "title": "Paralegal",
-    "company": "Tines",
-    "url": "https://remotefirstjobs.com/companies/tines/jobs/paralegal-882719",
-    "posted_at": null,
-    "locations": [
-      "United States"
-    ],
-    "primary_location": "United States",
-    "remote": true,
-    "salary_status": "Disclosed",
-    "salary_min": 100000,
-    "salary_max": 115000,
-    "salary_currency": null,
-    "salary_period": null,
-    "sap_focus": "SAP mentioned",
-    "role_family": "Data / Analytics",
-    "seniority": "Mid / Unspecified",
-    "modules": [
-      "Unspecified SAP"
-    ],
-    "skills": [],
-    "description_excerpt": "Tines is the intelligent workflow company that powers some of the world’s most important workflows. Tines has been supporting IT and security teams from a diverse range of customers, including Canva, Reddit, SAP, Coinbase, Mars, Fin (Intercom), and McKesson. Tines 3B, launched in 2026, is the next generation of Tines – a single, secure environment for every team’s apps, agents and automations. As an integrator across",
-    "match_terms": [
-      "SAP"
-    ]
-  },
-  {
-    "id": "58748f55ba8faf79",
-    "source": "remotefirst",
-    "title": "Regional Vice President of Sales - North Central",
-    "company": "Tines",
-    "url": "https://remotefirstjobs.com/companies/tines/jobs/regional-vice-president-of-sales-north-central-879909",
-    "posted_at": null,
-    "locations": [
-      "Worldwide / Not specified"
-    ],
-    "primary_location": "Worldwide / Not specified",
-    "remote": true,
-    "salary_status": "Disclosed",
-    "salary_min": 195000,
-    "salary_max": 200000,
-    "salary_currency": null,
-    "salary_period": null,
-    "sap_focus": "SAP mentioned",
-    "role_family": "Technical / Development",
-    "seniority": "Mid / Unspecified",
-    "modules": [
-      "Unspecified SAP"
-    ],
-    "skills": [],
-    "description_excerpt": "Tines is the intelligent workflow company that powers some of the world’s most important workflows. Tines has been supporting IT and security teams from a diverse range of customers, including Canva, Reddit, SAP, Coinbase, Mars, Fin (Intercom), and McKesson. Tines 3B, launched in 2026, is the next generation of Tines – a single, secure environment for every team’s apps, agents and automations. As an integrator across",
     "match_terms": [
       "SAP"
     ]
@@ -15595,35 +16548,6 @@
     ],
     "skills": [],
     "description_excerpt": "Tines is the complete environment for enterprise AI, trusted by organizations like Reddit, SAP, Mars, Fin, and Headspace. Tines gives all teams a safe, scalable way to turn their expertise into software, whatever their technical background. Since its founding in 2018, Tines has enabled over 600 enterprise customers to run their most important work, where reliability and security aren’t optional. From IT and business ",
-    "match_terms": [
-      "SAP"
-    ]
-  },
-  {
-    "id": "8fc2cd6c57c2cbc3",
-    "source": "remotefirst",
-    "title": "Strategic Account Executive - Southeast",
-    "company": "Tines",
-    "url": "https://remotefirstjobs.com/companies/tines/jobs/strategic-account-executive-southeast-881625",
-    "posted_at": null,
-    "locations": [
-      "United States"
-    ],
-    "primary_location": "United States",
-    "remote": true,
-    "salary_status": "Disclosed",
-    "salary_min": 340000,
-    "salary_max": 340000,
-    "salary_currency": null,
-    "salary_period": null,
-    "sap_focus": "SAP mentioned",
-    "role_family": "Other SAP-Related",
-    "seniority": "Mid / Unspecified",
-    "modules": [
-      "Unspecified SAP"
-    ],
-    "skills": [],
-    "description_excerpt": "Tines is the intelligent workflow company that powers some of the world’s most important workflows. Tines has been supporting IT and security teams from a diverse range of customers, including Canva, Reddit, SAP, Coinbase, Mars, Fin (Intercom), and McKesson. Tines 3B, launched in 2026, is the next generation of Tines – a single, secure environment for every team’s apps, agents and automations. As an integrator across",
     "match_terms": [
       "SAP"
     ]
@@ -15907,35 +16831,6 @@
       "English"
     ],
     "description_excerpt": "Vendavo powers the shift to digital business for the world’s most demanding B2B companies, unlocking value, growing margin and accelerating revenue. Companies in chemicals, distribution, high-tech and manufacturing use Vendavo to build customer insight and pricing strategies that maximize margin and improve sales effectiveness. Vendavo Intelligent CPQ (iCPQ) is our configure-price-quote product, built on C#/.NET. It ",
-    "match_terms": [
-      "SAP"
-    ]
-  },
-  {
-    "id": "fbe07c338dd69098",
-    "source": "remotefirst",
-    "title": "Senior Oracle Integration Cloud (OIC) Technical Consultant",
-    "company": "Version 1",
-    "url": "https://remotefirstjobs.com/companies/version-1/jobs/senior-oracle-integration-cloud-oic-technical-consultant-879031",
-    "posted_at": null,
-    "locations": [
-      "United Kingdom"
-    ],
-    "primary_location": "United Kingdom",
-    "remote": true,
-    "salary_status": "Not disclosed",
-    "salary_min": null,
-    "salary_max": null,
-    "salary_currency": null,
-    "salary_period": null,
-    "sap_focus": "SAP mentioned",
-    "role_family": "Technical / Development",
-    "seniority": "Senior",
-    "modules": [
-      "Unspecified SAP"
-    ],
-    "skills": [],
-    "description_excerpt": "Company Description For over 30 years, Version 1 has been a leading Oracle partner specialising in Enterprise Applications, delivering ERP, HCM and EPM solutions that enable organisations to transform and modernise their core systems. Combining deep domain expertise with end-to-end delivery and managed services, we support some of the UK and Ireland’s largest organisations in driving business value through Oracle tec",
     "match_terms": [
       "SAP"
     ]
@@ -17384,6 +18279,38 @@
     ]
   },
   {
+    "id": "0a42e538185578f9",
+    "source": "remotefirst",
+    "title": "Finance Operations Specialist (f/m/d)",
+    "company": "applike group",
+    "url": "https://remotefirstjobs.com/companies/applike-group/jobs/finance-operations-specialist-fmd-908255",
+    "posted_at": null,
+    "locations": [
+      "Germany"
+    ],
+    "primary_location": "Germany",
+    "remote": true,
+    "salary_status": "Not disclosed",
+    "salary_min": null,
+    "salary_max": null,
+    "salary_currency": null,
+    "salary_period": null,
+    "sap_focus": "SAP module/technical requirement",
+    "role_family": "Data / Analytics",
+    "seniority": "Mid / Unspecified",
+    "modules": [
+      "FI / CO / FICO"
+    ],
+    "skills": [
+      "English",
+      "German"
+    ],
+    "description_excerpt": "At applike group, finance is not just about accounting - it’s about ensuring that millions in revenue flow smoothly, accurately, and on time across our global operations. We’re looking for a Finance Operations Specialist who takes ownership of daily financial operations, ensures data integrity across systems, and actively improves processes through automation. This is not a traditional accounting role - bookkeeping i",
+    "match_terms": [
+      "SAP"
+    ]
+  },
+  {
     "id": "367314e71c7f9dd1",
     "source": "remotefirst",
     "title": "SAP Business One Senior Consultant (Australia)",
@@ -17452,38 +18379,6 @@
     ]
   },
   {
-    "id": "106f65c0b43f712d",
-    "source": "remotefirst",
-    "title": "SAP Business One Support Consultant (Spanish-speaking)",
-    "company": "be one solutions",
-    "url": "https://remotefirstjobs.com/companies/be-one-solutions/jobs/sap-business-one-support-consultant-spanishspeaking-880096",
-    "posted_at": null,
-    "locations": [
-      "Worldwide / Not specified"
-    ],
-    "primary_location": "Worldwide / Not specified",
-    "remote": true,
-    "salary_status": "Not disclosed",
-    "salary_min": null,
-    "salary_max": null,
-    "salary_currency": null,
-    "salary_period": null,
-    "sap_focus": "Core SAP delivery role",
-    "role_family": "Technical / Development",
-    "seniority": "Mid / Unspecified",
-    "modules": [
-      "Unspecified SAP"
-    ],
-    "skills": [
-      "English"
-    ],
-    "description_excerpt": "Be One Solutions is a global ERP partner specializing in worldwide blueprints, implementations, and support. Headquartered in Switzerland, we have a team of local experts across 30+ countries, helping businesses of all sizes elevate their ERP implementations to the next level. At Be One Solutions, we believe in achieving new heights and celebrating success together. Our culture is built on care and collaboration, ens",
-    "match_terms": [
-      "SAP",
-      "Business One"
-    ]
-  },
-  {
     "id": "87e1a7e5526d6047",
     "source": "remotefirst",
     "title": "SAP Business One Support Senior Consultant (French-speaking)",
@@ -17542,39 +18437,6 @@
     ],
     "skills": [],
     "description_excerpt": "Role Overview Medispend’s Revenue Management team provides software and managed services that help pharmaceutical manufacturers manage contract pricing, chargebacks, commercial and managed care rebates, government compliance, and gross to net. The Senior Manager, RM Implementations & Client Projects will serve as a key support partner to the Senior Director, Revenue Management, assisting with client implementations, ",
-    "match_terms": [
-      "SAP"
-    ]
-  },
-  {
-    "id": "8f19139ade442a88",
-    "source": "remotefirst",
-    "title": "Senior Clinical Data Manager",
-    "company": "pfm medical, inc.",
-    "url": "https://remotefirstjobs.com/companies/pfm-medical-inc/jobs/senior-clinical-data-manager-876510",
-    "posted_at": null,
-    "locations": [
-      "Brazil",
-      "Colombia",
-      "Mexico"
-    ],
-    "primary_location": "Brazil",
-    "remote": true,
-    "salary_status": "Not disclosed",
-    "salary_min": null,
-    "salary_max": null,
-    "salary_currency": null,
-    "salary_period": null,
-    "sap_focus": "SAP mentioned",
-    "role_family": "Data / Analytics",
-    "seniority": "Lead / Manager",
-    "modules": [
-      "Unspecified SAP"
-    ],
-    "skills": [
-      "English"
-    ],
-    "description_excerpt": "We’re expanding across Mexico, Brazil, Argentina, Colombia, Chile , and Peru , and we’re looking for an experienced Clinical Data Manager to help build the foundation of our growing LATAM Data Management team, ensuring the delivery of high-quality clinical data that drives successful clinical trials and accelerates innovative therapies to patients. Position Summary: The Senior Clinical Data Manager/Principal Clinical",
     "match_terms": [
       "SAP"
     ]
@@ -17682,37 +18544,6 @@
     "match_terms": [
       "SAP",
       "S/4HANA"
-    ]
-  },
-  {
-    "id": "bdfbf5ceafbd8857",
-    "source": "remotefirst",
-    "title": "Integration Team Lead",
-    "company": "vivenu",
-    "url": "https://remotefirstjobs.com/companies/vivenu/jobs/integration-team-lead-882743",
-    "posted_at": null,
-    "locations": [
-      "Germany"
-    ],
-    "primary_location": "Germany",
-    "remote": true,
-    "salary_status": "Not disclosed",
-    "salary_min": null,
-    "salary_max": null,
-    "salary_currency": null,
-    "salary_period": null,
-    "sap_focus": "SAP mentioned",
-    "role_family": "Technical / Development",
-    "seniority": "Lead / Manager",
-    "modules": [
-      "Unspecified SAP"
-    ],
-    "skills": [
-      "English"
-    ],
-    "description_excerpt": "Redefine the future of live entertainment tech Welcome to vivenu, the global leader in event ticketing tech and one of the world’s fastest-growing live entertainment tech firms. We are transforming event ticketing for global leaders like the Grammys, the Golden Globes, Stanford University and the Hockenheimring turning what was once a simple transaction into a strategic business advantage. Backed by over $65 million ",
-    "match_terms": [
-      "SAP"
     ]
   },
   {
