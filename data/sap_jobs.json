@@ -280,41 +280,6 @@
     ]
   },
   {
-    "id": "92a72637804d8967",
-    "source": "jobicy",
-    "title": "206840 - Data Architect-Snr",
-    "company": "Orion Innovation",
-    "url": "https://jobicy.com/jobs/170902-206840-data-architect-snr",
-    "posted_at": "2026-12-23T17:31:14+00:00",
-    "locations": [
-      "Anywhere"
-    ],
-    "primary_location": "Anywhere",
-    "remote": true,
-    "salary_status": "Not disclosed",
-    "salary_min": null,
-    "salary_max": null,
-    "salary_currency": null,
-    "salary_period": null,
-    "sap_focus": "SAP module/technical requirement",
-    "role_family": "Architecture",
-    "seniority": "Lead / Manager",
-    "modules": [
-      "S/4HANA",
-      "HCM / SuccessFactors"
-    ],
-    "skills": [
-      "S/4HANA",
-      "SuccessFactors"
-    ],
-    "description_excerpt": "Orion Innovation is a premier, award-winning, global business and technology services firm. Orion delivers game-changing business transformation and product development rooted in digital strategy, experience design, and engineering, with a unique combination of agility, scale, and maturity. We work with a wide range of clients across many industries including financial services, professional services, telecommunicati",
-    "match_terms": [
-      "SAP",
-      "S/4HANA",
-      "SuccessFactors"
-    ]
-  },
-  {
     "id": "80c4423bfecf8f61",
     "source": "jobicy",
     "title": "Deployment Lead - ERP Solutions",
@@ -462,37 +427,6 @@
     ]
   },
   {
-    "id": "e9a40aa665ac2085",
-    "source": "jobicy",
-    "title": "Staff GRC Analyst",
-    "company": "Tines",
-    "url": "https://jobicy.com/jobs/172314-staff-grc-analyst-2",
-    "posted_at": "2026-12-28T00:02:33+00:00",
-    "locations": [
-      "United States"
-    ],
-    "primary_location": "United States",
-    "remote": true,
-    "salary_status": "Disclosed",
-    "salary_min": 215000,
-    "salary_max": 230000,
-    "salary_currency": "USD",
-    "salary_period": "annual",
-    "sap_focus": "SAP module/technical requirement",
-    "role_family": "Basis / Security",
-    "seniority": "Lead / Manager",
-    "modules": [
-      "Basis / Security"
-    ],
-    "skills": [
-      "GRC / Security"
-    ],
-    "description_excerpt": "Tines is the complete environment for enterprise AI, trusted by organizations like Reddit, SAP, Mars, Fin, and Headspace. Tines gives all teams a safe, scalable way to turn their expertise into software, whatever their technical background. Since its founding in 2018, Tines has enabled over 600 enterprise customers to run their most important work, where reliability and security aren't optional. From IT and business ",
-    "match_terms": [
-      "SAP"
-    ]
-  },
-  {
     "id": "8bd605e640ddf219",
     "source": "jobicy",
     "title": "Business Analyst (Mexico Based) - Global Services Company",
@@ -556,36 +490,32 @@
     ]
   },
   {
-    "id": "d840fe72e5f8c7f0",
+    "id": "af71ffa4f3b9fc07",
     "source": "jobicy",
-    "title": "Enterprise Solution Engineer (Pre-Sales)",
-    "company": "Zip",
-    "url": "https://jobicy.com/jobs/171020-enterprise-solution-engineer-pre-sales-2",
-    "posted_at": "2026-12-24T02:56:28+00:00",
+    "title": "Customer Success Specialist",
+    "company": "WorkWave",
+    "url": "https://jobicy.com/jobs/173427-customer-success-specialist",
+    "posted_at": "2026-12-30T09:16:55+00:00",
     "locations": [
       "United States"
     ],
     "primary_location": "United States",
     "remote": true,
     "salary_status": "Disclosed",
-    "salary_min": 180000,
-    "salary_max": 265000,
+    "salary_min": 65000,
+    "salary_max": 75000,
     "salary_currency": "USD",
     "salary_period": "annual",
-    "sap_focus": "SAP module/technical requirement",
-    "role_family": "Basis / Security",
-    "seniority": "Mid / Unspecified",
+    "sap_focus": "SAP mentioned",
+    "role_family": "Functional Consulting",
+    "seniority": "Lead / Manager",
     "modules": [
-      "Basis / Security",
-      "MM / Procurement"
+      "Unspecified SAP"
     ],
-    "skills": [
-      "Ariba",
-      "GRC / Security"
-    ],
-    "description_excerpt": "About Zip Zip is the AI platform for enterprise procurement — built for humans and agents working together. By orchestrating procurement across teams, tools, and suppliers with the help of AI agents, companies can secure the resources they need to innovate faster than ever before. The world’s most influential enterprises trust Zip, including T-Mobile, OpenAI, AMD, Mars, Dollar Tree, and more. Together they’ve saved o",
+    "skills": [],
+    "description_excerpt": "At WorkWave , we are committed to empowering the hardworking service professionals who keep our world safe, clean, and beautiful. Through our powerful suite of software solutions, we give these business owners the tools they need to run their businesses more efficiently, increase profitability, and deliver exceptional service. We are seeking an experienced, results driven strategic Customer Success Specialist (CSS) t",
     "match_terms": [
-      "Ariba"
+      "SAP"
     ]
   },
   {
@@ -931,6 +861,99 @@
     ]
   },
   {
+    "id": "bce72cb97a52521a",
+    "source": "remotefirst",
+    "title": "Senior SAP IT Security Governance & Architecture Expert",
+    "company": "ARHS Group",
+    "url": "https://remotefirstjobs.com/companies/arhs-group/jobs/senior-sap-it-security-governance-architecture-expert-910743",
+    "posted_at": null,
+    "locations": [
+      "Belgium"
+    ],
+    "primary_location": "Belgium",
+    "remote": true,
+    "salary_status": "Not disclosed",
+    "salary_min": null,
+    "salary_max": null,
+    "salary_currency": null,
+    "salary_period": null,
+    "sap_focus": "SAP-titled role",
+    "role_family": "Basis / Security",
+    "seniority": "Lead / Manager",
+    "modules": [
+      "Basis / Security"
+    ],
+    "skills": [
+      "GRC / Security",
+      "English"
+    ],
+    "description_excerpt": "Company Description Arηs Group, Part of Accenture, specializes in the management of complex public sector IT projects, including systems integration, informatics and analytics, solution implementation and program management. Our team helps lead clients through digital and information systems design, bringing expertise in a variety of areas ranging from software development, data science and security management to mac",
+    "match_terms": [
+      "SAP"
+    ]
+  },
+  {
+    "id": "0f73dfbbd83486b6",
+    "source": "remotefirst",
+    "title": "Accounts Receivable Administrator III",
+    "company": "AbbVie",
+    "url": "https://remotefirstjobs.com/companies/abbvie/jobs/accounts-receivable-administrator-iii-910894",
+    "posted_at": null,
+    "locations": [
+      "United States"
+    ],
+    "primary_location": "United States",
+    "remote": true,
+    "salary_status": "Not disclosed",
+    "salary_min": null,
+    "salary_max": null,
+    "salary_currency": null,
+    "salary_period": null,
+    "sap_focus": "SAP mentioned",
+    "role_family": "Functional Consulting",
+    "seniority": "Mid / Unspecified",
+    "modules": [
+      "Unspecified SAP"
+    ],
+    "skills": [],
+    "description_excerpt": "Company Description About AbbVie AbbVie’s mission is to discover and deliver innovative medicines and solutions that solve serious health issues today and address the medical challenges of tomorrow. We strive to have a remarkable impact on people’s lives across several key therapeutic areas including immunology, oncology and neuroscience - and products and services in our Allergan Aesthetics portfolio. For more infor",
+    "match_terms": [
+      "SAP"
+    ]
+  },
+  {
+    "id": "5444c5a26c06d0e6",
+    "source": "remotefirst",
+    "title": "Associate Director, Entity Planning",
+    "company": "AbbVie",
+    "url": "https://remotefirstjobs.com/companies/abbvie/jobs/associate-director-entity-planning-910892",
+    "posted_at": null,
+    "locations": [
+      "United States"
+    ],
+    "primary_location": "United States",
+    "remote": true,
+    "salary_status": "Not disclosed",
+    "salary_min": null,
+    "salary_max": null,
+    "salary_currency": null,
+    "salary_period": null,
+    "sap_focus": "SAP module/technical requirement",
+    "role_family": "Technical / Development",
+    "seniority": "Junior",
+    "modules": [
+      "HANA / Data"
+    ],
+    "skills": [
+      "SAP Analytics Cloud"
+    ],
+    "description_excerpt": "Company Description About AbbVie AbbVie’s mission is to discover and deliver innovative medicines and solutions that solve serious health issues today and address the medical challenges of tomorrow. We strive to have a remarkable impact on people’s lives across several key therapeutic areas including immunology, oncology and neuroscience - and products and services in our Allergan Aesthetics portfolio. For more infor",
+    "match_terms": [
+      "SAP",
+      "SAP Analytics Cloud"
+    ]
+  },
+  {
     "id": "f97179e754abf4f3",
     "source": "remotefirst",
     "title": "Customer Service Representative (Dutch Speaker)",
@@ -960,156 +983,69 @@
     ]
   },
   {
+    "id": "a5e7077469b0c954",
+    "source": "remotefirst",
+    "title": "Customer Service Representative II",
+    "company": "AbbVie",
+    "url": "https://remotefirstjobs.com/companies/abbvie/jobs/customer-service-representative-ii-910898",
+    "posted_at": null,
+    "locations": [
+      "United States"
+    ],
+    "primary_location": "United States",
+    "remote": true,
+    "salary_status": "Not disclosed",
+    "salary_min": null,
+    "salary_max": null,
+    "salary_currency": null,
+    "salary_period": null,
+    "sap_focus": "SAP mentioned",
+    "role_family": "Support / Operations",
+    "seniority": "Mid / Unspecified",
+    "modules": [
+      "Unspecified SAP"
+    ],
+    "skills": [],
+    "description_excerpt": "Company Description About AbbVie At Allergan Aesthetics, an AbbVie company, we develop, manufacture, and market a portfolio of leading aesthetics brands and products. Our aesthetics portfolio includes facial injectables, body contouring, plastics, skin care, and more. Our goal is to consistently provide our customers with innovation, education, exceptional service, and a commitment to excellence, all with a personal ",
+    "match_terms": [
+      "SAP"
+    ]
+  },
+  {
+    "id": "b3062518e923761f",
+    "source": "remotefirst",
+    "title": "Director, Epidemiology",
+    "company": "AbbVie",
+    "url": "https://remotefirstjobs.com/companies/abbvie/jobs/director-epidemiology-910903",
+    "posted_at": null,
+    "locations": [
+      "United States"
+    ],
+    "primary_location": "United States",
+    "remote": true,
+    "salary_status": "Not disclosed",
+    "salary_min": null,
+    "salary_max": null,
+    "salary_currency": null,
+    "salary_period": null,
+    "sap_focus": "SAP mentioned",
+    "role_family": "Data / Analytics",
+    "seniority": "Lead / Manager",
+    "modules": [
+      "Unspecified SAP"
+    ],
+    "skills": [],
+    "description_excerpt": "Company Description About AbbVie AbbVie’s mission is to discover and deliver innovative medicines and solutions that solve serious health issues today and address the medical challenges of tomorrow. We strive to have a remarkable impact on people’s lives across several key therapeutic areas including immunology, oncology and neuroscience - and products and services in our Allergan Aesthetics portfolio. For more infor",
+    "match_terms": [
+      "SAP"
+    ]
+  },
+  {
     "id": "e026f0c7c92b25ca",
     "source": "remotefirst",
     "title": "Director, Epidemiology",
     "company": "AbbVie",
     "url": "https://remotefirstjobs.com/companies/abbvie/jobs/director-epidemiology-903468",
-    "posted_at": null,
-    "locations": [
-      "United States"
-    ],
-    "primary_location": "United States",
-    "remote": true,
-    "salary_status": "Not disclosed",
-    "salary_min": null,
-    "salary_max": null,
-    "salary_currency": null,
-    "salary_period": null,
-    "sap_focus": "SAP mentioned",
-    "role_family": "Data / Analytics",
-    "seniority": "Lead / Manager",
-    "modules": [
-      "Unspecified SAP"
-    ],
-    "skills": [],
-    "description_excerpt": "Company Description About AbbVie AbbVie’s mission is to discover and deliver innovative medicines and solutions that solve serious health issues today and address the medical challenges of tomorrow. We strive to have a remarkable impact on people’s lives across several key therapeutic areas including immunology, oncology and neuroscience - and products and services in our Allergan Aesthetics portfolio. For more infor",
-    "match_terms": [
-      "SAP"
-    ]
-  },
-  {
-    "id": "a46c27ffaf59f48a",
-    "source": "remotefirst",
-    "title": "Director, Epidemiology - Boston, MA",
-    "company": "AbbVie",
-    "url": "https://remotefirstjobs.com/companies/abbvie/jobs/director-epidemiology-boston-ma-903467",
-    "posted_at": null,
-    "locations": [
-      "United States"
-    ],
-    "primary_location": "United States",
-    "remote": true,
-    "salary_status": "Not disclosed",
-    "salary_min": null,
-    "salary_max": null,
-    "salary_currency": null,
-    "salary_period": null,
-    "sap_focus": "SAP mentioned",
-    "role_family": "Data / Analytics",
-    "seniority": "Lead / Manager",
-    "modules": [
-      "Unspecified SAP"
-    ],
-    "skills": [],
-    "description_excerpt": "Company Description About AbbVie AbbVie’s mission is to discover and deliver innovative medicines and solutions that solve serious health issues today and address the medical challenges of tomorrow. We strive to have a remarkable impact on people’s lives across several key therapeutic areas including immunology, oncology and neuroscience - and products and services in our Allergan Aesthetics portfolio. For more infor",
-    "match_terms": [
-      "SAP"
-    ]
-  },
-  {
-    "id": "ac8cd2fd650d0bb6",
-    "source": "remotefirst",
-    "title": "Director, Epidemiology - Hybrid, Chicago",
-    "company": "AbbVie",
-    "url": "https://remotefirstjobs.com/companies/abbvie/jobs/director-epidemiology-hybrid-chicago-903469",
-    "posted_at": null,
-    "locations": [
-      "United States"
-    ],
-    "primary_location": "United States",
-    "remote": true,
-    "salary_status": "Not disclosed",
-    "salary_min": null,
-    "salary_max": null,
-    "salary_currency": null,
-    "salary_period": null,
-    "sap_focus": "SAP mentioned",
-    "role_family": "Data / Analytics",
-    "seniority": "Lead / Manager",
-    "modules": [
-      "Unspecified SAP"
-    ],
-    "skills": [],
-    "description_excerpt": "Company Description About AbbVie AbbVie’s mission is to discover and deliver innovative medicines and solutions that solve serious health issues today and address the medical challenges of tomorrow. We strive to have a remarkable impact on people’s lives across several key therapeutic areas including immunology, oncology and neuroscience - and products and services in our Allergan Aesthetics portfolio. For more infor",
-    "match_terms": [
-      "SAP"
-    ]
-  },
-  {
-    "id": "8927b47ad36a3170",
-    "source": "remotefirst",
-    "title": "Director, Epidemiology - Hybrid, Florham Park, NJ",
-    "company": "AbbVie",
-    "url": "https://remotefirstjobs.com/companies/abbvie/jobs/director-epidemiology-hybrid-florham-park-nj-903466",
-    "posted_at": null,
-    "locations": [
-      "United States"
-    ],
-    "primary_location": "United States",
-    "remote": true,
-    "salary_status": "Not disclosed",
-    "salary_min": null,
-    "salary_max": null,
-    "salary_currency": null,
-    "salary_period": null,
-    "sap_focus": "SAP mentioned",
-    "role_family": "Data / Analytics",
-    "seniority": "Lead / Manager",
-    "modules": [
-      "Unspecified SAP"
-    ],
-    "skills": [],
-    "description_excerpt": "Company Description About AbbVie AbbVie’s mission is to discover and deliver innovative medicines and solutions that solve serious health issues today and address the medical challenges of tomorrow. We strive to have a remarkable impact on people’s lives across several key therapeutic areas including immunology, oncology and neuroscience - and products and services in our Allergan Aesthetics portfolio. For more infor",
-    "match_terms": [
-      "SAP"
-    ]
-  },
-  {
-    "id": "6243bc9126ce7801",
-    "source": "remotefirst",
-    "title": "Director, Epidemiology - Hybrid, Pleasanton, CA",
-    "company": "AbbVie",
-    "url": "https://remotefirstjobs.com/companies/abbvie/jobs/director-epidemiology-hybrid-pleasanton-ca-903465",
-    "posted_at": null,
-    "locations": [
-      "United States"
-    ],
-    "primary_location": "United States",
-    "remote": true,
-    "salary_status": "Not disclosed",
-    "salary_min": null,
-    "salary_max": null,
-    "salary_currency": null,
-    "salary_period": null,
-    "sap_focus": "SAP mentioned",
-    "role_family": "Data / Analytics",
-    "seniority": "Lead / Manager",
-    "modules": [
-      "Unspecified SAP"
-    ],
-    "skills": [],
-    "description_excerpt": "Company Description About AbbVie AbbVie’s mission is to discover and deliver innovative medicines and solutions that solve serious health issues today and address the medical challenges of tomorrow. We strive to have a remarkable impact on people’s lives across several key therapeutic areas including immunology, oncology and neuroscience - and products and services in our Allergan Aesthetics portfolio. For more infor",
-    "match_terms": [
-      "SAP"
-    ]
-  },
-  {
-    "id": "2fd31be40c8f70f8",
-    "source": "remotefirst",
-    "title": "Director, Epidemiology - Irvine, Hybrid",
-    "company": "AbbVie",
-    "url": "https://remotefirstjobs.com/companies/abbvie/jobs/director-epidemiology-irvine-hybrid-903470",
     "posted_at": null,
     "locations": [
       "United States"
@@ -1920,6 +1856,38 @@
     ]
   },
   {
+    "id": "9290eae4a5f30cbe",
+    "source": "remotefirst",
+    "title": "Application Specialist – Stibo STEP (PIM/MDM) W/M",
+    "company": "Bosch",
+    "url": "https://remotefirstjobs.com/companies/bosch/jobs/application-specialist-stibo-step-pimmdm-wm-911025",
+    "posted_at": null,
+    "locations": [
+      "Poland"
+    ],
+    "primary_location": "Poland",
+    "remote": true,
+    "salary_status": "Not disclosed",
+    "salary_min": null,
+    "salary_max": null,
+    "salary_currency": null,
+    "salary_period": null,
+    "sap_focus": "SAP mentioned",
+    "role_family": "Technical / Development",
+    "seniority": "Mid / Unspecified",
+    "modules": [
+      "Unspecified SAP"
+    ],
+    "skills": [
+      "Agile / Scrum",
+      "English"
+    ],
+    "description_excerpt": "Company Description Do you want beneficial technologies being shaped by your ideas? Whether in the areas of mobility solutions, consumer goods, industrial technology or energy and building technology - with us, you will have the chance to improve quality of life all across the globe. Welcome to Bosch. Job Description Join Bosch Digital as an Application Specialist – Stibo STEP and play an active hands-on role in deve",
+    "match_terms": [
+      "SAP"
+    ]
+  },
+  {
     "id": "120fede3ce5c0274",
     "source": "remotefirst",
     "title": "Demand planning intern",
@@ -1982,6 +1950,38 @@
     ]
   },
   {
+    "id": "84256cc4f6e7cece",
+    "source": "remotefirst",
+    "title": "Fleet Services Digitalization & IT Engineer",
+    "company": "Bosch",
+    "url": "https://remotefirstjobs.com/companies/bosch/jobs/fleet-services-digitalization-it-engineer-911026",
+    "posted_at": null,
+    "locations": [
+      "Turkey"
+    ],
+    "primary_location": "Turkey",
+    "remote": true,
+    "salary_status": "Not disclosed",
+    "salary_min": null,
+    "salary_max": null,
+    "salary_currency": null,
+    "salary_period": null,
+    "sap_focus": "SAP module/technical requirement",
+    "role_family": "Basis / Security",
+    "seniority": "Lead / Manager",
+    "modules": [
+      "Basis / Security"
+    ],
+    "skills": [
+      "GRC / Security",
+      "English"
+    ],
+    "description_excerpt": "Company Description At Bosch, we care. For you, our business, and our environment. Let’s turn visions into reality. At Bosch, we shape the future by inventing high-quality technologies and services that spark enthusiasm and enrich people’s lives. Our areas of activity are every bit as diverse as our outstanding Bosch teams around the world. With their creativity, our teams work on innovative technologies that pave th",
+    "match_terms": [
+      "SAP"
+    ]
+  },
+  {
     "id": "ffc6d3dd2970af86",
     "source": "remotefirst",
     "title": "IT Product Owner – Managed File Transfer (MFT / Axway) - 37031",
@@ -2010,6 +2010,38 @@
       "English"
     ],
     "description_excerpt": "Descrição da empresa Na Bosch, moldamos o futuro por meio das inovações tecnológicas de alta qualidade e de serviços que despertam entusiasmo e melhoram a vida das pessoas. Temos uma promessa sólida para nossos colaboradores: crescemos juntos, gostamos do nosso trabalho e inspiramos uns aos outros. Junte-se a nós e sinta a diferença. Descrição do emprego The position acts as the IT/Product Owner for the Managed File ",
+    "match_terms": [
+      "SAP"
+    ]
+  },
+  {
+    "id": "f316df8e8320b093",
+    "source": "remotefirst",
+    "title": "Intern for Direct Delivery Transport",
+    "company": "Bosch",
+    "url": "https://remotefirstjobs.com/companies/bosch/jobs/intern-for-direct-delivery-transport-911037",
+    "posted_at": null,
+    "locations": [
+      "Serbia"
+    ],
+    "primary_location": "Serbia",
+    "remote": true,
+    "salary_status": "Not disclosed",
+    "salary_min": null,
+    "salary_max": null,
+    "salary_currency": null,
+    "salary_period": null,
+    "sap_focus": "SAP module/technical requirement",
+    "role_family": "Support / Operations",
+    "seniority": "Entry / Intern",
+    "modules": [
+      "TM / GTS / Supply Chain"
+    ],
+    "skills": [
+      "English",
+      "German"
+    ],
+    "description_excerpt": "Company Description About Bosch: Do you want beneficial technologies being shaped by your ideas? Whether in the areas of mobility solutions, consumer goods, industrial technology or energy and building technology – with us, you will have the chance to improve quality of life all across the globe. Welcome to Bosch . The Logistics Transport Department (MA/LOT-EMEA) implements new transport processes, coordinates tender",
     "match_terms": [
       "SAP"
     ]
@@ -2084,6 +2116,35 @@
       "English"
     ],
     "description_excerpt": "Descrição da empresa Na Bosch, moldamos o futuro por meio das inovações tecnológicas de alta qualidade e de serviços que despertam entusiasmo e melhoram a vida das pessoas. Temos uma promessa sólida para nossos colaboradores: crescemos juntos, gostamos do nosso trabalho e inspiramos uns aos outros. Junte-se a nós e sinta a diferença. Descrição do emprego Position is located in Brazil to support America’s business and",
+    "match_terms": [
+      "SAP"
+    ]
+  },
+  {
+    "id": "c564a963cf41b405",
+    "source": "remotefirst",
+    "title": "Logistics Quality and Shopfloor Excellence Expert",
+    "company": "Bosch",
+    "url": "https://remotefirstjobs.com/companies/bosch/jobs/logistics-quality-and-shopfloor-excellence-expert-911021",
+    "posted_at": null,
+    "locations": [
+      "Turkey"
+    ],
+    "primary_location": "Turkey",
+    "remote": true,
+    "salary_status": "Not disclosed",
+    "salary_min": null,
+    "salary_max": null,
+    "salary_currency": null,
+    "salary_period": null,
+    "sap_focus": "SAP module/technical requirement",
+    "role_family": "Functional Consulting",
+    "seniority": "Lead / Manager",
+    "modules": [
+      "EWM / WM / Logistics"
+    ],
+    "skills": [],
+    "description_excerpt": "Company Description At Bosch, we care. For you, our business, and our environment. Let’s turn visions into reality. At Bosch, we shape the future by inventing high-quality technologies and services that spark enthusiasm and enrich people’s lives. Our areas of activity are every bit as diverse as our outstanding Bosch teams around the world. With their creativity, our teams work on innovative technologies that pave th",
     "match_terms": [
       "SAP"
     ]
@@ -2585,6 +2646,37 @@
     "match_terms": [
       "SAP",
       "S/4HANA"
+    ]
+  },
+  {
+    "id": "ae44b5f37d7fe01e",
+    "source": "remotefirst",
+    "title": "Support & Sales Operations Internship",
+    "company": "Bosch",
+    "url": "https://remotefirstjobs.com/companies/bosch/jobs/support-sales-operations-internship-911024",
+    "posted_at": null,
+    "locations": [
+      "Serbia"
+    ],
+    "primary_location": "Serbia",
+    "remote": true,
+    "salary_status": "Not disclosed",
+    "salary_min": null,
+    "salary_max": null,
+    "salary_currency": null,
+    "salary_period": null,
+    "sap_focus": "SAP mentioned",
+    "role_family": "Support / Operations",
+    "seniority": "Entry / Intern",
+    "modules": [
+      "Unspecified SAP"
+    ],
+    "skills": [
+      "English"
+    ],
+    "description_excerpt": "Company Description About Bosch: Do you want beneficial technologies being shaped by your ideas? Whether in the areas of mobility solutions, consumer goods, industrial technology or energy and building technology – with us, you will have the chance to improve quality of life all across the globe. Welcome to Bosch . As part of the Mobility Aftermarket division, you will work on product marketing, quality management, t",
+    "match_terms": [
+      "SAP"
     ]
   },
   {
@@ -3864,37 +3956,6 @@
     ]
   },
   {
-    "id": "1ec000e67c168022",
-    "source": "remotefirst",
-    "title": "Oracle EPM Specialist",
-    "company": "Cloudflare",
-    "url": "https://remotefirstjobs.com/companies/cloudflare/jobs/oracle-epm-specialist-888535",
-    "posted_at": null,
-    "locations": [
-      "United States"
-    ],
-    "primary_location": "United States",
-    "remote": true,
-    "salary_status": "Not disclosed",
-    "salary_min": null,
-    "salary_max": null,
-    "salary_currency": null,
-    "salary_period": null,
-    "sap_focus": "SAP module/technical requirement",
-    "role_family": "Basis / Security",
-    "seniority": "Mid / Unspecified",
-    "modules": [
-      "Basis / Security"
-    ],
-    "skills": [
-      "GRC / Security"
-    ],
-    "description_excerpt": "About Us At Cloudflare, we are on a mission to help build a better Internet. Today the company runs one of the world’s largest networks that powers millions of websites and other Internet properties for customers ranging from individual bloggers to SMBs to Fortune 500 companies. Cloudflare protects and accelerates any Internet application online without adding hardware, installing software, or changing a line of code",
-    "match_terms": [
-      "SAP"
-    ]
-  },
-  {
     "id": "de69d0f1765e2aba",
     "source": "remotefirst",
     "title": "Senior Partnership Manager",
@@ -3982,6 +4043,37 @@
       "GRC / Security"
     ],
     "description_excerpt": "Company Description THE COMPANY Continental is a leading tire manufacturer and industry specialist. Founded in 1871, the company generated sales of €19.7 billion in 2025 and currently employs around 78,000 people in 54 countries and markets. Tire solutions from the Tires group sector make mobility safer, smarter, and more sustainable. Its premium portfolio encompasses car, truck, bus, two-wheel, and specialty tires a",
+    "match_terms": [
+      "SAP"
+    ]
+  },
+  {
+    "id": "62b61570e54fd9aa",
+    "source": "remotefirst",
+    "title": "Digitalization & RPA Specialist",
+    "company": "Continental",
+    "url": "https://remotefirstjobs.com/companies/continental/jobs/digitalization-rpa-specialist-910887",
+    "posted_at": null,
+    "locations": [
+      "Brazil"
+    ],
+    "primary_location": "Brazil",
+    "remote": true,
+    "salary_status": "Not disclosed",
+    "salary_min": null,
+    "salary_max": null,
+    "salary_currency": null,
+    "salary_period": null,
+    "sap_focus": "SAP mentioned",
+    "role_family": "Functional Consulting",
+    "seniority": "Mid / Unspecified",
+    "modules": [
+      "Unspecified SAP"
+    ],
+    "skills": [
+      "English"
+    ],
+    "description_excerpt": "Company Description Continental develops pioneering technologies and services for the sustainable and connected mobility of people and their goods. Founded in 1871, the technology company provides safe, efficient, smart and affordable solutions for vehicles, machinery, traffic and transportation. In 2021, Continental generated sales of €33.8 billion and currently employs more than 190,000 people in 58 countries and m",
     "match_terms": [
       "SAP"
     ]
@@ -5119,6 +5211,79 @@
     ]
   },
   {
+    "id": "1cf38f61cd21413f",
+    "source": "remotefirst",
+    "title": "Software Development | Solution Architect SAP",
+    "company": "Devoteam",
+    "url": "https://remotefirstjobs.com/companies/devoteam/jobs/software-development-solution-architect-sap-910851",
+    "posted_at": null,
+    "locations": [
+      "Portugal"
+    ],
+    "primary_location": "Portugal",
+    "remote": true,
+    "salary_status": "Not disclosed",
+    "salary_min": null,
+    "salary_max": null,
+    "salary_currency": null,
+    "salary_period": null,
+    "sap_focus": "Core SAP delivery role",
+    "role_family": "Architecture",
+    "seniority": "Mid / Unspecified",
+    "modules": [
+      "S/4HANA",
+      "BTP / Integration"
+    ],
+    "skills": [
+      "S/4HANA",
+      "SAP BTP",
+      "English"
+    ],
+    "description_excerpt": "Company Description At Devoteam, we believe that technology with strong human values can actively drive change for the better. Discover how Tech for People unlocks the future, creating a positive impact on the people and the world around us. We are a global leading player in Digital Transformation for leading organisations across EMEA, with a revenue of €1B. We believe in transforming technology to create value for o",
+    "match_terms": [
+      "SAP",
+      "S/4HANA",
+      "BTP"
+    ]
+  },
+  {
+    "id": "1a311fe4861ff279",
+    "source": "remotefirst",
+    "title": "Software Development | Tech Lead SAP IS-U",
+    "company": "Devoteam",
+    "url": "https://remotefirstjobs.com/companies/devoteam/jobs/software-development-tech-lead-sap-isu-910877",
+    "posted_at": null,
+    "locations": [
+      "Portugal"
+    ],
+    "primary_location": "Portugal",
+    "remote": true,
+    "salary_status": "Not disclosed",
+    "salary_min": null,
+    "salary_max": null,
+    "salary_currency": null,
+    "salary_period": null,
+    "sap_focus": "Core SAP delivery role",
+    "role_family": "Technical / Development",
+    "seniority": "Lead / Manager",
+    "modules": [
+      "S/4HANA",
+      "ABAP / Development"
+    ],
+    "skills": [
+      "ABAP",
+      "S/4HANA",
+      "Agile / Scrum",
+      "English"
+    ],
+    "description_excerpt": "Company Description At Devoteam, we believe that technology with strong human values can actively drive change for the better. Discover how Tech for People unlocks the future, creating a positive impact on the people and the world around us. We are a global leading player in Digital Transformation for leading organisations across EMEA, with a revenue of €1B. We believe in transforming technology to create value for o",
+    "match_terms": [
+      "SAP",
+      "S/4HANA",
+      "ABAP"
+    ]
+  },
+  {
     "id": "7dda7845c58422b8",
     "source": "remotefirst",
     "title": "Camp Optimization Clerk (Administrator) - Remote Camp Nunavut",
@@ -5216,35 +5381,6 @@
       "SAP",
       "S/4HANA",
       "SuccessFactors"
-    ]
-  },
-  {
-    "id": "8ebcd756b20e55d6",
-    "source": "remotefirst",
-    "title": "Senior ERP Product Manager | REMOTE",
-    "company": "Distru",
-    "url": "https://remotefirstjobs.com/companies/distru/jobs/senior-erp-product-manager-remote-892448",
-    "posted_at": null,
-    "locations": [
-      "Worldwide / Not specified"
-    ],
-    "primary_location": "Worldwide / Not specified",
-    "remote": true,
-    "salary_status": "Disclosed",
-    "salary_min": 150000,
-    "salary_max": 200000,
-    "salary_currency": null,
-    "salary_period": null,
-    "sap_focus": "SAP mentioned",
-    "role_family": "Technical / Development",
-    "seniority": "Lead / Manager",
-    "modules": [
-      "Unspecified SAP"
-    ],
-    "skills": [],
-    "description_excerpt": "About Distru Distru is the #1 ERP in the cannabis industry with $15B in sales processed through our platform. We’ve built a battle-tested ERP and B2B eCommerce platform that powers inventory, manufacturing, sales, and logistics, and we’re now building AI infrastructure on top of it to give commercial businesses their all-in-one AI stack. We’re growing and profitable, with 5 ⁄ 5 stars on Glassdoor. Our investors inclu",
-    "match_terms": [
-      "SAP"
     ]
   },
   {
@@ -5941,6 +6077,35 @@
     ]
   },
   {
+    "id": "01d53b82b31f165d",
+    "source": "remotefirst",
+    "title": "Revenue Accounting Manager",
+    "company": "Google Fiber",
+    "url": "https://remotefirstjobs.com/companies/google-fiber/jobs/revenue-accounting-manager-911154",
+    "posted_at": null,
+    "locations": [
+      "Worldwide / Not specified"
+    ],
+    "primary_location": "Worldwide / Not specified",
+    "remote": true,
+    "salary_status": "Disclosed",
+    "salary_min": 103000,
+    "salary_max": 167000,
+    "salary_currency": null,
+    "salary_period": null,
+    "sap_focus": "SAP mentioned",
+    "role_family": "Functional Consulting",
+    "seniority": "Lead / Manager",
+    "modules": [
+      "Unspecified SAP"
+    ],
+    "skills": [],
+    "description_excerpt": "At gFiber, we believe that great internet has the power to drive innovation, strengthen communities, enable the impossible, and do all the everyday things that make all of our world go round. And the job of creating better internet is never done - so we’re growing! Our team is committed to building a place where people who want to make a difference can grow their careers and find their spot to belong. The application",
+    "match_terms": [
+      "SAP"
+    ]
+  },
+  {
     "id": "ad77e4a2ff27e849",
     "source": "remotefirst",
     "title": "Director of Architecture - Finance and Media",
@@ -5998,38 +6163,6 @@
     "description_excerpt": "WPP is the trusted growth partner for the world’s leading brands. We unite cutting-edge media intelligence and data solutions, world-class creativity, next-generation production, transformative enterprise solutions and expert strategic counsel in a single company – powered by exceptional talent and our agentic marketing platform, WPP Open, to help our clients navigate change, capture opportunity and deliver transform",
     "match_terms": [
       "SAP"
-    ]
-  },
-  {
-    "id": "ff379742e229448d",
-    "source": "remotefirst",
-    "title": "SailPoint Engineer (IIQ/ISC) - (Remote in the US)",
-    "company": "GuidePoint Security",
-    "url": "https://remotefirstjobs.com/companies/guidepoint-security/jobs/sailpoint-engineer-iiqisc-remote-in-the-us-866303",
-    "posted_at": null,
-    "locations": [
-      "Worldwide / Not specified"
-    ],
-    "primary_location": "Worldwide / Not specified",
-    "remote": true,
-    "salary_status": "Not disclosed",
-    "salary_min": null,
-    "salary_max": null,
-    "salary_currency": null,
-    "salary_period": null,
-    "sap_focus": "SAP module/technical requirement",
-    "role_family": "Technical / Development",
-    "seniority": "Mid / Unspecified",
-    "modules": [
-      "HCM / SuccessFactors"
-    ],
-    "skills": [
-      "SuccessFactors"
-    ],
-    "description_excerpt": "GuidePoint Security provides trusted cybersecurity expertise, solutions and services that help organizations make better decisions and minimize risk. By taking a three-tiered, holistic approach for evaluating security posture and ecosystems, GuidePoint enables some of the nation’s top organizations, such as Fortune 500 companies and U.S. government agencies, to identify threats, optimize resources and integrate best-",
-    "match_terms": [
-      "SAP",
-      "SuccessFactors"
     ]
   },
   {
@@ -8265,64 +8398,6 @@
     ]
   },
   {
-    "id": "855f16c9c147ee22",
-    "source": "remotefirst",
-    "title": "Senior Financial Analyst",
-    "company": "NBCUniversal",
-    "url": "https://remotefirstjobs.com/companies/nbcuniversal/jobs/senior-financial-analyst-888766",
-    "posted_at": null,
-    "locations": [
-      "United States"
-    ],
-    "primary_location": "United States",
-    "remote": true,
-    "salary_status": "Disclosed",
-    "salary_min": 80000,
-    "salary_max": 90000,
-    "salary_currency": null,
-    "salary_period": null,
-    "sap_focus": "SAP mentioned",
-    "role_family": "Data / Analytics",
-    "seniority": "Senior",
-    "modules": [
-      "Unspecified SAP"
-    ],
-    "skills": [],
-    "description_excerpt": "Company Description NBCUniversal is one of the world’s leading media and entertainment companies. We create world-class content, which we distribute across our portfolio of film, television, and streaming, and bring to life through our global theme park destinations, consumer products, and experiences. We own and operate leading entertainment and news brands, including NBC, NBC News, NBC Sports, Telemundo, NBC Local ",
-    "match_terms": [
-      "SAP"
-    ]
-  },
-  {
-    "id": "7fd328b6ea53c1bc",
-    "source": "remotefirst",
-    "title": "Senior Financial Analyst, Production & Operations",
-    "company": "NBCUniversal",
-    "url": "https://remotefirstjobs.com/companies/nbcuniversal/jobs/senior-financial-analyst-production-operations-888776",
-    "posted_at": null,
-    "locations": [
-      "United States"
-    ],
-    "primary_location": "United States",
-    "remote": true,
-    "salary_status": "Disclosed",
-    "salary_min": 80000,
-    "salary_max": 95000,
-    "salary_currency": null,
-    "salary_period": null,
-    "sap_focus": "SAP mentioned",
-    "role_family": "Functional Consulting",
-    "seniority": "Senior",
-    "modules": [
-      "Unspecified SAP"
-    ],
-    "skills": [],
-    "description_excerpt": "Company Description NBCUniversal is one of the world’s leading media and entertainment companies. We create world-class content, which we distribute across our portfolio of film, television, and streaming, and bring to life through our global theme park destinations, consumer products, and experiences. We own and operate leading entertainment and news brands, including NBC, NBC News, NBC Sports, Telemundo, NBC Local ",
-    "match_terms": [
-      "SAP"
-    ]
-  },
-  {
     "id": "42008d14e877f35c",
     "source": "remotefirst",
     "title": "Sr. Analyst, Finance- FP&A",
@@ -8927,6 +9002,37 @@
       "BTP",
       "HANA",
       "SAP Basis"
+    ]
+  },
+  {
+    "id": "82e2ade45ab522bd",
+    "source": "remotefirst",
+    "title": "Principal Consultant - Organizational Change Management Lead",
+    "company": "Nagarro",
+    "url": "https://remotefirstjobs.com/companies/nagarro/jobs/principal-consultant-organizational-change-management-lead-910858",
+    "posted_at": null,
+    "locations": [
+      "United States"
+    ],
+    "primary_location": "United States",
+    "remote": true,
+    "salary_status": "Not disclosed",
+    "salary_min": null,
+    "salary_max": null,
+    "salary_currency": null,
+    "salary_period": null,
+    "sap_focus": "SAP mentioned",
+    "role_family": "Functional Consulting",
+    "seniority": "Lead / Manager",
+    "modules": [
+      "Unspecified SAP"
+    ],
+    "skills": [
+      "Agile / Scrum"
+    ],
+    "description_excerpt": "Company Description We are a Digital Product Engineering company that is scaling in a big way! We build products, services, and experiences that inspire, excite, and delight. We work on a scale across all devices and digital mediums, and our people exist everywhere in the world (18000 plus experts across 40 countries, to be exact). Our work culture is dynamic and non-hierarchical. We are looking for great new colleag",
+    "match_terms": [
+      "SAP"
     ]
   },
   {
@@ -10640,11 +10746,87 @@
     ]
   },
   {
-    "id": "4b6423d0b141ddfb",
+    "id": "1c616138152689f4",
+    "source": "remotefirst",
+    "title": "Lead SAP Consultant",
+    "company": "Netcompany",
+    "url": "https://remotefirstjobs.com/companies/netcompany/jobs/lead-sap-consultant-910966",
+    "posted_at": null,
+    "locations": [
+      "Greece"
+    ],
+    "primary_location": "Greece",
+    "remote": true,
+    "salary_status": "Not disclosed",
+    "salary_min": null,
+    "salary_max": null,
+    "salary_currency": null,
+    "salary_period": null,
+    "sap_focus": "Core SAP delivery role",
+    "role_family": "Technical / Development",
+    "seniority": "Lead / Manager",
+    "modules": [
+      "S/4HANA",
+      "BTP / Integration"
+    ],
+    "skills": [
+      "S/4HANA",
+      "SAP BTP",
+      "English"
+    ],
+    "description_excerpt": "Company Description Netcompany is one of Europe’s leading technology partners, with more than 9,500 colleagues delivering digital solutions for governments, critical industries and businesses across Europe. We take responsibility for the full journey, from strategy and development to daily operations. As Europe’s leader in sovereign AI, we build technology on Europe’s own terms. In Greece, you will join colleagues ac",
+    "match_terms": [
+      "SAP",
+      "S/4HANA",
+      "BTP"
+    ]
+  },
+  {
+    "id": "991823be45d52a78",
+    "source": "remotefirst",
+    "title": "Principal SAP Consultant",
+    "company": "Netcompany",
+    "url": "https://remotefirstjobs.com/companies/netcompany/jobs/principal-sap-consultant-910982",
+    "posted_at": null,
+    "locations": [
+      "Greece"
+    ],
+    "primary_location": "Greece",
+    "remote": true,
+    "salary_status": "Not disclosed",
+    "salary_min": null,
+    "salary_max": null,
+    "salary_currency": null,
+    "salary_period": null,
+    "sap_focus": "Core SAP delivery role",
+    "role_family": "Technical / Development",
+    "seniority": "Lead / Manager",
+    "modules": [
+      "S/4HANA",
+      "BTP / Integration",
+      "FI / CO / FICO",
+      "EWM / WM / Logistics",
+      "TM / GTS / Supply Chain",
+      "HCM / SuccessFactors"
+    ],
+    "skills": [
+      "S/4HANA",
+      "SAP BTP",
+      "English"
+    ],
+    "description_excerpt": "Company Description Netcompany is one of Europe’s leading technology partners, with more than 9,500 colleagues delivering digital solutions for governments, critical industries and businesses across Europe. We take responsibility for the full journey, from strategy and development to daily operations. As Europe’s leader in sovereign AI, we build technology on Europe’s own terms. In Greece, you will join colleagues ac",
+    "match_terms": [
+      "SAP",
+      "S/4HANA",
+      "BTP"
+    ]
+  },
+  {
+    "id": "162a2f40f21035ea",
     "source": "remotefirst",
     "title": "SAP ABAP Developer (Mid-Senior)",
     "company": "Netcompany",
-    "url": "https://remotefirstjobs.com/companies/netcompany/jobs/sap-abap-developer-midsenior-906047",
+    "url": "https://remotefirstjobs.com/companies/netcompany/jobs/sap-abap-developer-midsenior-910981",
     "posted_at": null,
     "locations": [
       "Greece"
@@ -10875,11 +11057,11 @@
     ]
   },
   {
-    "id": "76db51ad3b286344",
+    "id": "6ed6d5dd140e857b",
     "source": "remotefirst",
     "title": "SAP Consultant (Mid-Senior)",
     "company": "Netcompany",
-    "url": "https://remotefirstjobs.com/companies/netcompany/jobs/sap-consultant-midsenior-906045",
+    "url": "https://remotefirstjobs.com/companies/netcompany/jobs/sap-consultant-midsenior-911009",
     "posted_at": null,
     "locations": [
       "Greece"
@@ -10912,11 +11094,47 @@
     ]
   },
   {
-    "id": "32bc088e10804059",
+    "id": "fa209979ad4290e1",
     "source": "remotefirst",
     "title": "SAP Consultant (Mid-Senior)",
     "company": "Netcompany",
-    "url": "https://remotefirstjobs.com/companies/netcompany/jobs/sap-consultant-midsenior-906035",
+    "url": "https://remotefirstjobs.com/companies/netcompany/jobs/sap-consultant-midsenior-910995",
+    "posted_at": null,
+    "locations": [
+      "Greece"
+    ],
+    "primary_location": "Greece",
+    "remote": true,
+    "salary_status": "Not disclosed",
+    "salary_min": null,
+    "salary_max": null,
+    "salary_currency": null,
+    "salary_period": null,
+    "sap_focus": "Core SAP delivery role",
+    "role_family": "Technical / Development",
+    "seniority": "Senior",
+    "modules": [
+      "S/4HANA",
+      "BTP / Integration"
+    ],
+    "skills": [
+      "S/4HANA",
+      "SAP BTP",
+      "English"
+    ],
+    "description_excerpt": "Company Description Netcompany is one of Europe’s leading technology partners, with more than 9,500 colleagues delivering digital solutions for governments, critical industries and businesses across Europe. We take responsibility for the full journey, from strategy and development to daily operations. As Europe’s leader in sovereign AI, we build technology on Europe’s own terms. In Greece, you will join colleagues ac",
+    "match_terms": [
+      "SAP",
+      "S/4HANA",
+      "BTP"
+    ]
+  },
+  {
+    "id": "e43287e737b9937f",
+    "source": "remotefirst",
+    "title": "SAP Consultant (Mid-Senior)",
+    "company": "Netcompany",
+    "url": "https://remotefirstjobs.com/companies/netcompany/jobs/sap-consultant-midsenior-910970",
     "posted_at": null,
     "locations": [
       "Greece"
@@ -10949,48 +11167,11 @@
     ]
   },
   {
-    "id": "8a44c9fdaaf79934",
-    "source": "remotefirst",
-    "title": "SAP Consultant (Mid-Senior)",
-    "company": "Netcompany",
-    "url": "https://remotefirstjobs.com/companies/netcompany/jobs/sap-consultant-midsenior-906032",
-    "posted_at": null,
-    "locations": [
-      "Greece"
-    ],
-    "primary_location": "Greece",
-    "remote": true,
-    "salary_status": "Not disclosed",
-    "salary_min": null,
-    "salary_max": null,
-    "salary_currency": null,
-    "salary_period": null,
-    "sap_focus": "Core SAP delivery role",
-    "role_family": "Technical / Development",
-    "seniority": "Senior",
-    "modules": [
-      "S/4HANA",
-      "BTP / Integration",
-      "MM / Procurement"
-    ],
-    "skills": [
-      "S/4HANA",
-      "SAP BTP",
-      "English"
-    ],
-    "description_excerpt": "Company Description Netcompany is one of Europe’s leading technology partners, with more than 9,500 colleagues delivering digital solutions for governments, critical industries and businesses across Europe. We take responsibility for the full journey, from strategy and development to daily operations. As Europe’s leader in sovereign AI, we build technology on Europe’s own terms. In Greece, you will join colleagues ac",
-    "match_terms": [
-      "SAP",
-      "S/4HANA",
-      "BTP"
-    ]
-  },
-  {
-    "id": "058e562ac4ec7fd3",
+    "id": "c1f92ee012554651",
     "source": "remotefirst",
     "title": "SAP MM Consultant",
     "company": "Netcompany",
-    "url": "https://remotefirstjobs.com/companies/netcompany/jobs/sap-mm-consultant-906046",
+    "url": "https://remotefirstjobs.com/companies/netcompany/jobs/sap-mm-consultant-911016",
     "posted_at": null,
     "locations": [
       "Greece"
@@ -11066,11 +11247,11 @@
     ]
   },
   {
-    "id": "5151d6cfabed2b1a",
+    "id": "eefaba8747b079d0",
     "source": "remotefirst",
     "title": "SAP SD Consultant",
     "company": "Netcompany",
-    "url": "https://remotefirstjobs.com/companies/netcompany/jobs/sap-sd-consultant-906038",
+    "url": "https://remotefirstjobs.com/companies/netcompany/jobs/sap-sd-consultant-910983",
     "posted_at": null,
     "locations": [
       "Greece"
@@ -11304,38 +11485,6 @@
     ],
     "skills": [],
     "description_excerpt": "Company Description To be the leading producer of glass bottles and jars worldwide you need passion, commitment and innovation baked into the very fabric of a business and its people. For more than 120 years, our glass makers have honed their craft—channeling their creativity into more than 1,800 patents held today. When you join O-I you become part of that story. O-I has more than a century of experience crafting pu",
-    "match_terms": [
-      "SAP"
-    ]
-  },
-  {
-    "id": "f992fea793bc0f46",
-    "source": "remotefirst",
-    "title": "Senior Technical Business Analyst",
-    "company": "OREDATA",
-    "url": "https://remotefirstjobs.com/companies/oredata/jobs/senior-technical-business-analyst-905238",
-    "posted_at": null,
-    "locations": [
-      "Turkey"
-    ],
-    "primary_location": "Turkey",
-    "remote": true,
-    "salary_status": "Not disclosed",
-    "salary_min": null,
-    "salary_max": null,
-    "salary_currency": null,
-    "salary_period": null,
-    "sap_focus": "SAP mentioned",
-    "role_family": "Technical / Development",
-    "seniority": "Lead / Manager",
-    "modules": [
-      "Unspecified SAP"
-    ],
-    "skills": [
-      "Agile / Scrum",
-      "English"
-    ],
-    "description_excerpt": "OREDATA is a Digital Transformation & IT Consulting firm with 10+ years of proven expertise and hundreds of successfully implemented projects across the EMEA region. When you join the OREDATA team, you’ll be working hand-in-hand with experts focused on tackling digital, operational, analytical & data science challenges with the greatest impact. We foster collaboration with proximity, an agile and autonomous approach ",
     "match_terms": [
       "SAP"
     ]
@@ -11983,38 +12132,6 @@
     ]
   },
   {
-    "id": "b92c1a6ab8c16fd1",
-    "source": "remotefirst",
-    "title": "Senior Legal Compliance Counsel",
-    "company": "Parloa",
-    "url": "https://remotefirstjobs.com/companies/parloa/jobs/senior-legal-compliance-counsel-907102",
-    "posted_at": null,
-    "locations": [
-      "Germany"
-    ],
-    "primary_location": "Germany",
-    "remote": true,
-    "salary_status": "Not disclosed",
-    "salary_min": null,
-    "salary_max": null,
-    "salary_currency": null,
-    "salary_period": null,
-    "sap_focus": "SAP module/technical requirement",
-    "role_family": "Basis / Security",
-    "seniority": "Senior",
-    "modules": [
-      "Basis / Security"
-    ],
-    "skills": [
-      "GRC / Security",
-      "German"
-    ],
-    "description_excerpt": "About Parloa Parloa’s mission is to make every customer conversation feel effortless for both customers and the companies serving them. As agentic AI accelerates, Parloans are shaping the foundation of a new era in customer experience, one where customer support is no longer transactions, but meaningful exchanges. It is not just a vision; Parloa has powered over ONE BILLION interactions between global enterprise bran",
-    "match_terms": [
-      "SAP"
-    ]
-  },
-  {
     "id": "3ce3450af66c4ca1",
     "source": "remotefirst",
     "title": "Senior Partnerships Sales Manager (Eastern Europe)",
@@ -12234,35 +12351,6 @@
     ]
   },
   {
-    "id": "65fb7d1d9bfbf184",
-    "source": "remotefirst",
-    "title": "Controller (FP&A, Financial Reporting & Accounting Leadership)",
-    "company": "Pavago",
-    "url": "https://remotefirstjobs.com/companies/pavago/jobs/controller-fpa-financial-reporting-accounting-leadership-888700",
-    "posted_at": null,
-    "locations": [
-      "South Africa"
-    ],
-    "primary_location": "South Africa",
-    "remote": true,
-    "salary_status": "Not disclosed",
-    "salary_min": null,
-    "salary_max": null,
-    "salary_currency": null,
-    "salary_period": null,
-    "sap_focus": "SAP mentioned",
-    "role_family": "Technical / Development",
-    "seniority": "Lead / Manager",
-    "modules": [
-      "Unspecified SAP"
-    ],
-    "skills": [],
-    "description_excerpt": "Controller (FP&A, Financial Reporting & Accounting Leadership) – Remote Position Type: Full-Time, Remote Working Hours: U.S. Business Hours About the Role At Pavago, one of our clients is hiring an experienced and hands-on Controller to lead accounting operations, financial reporting, compliance, and financial close processes for a growing organization. This is a leadership role for someone who combines deep technica",
-    "match_terms": [
-      "SAP"
-    ]
-  },
-  {
     "id": "732c27e4e1b5aa44",
     "source": "remotefirst",
     "title": "Corporate Finance Manager",
@@ -12287,37 +12375,6 @@
     ],
     "skills": [],
     "description_excerpt": "Corporate Finance Manager – Remote Position Type: Full-Time, Remote Working Hours: U.S. Client Business Hours (flexibility for month-end close, forecasting cycles, and board reporting deadlines) About the Role At Pavago, one of our clients is hiring a Corporate Finance Manager to lead financial planning, capital allocation, and strategic finance initiatives. This role focuses on budgeting, forecasting, investment ana",
-    "match_terms": [
-      "SAP"
-    ]
-  },
-  {
-    "id": "74195ccce5231747",
-    "source": "remotefirst",
-    "title": "Corporate Finance Manager",
-    "company": "Pavago",
-    "url": "https://remotefirstjobs.com/companies/pavago/jobs/corporate-finance-manager-888701",
-    "posted_at": null,
-    "locations": [
-      "South Africa"
-    ],
-    "primary_location": "South Africa",
-    "remote": true,
-    "salary_status": "Not disclosed",
-    "salary_min": null,
-    "salary_max": null,
-    "salary_currency": null,
-    "salary_period": null,
-    "sap_focus": "SAP mentioned",
-    "role_family": "Data / Analytics",
-    "seniority": "Lead / Manager",
-    "modules": [
-      "Unspecified SAP"
-    ],
-    "skills": [
-      "English"
-    ],
-    "description_excerpt": "Corporate Finance Manager (FP&A, Strategic Finance & Capital Planning) – Remote Position Type: Full-Time, Remote Working Hours: U.S. Business Hours About the Role At Pavago, one of our clients is hiring a Corporate Finance Manager to lead financial planning, forecasting, capital allocation, and executive financial analysis for a growing organization. This is a strategic finance role—not a transactional accounting pos",
     "match_terms": [
       "SAP"
     ]
@@ -12349,35 +12406,6 @@
       "English"
     ],
     "description_excerpt": "Financial Analyst / Data Analyst – Remote SQL | Financial Modeling | Business Intelligence | FP&A Position Type: Full-Time, Remote Working Hours: U.S. Client Business Hours About the Role At Pavago, one of our clients is hiring a Financial Analyst / Data Analyst to transform financial and operational data into actionable insights that support strategic business decisions. This role sits at the intersection of finance",
-    "match_terms": [
-      "SAP"
-    ]
-  },
-  {
-    "id": "69e148dda3581333",
-    "source": "remotefirst",
-    "title": "Financial & Data Analyst",
-    "company": "Pavago",
-    "url": "https://remotefirstjobs.com/companies/pavago/jobs/financial-data-analyst-888719",
-    "posted_at": null,
-    "locations": [
-      "Pakistan"
-    ],
-    "primary_location": "Pakistan",
-    "remote": true,
-    "salary_status": "Not disclosed",
-    "salary_min": null,
-    "salary_max": null,
-    "salary_currency": null,
-    "salary_period": null,
-    "sap_focus": "SAP mentioned",
-    "role_family": "Data / Analytics",
-    "seniority": "Mid / Unspecified",
-    "modules": [
-      "Unspecified SAP"
-    ],
-    "skills": [],
-    "description_excerpt": "Job Title: Financial Analyst / Data Analyst Position Type: Full-Time, Remote Working Hours: U.S. client business hours (with flexibility for reporting deadlines, month-end cycles, and strategic projects) About the Role Our client is seeking a Financial Analyst / Data Analyst to build financial models, analyze operational and financial performance, and deliver data-driven insights that support strategic decision-makin",
     "match_terms": [
       "SAP"
     ]
@@ -12883,69 +12911,6 @@
       "Agile / Scrum"
     ],
     "description_excerpt": "Business Development Manager – Rittal Automation Systems (Busbar Processing) Rittal LLC is a leading global provider of solutions for industrial enclosures, power distribution, climate control, and IT infrastructure, as well as software and services. The company is a member of the Friedhelm Loh Group, a successful international player with 18 production plants, 80 subsidiaries, and 12,000 employees. Rittal LLC has bu",
-    "match_terms": [
-      "SAP"
-    ]
-  },
-  {
-    "id": "e317c53df2f9f0f4",
-    "source": "remotefirst",
-    "title": "Lead Industry Solutions Manager Insurance (m/f/d)",
-    "company": "SAP Fioneer",
-    "url": "https://remotefirstjobs.com/companies/sap-fioneer/jobs/lead-industry-solutions-manager-insurance-mfd-888796",
-    "posted_at": null,
-    "locations": [
-      "Germany"
-    ],
-    "primary_location": "Germany",
-    "remote": true,
-    "salary_status": "Not disclosed",
-    "salary_min": null,
-    "salary_max": null,
-    "salary_currency": null,
-    "salary_period": null,
-    "sap_focus": "SAP mentioned",
-    "role_family": "Functional Consulting",
-    "seniority": "Lead / Manager",
-    "modules": [
-      "Unspecified SAP"
-    ],
-    "skills": [
-      "English",
-      "German"
-    ],
-    "description_excerpt": "Join SAP Fioneer’s Insurance division and help insurers navigate change through business-focused technology solutions. This role sits at the intersection of industry expertise, solution consulting, go-to-market execution, and customer engagement. About the role As a Lead Go-to-Market Solutions Manager Insurance, you will play a key role in connecting customer challenges with SAP Fioneer’s insurance offerings. You wil",
-    "match_terms": [
-      "SAP"
-    ]
-  },
-  {
-    "id": "920fb648266ba0ce",
-    "source": "remotefirst",
-    "title": "Senior Industry Solutions Manager Insurance Nordics",
-    "company": "SAP Fioneer",
-    "url": "https://remotefirstjobs.com/companies/sap-fioneer/jobs/senior-industry-solutions-manager-insurance-nordics-888800",
-    "posted_at": null,
-    "locations": [
-      "Sweden"
-    ],
-    "primary_location": "Sweden",
-    "remote": true,
-    "salary_status": "Not disclosed",
-    "salary_min": null,
-    "salary_max": null,
-    "salary_currency": null,
-    "salary_period": null,
-    "sap_focus": "SAP mentioned",
-    "role_family": "Support / Operations",
-    "seniority": "Lead / Manager",
-    "modules": [
-      "Unspecified SAP"
-    ],
-    "skills": [
-      "English"
-    ],
-    "description_excerpt": "Join SAP Fioneer’s Insurance division and help insurers navigate change through business-focused technology solutions. This role sits at the intersection of industry expertise, solution consulting, go-to-market execution, and customer engagement. About the role As a Senior Go-to-Market Solutions Manager Insurance Nordics, you will help drive the market success of SAP Fioneer’s insurance solutions across the Nordic re",
     "match_terms": [
       "SAP"
     ]
@@ -14887,96 +14852,6 @@
     ]
   },
   {
-    "id": "52aadab270fdf3c2",
-    "source": "remotefirst",
-    "title": "SAP S/4HANA Senior Technical Lead (Clean Core & SAP BTP)",
-    "company": "Sopra Steria",
-    "url": "https://remotefirstjobs.com/companies/sopra-steria/jobs/sap-s4hana-senior-technical-lead-clean-core-sap-btp-910036",
-    "posted_at": null,
-    "locations": [
-      "India"
-    ],
-    "primary_location": "India",
-    "remote": true,
-    "salary_status": "Not disclosed",
-    "salary_min": null,
-    "salary_max": null,
-    "salary_currency": null,
-    "salary_period": null,
-    "sap_focus": "Core SAP delivery role",
-    "role_family": "Technical / Development",
-    "seniority": "Lead / Manager",
-    "modules": [
-      "S/4HANA",
-      "ABAP / Development",
-      "BTP / Integration",
-      "HANA / Data"
-    ],
-    "skills": [
-      "ABAP",
-      "S/4HANA",
-      "SAP HANA",
-      "SAP BTP",
-      "CPI / Integration Suite",
-      "OData",
-      "CDS Views",
-      "RAP / CAP"
-    ],
-    "description_excerpt": "Company Description About Sopra Steria Sopra Steria, a major Tech player in Europe with 51,000 employees in nearly 30 countries, is recognised for its consulting, digital services and solutions. It helps its clients drive their digital transformation and obtain tangible and sustainable benefits. The Group provides end-to-end solutions to make large companies and organisations more competitive by combining in-depth kn",
-    "match_terms": [
-      "SAP",
-      "S/4HANA",
-      "ABAP",
-      "BTP",
-      "HANA"
-    ]
-  },
-  {
-    "id": "c0b42b69fb88ee17",
-    "source": "remotefirst",
-    "title": "SAP S/4HANA Senior Technical Lead (Clean Core & SAP BTP)",
-    "company": "Sopra Steria",
-    "url": "https://remotefirstjobs.com/companies/sopra-steria/jobs/sap-s4hana-senior-technical-lead-clean-core-sap-btp-909142",
-    "posted_at": null,
-    "locations": [
-      "India"
-    ],
-    "primary_location": "India",
-    "remote": true,
-    "salary_status": "Not disclosed",
-    "salary_min": null,
-    "salary_max": null,
-    "salary_currency": null,
-    "salary_period": null,
-    "sap_focus": "Core SAP delivery role",
-    "role_family": "Technical / Development",
-    "seniority": "Lead / Manager",
-    "modules": [
-      "S/4HANA",
-      "ABAP / Development",
-      "BTP / Integration",
-      "HANA / Data"
-    ],
-    "skills": [
-      "ABAP",
-      "S/4HANA",
-      "SAP HANA",
-      "SAP BTP",
-      "CPI / Integration Suite",
-      "OData",
-      "CDS Views",
-      "RAP / CAP"
-    ],
-    "description_excerpt": "Company Description About Sopra Steria Sopra Steria, a major Tech player in Europe with 51,000 employees in nearly 30 countries, is recognised for its consulting, digital services and solutions. It helps its clients drive their digital transformation and obtain tangible and sustainable benefits. The Group provides end-to-end solutions to make large companies and organisations more competitive by combining in-depth kn",
-    "match_terms": [
-      "SAP",
-      "S/4HANA",
-      "ABAP",
-      "BTP",
-      "HANA"
-    ]
-  },
-  {
     "id": "bc45c8f1206d1d32",
     "source": "remotefirst",
     "title": "SAP SD/MM Sr. Functional Analyst",
@@ -16276,6 +16151,45 @@
     ]
   },
   {
+    "id": "b8919692b2b2a831",
+    "source": "remotefirst",
+    "title": "Architecte Solutions SAP H/F",
+    "company": "Talan",
+    "url": "https://remotefirstjobs.com/companies/talan/jobs/architecte-solutions-sap-hf-910870",
+    "posted_at": null,
+    "locations": [
+      "France"
+    ],
+    "primary_location": "France",
+    "remote": true,
+    "salary_status": "Not disclosed",
+    "salary_min": null,
+    "salary_max": null,
+    "salary_currency": null,
+    "salary_period": null,
+    "sap_focus": "SAP-titled role",
+    "role_family": "Technical / Development",
+    "seniority": "Mid / Unspecified",
+    "modules": [
+      "S/4HANA",
+      "BTP / Integration",
+      "FI / CO / FICO",
+      "TM / GTS / Supply Chain",
+      "CRM / CX / Commerce"
+    ],
+    "skills": [
+      "S/4HANA",
+      "SAP BTP"
+    ],
+    "description_excerpt": "Company Description Talan est un groupe international de conseil et d’expertise technologique en forte croissance, présent sur plusieurs continents. Nous accompagnons les entreprises dans leurs transformations stratégiques et digitales en combinant expertise métier, intégration de solutions et innovation technologique. Nous travaillons avec les plus grands éditeurs du marché : SAP, Oracle, Microsoft, Salesforce, Serv",
+    "match_terms": [
+      "SAP",
+      "S/4HANA",
+      "BTP",
+      "Hybris / Commerce Cloud"
+    ]
+  },
+  {
     "id": "4009b72cff8db5b8",
     "source": "remotefirst",
     "title": "Cloud & DevOps Engineer",
@@ -16305,6 +16219,81 @@
     "description_excerpt": "Company Description Company Description Talan – Positive Innovation Talan is an international consulting group specializing in innovation and business transformation through technology. With over 7,200 consultants in 21 countries and a turnover of €850M, we are committed to delivering impactful, future-ready solutions. Talan at a Glance Headquartered in Paris and operating globally, Talan combines technology, innovat",
     "match_terms": [
       "SAP"
+    ]
+  },
+  {
+    "id": "81215b7e1aeccad8",
+    "source": "remotefirst",
+    "title": "Consultant SAP Logistique H/F",
+    "company": "Talan",
+    "url": "https://remotefirstjobs.com/companies/talan/jobs/consultant-sap-logistique-hf-910859",
+    "posted_at": null,
+    "locations": [
+      "France"
+    ],
+    "primary_location": "France",
+    "remote": true,
+    "salary_status": "Not disclosed",
+    "salary_min": null,
+    "salary_max": null,
+    "salary_currency": null,
+    "salary_period": null,
+    "sap_focus": "Core SAP delivery role",
+    "role_family": "Data / Analytics",
+    "seniority": "Mid / Unspecified",
+    "modules": [
+      "S/4HANA",
+      "HANA / Data"
+    ],
+    "skills": [
+      "S/4HANA",
+      "SAP HANA"
+    ],
+    "description_excerpt": "Description de l’entreprise Talan est un groupe international de conseil et d’expertise technologique en forte croissance, présent sur plusieurs continents. Nous accompagnons les entreprises dans leurs transformations stratégiques et digitales en combinant expertise métier, intégration de solutions et innovation technologique. Nous travaillons avec les plus grands éditeurs du marché : SAP, Oracle, Microsoft, Salesfor",
+    "match_terms": [
+      "SAP",
+      "S/4HANA",
+      "HANA"
+    ]
+  },
+  {
+    "id": "437efb264f09ed2e",
+    "source": "remotefirst",
+    "title": "Consultant Senior SAP FICO H/F",
+    "company": "Talan",
+    "url": "https://remotefirstjobs.com/companies/talan/jobs/consultant-senior-sap-fico-hf-910876",
+    "posted_at": null,
+    "locations": [
+      "France"
+    ],
+    "primary_location": "France",
+    "remote": true,
+    "salary_status": "Not disclosed",
+    "salary_min": null,
+    "salary_max": null,
+    "salary_currency": null,
+    "salary_period": null,
+    "sap_focus": "Core SAP delivery role",
+    "role_family": "Technical / Development",
+    "seniority": "Senior",
+    "modules": [
+      "S/4HANA",
+      "Fiori / UI5",
+      "HANA / Data",
+      "FI / CO / FICO"
+    ],
+    "skills": [
+      "S/4HANA",
+      "SAP HANA",
+      "SAP Fiori",
+      "FICO"
+    ],
+    "description_excerpt": "Description de l’entreprise Talan est un groupe international de conseil et d’expertise technologique en forte croissance, présent sur plusieurs continents. Nous accompagnons les entreprises dans leurs transformations stratégiques et digitales en combinant expertise métier, intégration de solutions et innovation technologique. Nous travaillons avec les plus grands éditeurs du marché : SAP, Oracle, Microsoft, Salesfor",
+    "match_terms": [
+      "SAP",
+      "S/4HANA",
+      "Fiori",
+      "HANA"
     ]
   },
   {
@@ -18501,11 +18490,11 @@
     ]
   },
   {
-    "id": "b36f5afb76f18dc0",
+    "id": "f999594266156ac5",
     "source": "remotefirst",
-    "title": "Senior Forward Deployed Engineer SAP SD - Sales & Distribution (m/f/d)",
+    "title": "Senior SAP SD Consultant - FDE (m/f/d)",
     "company": "Zoi",
-    "url": "https://remotefirstjobs.com/companies/zoi/jobs/senior-forward-deployed-engineer-sap-sd-sales-distribution-mfd-899776",
+    "url": "https://remotefirstjobs.com/companies/zoi/jobs/senior-sap-sd-consultant-fde-mfd-910785",
     "posted_at": null,
     "locations": [
       "Worldwide / Not specified"
