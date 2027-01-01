@@ -90,37 +90,6 @@
     ]
   },
   {
-    "id": "1992e621797736a3",
-    "source": "jobicy",
-    "title": "IMMEDIATE HIRE-Ivalua Consultant",
-    "company": "Distro",
-    "url": "https://jobicy.com/jobs/171634-immediate-hire-ivalua-consultant",
-    "posted_at": "2026-12-25T20:25:15+00:00",
-    "locations": [
-      "Brazil"
-    ],
-    "primary_location": "Brazil",
-    "remote": true,
-    "salary_status": "Disclosed",
-    "salary_min": 80000,
-    "salary_max": 120000,
-    "salary_currency": "USD",
-    "salary_period": "annual",
-    "sap_focus": "SAP mentioned",
-    "role_family": "Technical / Development",
-    "seniority": "Lead / Manager",
-    "modules": [
-      "Unspecified SAP"
-    ],
-    "skills": [
-      "English"
-    ],
-    "description_excerpt": "• Position Summary: The Ivalua Consultant will be responsible for implementing, configuring, integrating, and optimizing Ivalua solutions for enterprise clients. • This is a highly client-facing role requiring a blend of technical expertise and consulting capabilities. • The successful candidate will lead workshops, design sessions, configuration efforts, integrations, testing, deployments, and post-go-live support w",
-    "match_terms": [
-      "SAP"
-    ]
-  },
-  {
     "id": "a6056862b99f0773",
     "source": "jobicy",
     "title": "ERP Product Manager",
@@ -280,35 +249,6 @@
     ]
   },
   {
-    "id": "80c4423bfecf8f61",
-    "source": "jobicy",
-    "title": "Deployment Lead - ERP Solutions",
-    "company": "Rillet",
-    "url": "https://jobicy.com/jobs/171685-deployment-lead-erp-solutions-2",
-    "posted_at": "2026-12-26T00:21:32+00:00",
-    "locations": [
-      "United States"
-    ],
-    "primary_location": "United States",
-    "remote": true,
-    "salary_status": "Disclosed",
-    "salary_min": 110000,
-    "salary_max": 150000,
-    "salary_currency": "USD",
-    "salary_period": "annual",
-    "sap_focus": "SAP mentioned",
-    "role_family": "Technical / Development",
-    "seniority": "Lead / Manager",
-    "modules": [
-      "Unspecified SAP"
-    ],
-    "skills": [],
-    "description_excerpt": "What We Do Rillet serves accounting and finance teams, the financial brains of their companies. Our job is to help them run the numbers with impossible speed, accuracy, and insight. Rillet is the Agentic ERP built for modern finance teams. We help companies automate the most critical parts of finance, from closing the books and recognizing revenue to consolidating entities and reporting to investors. More than 700 co",
-    "match_terms": [
-      "SAP"
-    ]
-  },
-  {
     "id": "2d67dafa49202998",
     "source": "jobicy",
     "title": "Integrations Architect, Enterprise Applications",
@@ -340,25 +280,25 @@
     ]
   },
   {
-    "id": "5e4153577e04a90b",
+    "id": "2ce3e37cd83e59ee",
     "source": "jobicy",
-    "title": "Project Manager II",
+    "title": "Regional Vice President of Sales - Commercial West",
     "company": "Tines",
-    "url": "https://jobicy.com/jobs/171548-project-manager-ii-2",
-    "posted_at": "2026-12-25T15:21:34+00:00",
+    "url": "https://jobicy.com/jobs/173815-regional-vice-president-of-sales-commercial-west",
+    "posted_at": "2026-12-31T11:07:19+00:00",
     "locations": [
-      "Ireland"
+      "United States"
     ],
-    "primary_location": "Ireland",
+    "primary_location": "United States",
     "remote": true,
-    "salary_status": "Not disclosed",
-    "salary_min": null,
-    "salary_max": null,
-    "salary_currency": null,
-    "salary_period": null,
+    "salary_status": "Disclosed",
+    "salary_min": 340000,
+    "salary_max": 350000,
+    "salary_currency": "USD",
+    "salary_period": "annual",
     "sap_focus": "SAP mentioned",
-    "role_family": "Project / Program",
-    "seniority": "Lead / Manager",
+    "role_family": "Support / Operations",
+    "seniority": "Mid / Unspecified",
     "modules": [
       "Unspecified SAP"
     ],
@@ -417,6 +357,35 @@
     "sap_focus": "SAP mentioned",
     "role_family": "Support / Operations",
     "seniority": "Lead / Manager",
+    "modules": [
+      "Unspecified SAP"
+    ],
+    "skills": [],
+    "description_excerpt": "Tines is the complete environment for enterprise AI, trusted by organizations like Reddit, SAP, Mars, Fin, and Headspace. Tines gives all teams a safe, scalable way to turn their expertise into software, whatever their technical background. Since its founding in 2018, Tines has enabled over 600 enterprise customers to run their most important work, where reliability and security aren't optional. From IT and business ",
+    "match_terms": [
+      "SAP"
+    ]
+  },
+  {
+    "id": "51d3c77f135ebd43",
+    "source": "jobicy",
+    "title": "Strategic Account Executive - Chicago",
+    "company": "Tines",
+    "url": "https://jobicy.com/jobs/173818-strategic-account-executive-chicago",
+    "posted_at": "2026-12-31T11:07:44+00:00",
+    "locations": [
+      "United States"
+    ],
+    "primary_location": "United States",
+    "remote": true,
+    "salary_status": "Disclosed",
+    "salary_min": 340000,
+    "salary_max": 340000,
+    "salary_currency": "USD",
+    "salary_period": "annual",
+    "sap_focus": "SAP mentioned",
+    "role_family": "Support / Operations",
+    "seniority": "Mid / Unspecified",
     "modules": [
       "Unspecified SAP"
     ],
@@ -555,38 +524,6 @@
     ]
   },
   {
-    "id": "3b3c8e5226a0bd74",
-    "source": "jobicy",
-    "title": "Product Manager, Procure-to-Pay",
-    "company": "Zone & Co",
-    "url": "https://jobicy.com/jobs/171328-product-manager-procure-to-pay-2",
-    "posted_at": "2026-12-25T00:13:07+00:00",
-    "locations": [
-      "Spain"
-    ],
-    "primary_location": "Spain",
-    "remote": true,
-    "salary_status": "Not disclosed",
-    "salary_min": null,
-    "salary_max": null,
-    "salary_currency": null,
-    "salary_period": null,
-    "sap_focus": "SAP module/technical requirement",
-    "role_family": "Technical / Development",
-    "seniority": "Lead / Manager",
-    "modules": [
-      "MM / Procurement"
-    ],
-    "skills": [
-      "Ariba",
-      "Agile / Scrum"
-    ],
-    "description_excerpt": "Zone & Company Software Consulting LLC (“Zone”) is the ERP-native AI platform for financial operations, purpose-built for organizations running on Oracle NetSuite. We are redefining how finance teams operate by delivering an AI-powered system that automates, connects, and scales financial workflows directly within the ERP. As the AI operating system for finance teams in NetSuite, Zone enables more than 4,500 customer",
-    "match_terms": [
-      "Ariba"
-    ]
-  },
-  {
     "id": "01a431d3bc59bffe",
     "source": "jobicy",
     "title": "Product Manager, ZoneProcure",
@@ -647,35 +584,6 @@
     "match_terms": [
       "SAP",
       "Ariba"
-    ]
-  },
-  {
-    "id": "07b88f18495ff9b6",
-    "source": "jobicy",
-    "title": "FP&A Manager - Subscriptions",
-    "company": "iFIT",
-    "url": "https://jobicy.com/jobs/171679-fp-a-manager-subscriptions",
-    "posted_at": "2026-12-26T00:20:55+00:00",
-    "locations": [
-      "United States"
-    ],
-    "primary_location": "United States",
-    "remote": true,
-    "salary_status": "Disclosed",
-    "salary_min": 130000,
-    "salary_max": 140000,
-    "salary_currency": "USD",
-    "salary_period": "annual",
-    "sap_focus": "SAP mentioned",
-    "role_family": "Data / Analytics",
-    "seniority": "Lead / Manager",
-    "modules": [
-      "Unspecified SAP"
-    ],
-    "skills": [],
-    "description_excerpt": "iFIT ’s vision is to create the world's most holistic health and fitness platform, integrating all elements of health - physical fitness, mental health, nutrition and active recovery - into a seamless interactive experience. We develop proprietary software that learns and adjusts to the habits of each person as it delivers immersive content that guides them on their own individual fitness journey. We are currently se",
-    "match_terms": [
-      "SAP"
     ]
   },
   {
@@ -983,11 +891,11 @@
     ]
   },
   {
-    "id": "a5e7077469b0c954",
+    "id": "2203898bc1216dc7",
     "source": "remotefirst",
     "title": "Customer Service Representative II",
     "company": "AbbVie",
-    "url": "https://remotefirstjobs.com/companies/abbvie/jobs/customer-service-representative-ii-910898",
+    "url": "https://remotefirstjobs.com/companies/abbvie/jobs/customer-service-representative-ii-911421",
     "posted_at": null,
     "locations": [
       "United States"
@@ -1105,6 +1013,38 @@
       "SAP",
       "S/4HANA",
       "BTP"
+    ]
+  },
+  {
+    "id": "c1ed4f141ac63460",
+    "source": "remotefirst",
+    "title": "SAP HCM/Payroll Custom Development Functional Design & Testing Consultant",
+    "company": "Accenture Federal Services",
+    "url": "https://remotefirstjobs.com/companies/accenture-federal-services/jobs/sap-hcmpayroll-custom-development-functional-design-testing-consultant-911278",
+    "posted_at": null,
+    "locations": [
+      "United States"
+    ],
+    "primary_location": "United States",
+    "remote": true,
+    "salary_status": "Disclosed",
+    "salary_min": 91700,
+    "salary_max": 178700,
+    "salary_currency": null,
+    "salary_period": null,
+    "sap_focus": "Core SAP delivery role",
+    "role_family": "Basis / Security",
+    "seniority": "Mid / Unspecified",
+    "modules": [
+      "Basis / Security",
+      "HCM / SuccessFactors"
+    ],
+    "skills": [
+      "GRC / Security"
+    ],
+    "description_excerpt": "At Accenture Federal Services, nothing matters more than helping the US federal government make the nation stronger and safer and life better for people. Our 13,000+ people are united in a shared purpose to pursue the limitless potential of technology and ingenuity for clients across defense, national security, public safety, civilian, and military health organizations. Join Accenture Federal Services, a technology c",
+    "match_terms": [
+      "SAP"
     ]
   },
   {
@@ -1328,6 +1268,35 @@
     ]
   },
   {
+    "id": "6a02cf540809c78a",
+    "source": "remotefirst",
+    "title": "FP&A Transformation Lead (Fixed Term Contract)",
+    "company": "Anglo American",
+    "url": "https://remotefirstjobs.com/companies/anglo-american/jobs/fpa-transformation-lead-fixed-term-contract-911404",
+    "posted_at": null,
+    "locations": [
+      "United Kingdom"
+    ],
+    "primary_location": "United Kingdom",
+    "remote": true,
+    "salary_status": "Not disclosed",
+    "salary_min": null,
+    "salary_max": null,
+    "salary_currency": null,
+    "salary_period": null,
+    "sap_focus": "SAP mentioned",
+    "role_family": "Technical / Development",
+    "seniority": "Lead / Manager",
+    "modules": [
+      "Unspecified SAP"
+    ],
+    "skills": [],
+    "description_excerpt": "Company Description Lighting the way. You enjoy finding answers and helping diverse teams to plan and meet their goals. Good with numbers, you communicate easily at many levels, explaining complex ideas in simple ways. Come and be part of our team. We’re shaping the future of a global business with an innovative mindset and a fascinating product. We’re the world’s leading diamond company – a unique luxury business th",
+    "match_terms": [
+      "SAP"
+    ]
+  },
+  {
     "id": "60ed081688361afe",
     "source": "remotefirst",
     "title": "Finance Systems Senior Analyst",
@@ -1446,37 +1415,6 @@
     ],
     "skills": [],
     "description_excerpt": "Work with a Top 20 CPA and advisory firm that Accounts for Anything. Aprio has 40 U.S. office locations, as well as international office locations and more than 3,200 team members that speak 60+ languages across the globe. By bringing together proven expertise, deep understanding, and strategic foresight for fast-growing industries, Aprio ensures clients are prepared for wherever life or business may take them. Disco",
-    "match_terms": [
-      "SAP"
-    ]
-  },
-  {
-    "id": "b322870c45afc176",
-    "source": "remotefirst",
-    "title": "Product Manager – Finance",
-    "company": "Arc'teryx Equipment",
-    "url": "https://remotefirstjobs.com/companies/arcteryx-equipment/jobs/product-manager-finance-889709",
-    "posted_at": null,
-    "locations": [
-      "Canada"
-    ],
-    "primary_location": "Canada",
-    "remote": true,
-    "salary_status": "Disclosed",
-    "salary_min": 75194,
-    "salary_max": 98866,
-    "salary_currency": null,
-    "salary_period": null,
-    "sap_focus": "SAP module/technical requirement",
-    "role_family": "Technical / Development",
-    "seniority": "Lead / Manager",
-    "modules": [
-      "FI / CO / FICO"
-    ],
-    "skills": [
-      "Agile / Scrum"
-    ],
-    "description_excerpt": "Department: Technology Reports to: Senior Product Manager, Finance Application Location: North Vancouver, British Columbia (Hybrid) Your Opportunity at Arc’teryx: As the Product Manager - Finance, you will own the strategy, roadmap, delivery, health, and continuous evolution of finance technology products and services. You will partner closely with Finance leaders, process owners, Technology teams, and external partn",
     "match_terms": [
       "SAP"
     ]
@@ -1777,6 +1715,35 @@
     ],
     "skills": [],
     "description_excerpt": "Company Description #WeRackTheWorld The warehouse of the future contains high-density, high-precision racking with automated pallet shuttles (like our atlas 1D) instead of wide aisles that forklifts need to pass through. Our customers benefit from much better utilization of their warehouses (up to 70% more pallet storage than traditional rack!), maximized vertical space, improved accuracy in pallet selection, and min",
+    "match_terms": [
+      "SAP"
+    ]
+  },
+  {
+    "id": "9d5ad023f650cb25",
+    "source": "remotefirst",
+    "title": "Director, Systems & Solutions, Logistic Systems (Material Handling)",
+    "company": "BEUMER Group",
+    "url": "https://remotefirstjobs.com/companies/beumer-group/jobs/director-systems-solutions-logistic-systems-material-handling-911321",
+    "posted_at": null,
+    "locations": [
+      "United States"
+    ],
+    "primary_location": "United States",
+    "remote": true,
+    "salary_status": "Disclosed",
+    "salary_min": 180000,
+    "salary_max": 190000,
+    "salary_currency": null,
+    "salary_period": null,
+    "sap_focus": "SAP mentioned",
+    "role_family": "Data / Analytics",
+    "seniority": "Lead / Manager",
+    "modules": [
+      "Unspecified SAP"
+    ],
+    "skills": [],
+    "description_excerpt": "Company Description BEUMER Group is an international manufacturing leader in intralogistics in the fields of conveying, loading, palletising, packaging, sortation and distribution technology. BEUMER Group offers the right solution for almost every logistic challenge. We are a family owned, intralogistics leader, where tradition and innovation go hand in hand. We are proud of what our employees create each day. Integr",
     "match_terms": [
       "SAP"
     ]
@@ -2889,37 +2856,6 @@
     "match_terms": [
       "SAP",
       "BTP"
-    ]
-  },
-  {
-    "id": "97c093c9d8044e20",
-    "source": "remotefirst",
-    "title": "Senior Director, Head of Quality & Responsible Person for Encaleret, International",
-    "company": "BridgeBio",
-    "url": "https://remotefirstjobs.com/companies/bridgebio/jobs/senior-director-head-of-quality-responsible-person-for-encaleret-international-889363",
-    "posted_at": null,
-    "locations": [
-      "Netherlands"
-    ],
-    "primary_location": "Netherlands",
-    "remote": true,
-    "salary_status": "Not disclosed",
-    "salary_min": null,
-    "salary_max": null,
-    "salary_currency": null,
-    "salary_period": null,
-    "sap_focus": "SAP mentioned",
-    "role_family": "Data / Analytics",
-    "seniority": "Lead / Manager",
-    "modules": [
-      "Unspecified SAP"
-    ],
-    "skills": [
-      "English"
-    ],
-    "description_excerpt": "Mavericks Wanted When was the last time you achieved the impossible? If that thought feels overwhelming, you might want to pause here, but if it sparks excitement…read on In 2015, we pioneered a “moneyball for biotech” approach, pooling projects and promising early-stage research from academia together under one financial umbrella to reduce risk and unleash innovation. This model allows science and small teams of exp",
-    "match_terms": [
-      "SAP"
     ]
   },
   {
@@ -4269,35 +4205,6 @@
       "English"
     ],
     "description_excerpt": "Key responsibilities • Own incidents and service requests end to end, onsite and remotely, via ServiceNow, meeting priorities and SLAs. • Support hardware and end-user computing, Windows 11, Microsoft 365, Intune/Autopilot device management, mobile devices, and first-line identity and access (Active Directory, Entra ID, MFA). • Support joiners, movers and leavers, IT asset management and secure disposal. • Liaise wit",
-    "match_terms": [
-      "SAP"
-    ]
-  },
-  {
-    "id": "23325809bb0f9c9b",
-    "source": "remotefirst",
-    "title": "O2C Specialist Credit Control AR",
-    "company": "Customs Support",
-    "url": "https://remotefirstjobs.com/companies/customs-support/jobs/o2c-specialist-credit-control-ar-894960",
-    "posted_at": null,
-    "locations": [
-      "Worldwide / Not specified"
-    ],
-    "primary_location": "Worldwide / Not specified",
-    "remote": true,
-    "salary_status": "Not disclosed",
-    "salary_min": null,
-    "salary_max": null,
-    "salary_currency": null,
-    "salary_period": null,
-    "sap_focus": "SAP mentioned",
-    "role_family": "Support / Operations",
-    "seniority": "Mid / Unspecified",
-    "modules": [
-      "Unspecified SAP"
-    ],
-    "skills": [],
-    "description_excerpt": "Description Customs Support Netherlands is a growing company operating within an international group structure. We are seeking an experienced credit management employee to support our finance team with executing and optimizing credit management processes. Key Responsibilities: · Primary focus is the collection of receivables from our customers by actively contacting customers by phone, email and via our credit manage",
     "match_terms": [
       "SAP"
     ]
@@ -5821,35 +5728,6 @@
     "match_terms": [
       "SAP",
       "Ariba"
-    ]
-  },
-  {
-    "id": "26ab6e688ef1fd2c",
-    "source": "remotefirst",
-    "title": "Director; Sales, Inventory & Operations Planning (SIOP) (Remote)",
-    "company": "Fictiv",
-    "url": "https://remotefirstjobs.com/companies/fictiv/jobs/director-sales-inventory-operations-planning-siop-remote-889584",
-    "posted_at": null,
-    "locations": [
-      "United States"
-    ],
-    "primary_location": "United States",
-    "remote": true,
-    "salary_status": "Disclosed",
-    "salary_min": 194360,
-    "salary_max": 245220,
-    "salary_currency": null,
-    "salary_period": null,
-    "sap_focus": "SAP module/technical requirement",
-    "role_family": "Data / Analytics",
-    "seniority": "Lead / Manager",
-    "modules": [
-      "TM / GTS / Supply Chain"
-    ],
-    "skills": [],
-    "description_excerpt": "About MISUMI Americas MISUMI Americas, a division of MISUMI Group, is a leading provider of standard, configurable, and custom manufacturing solutions. By integrating a vast catalog of components with a world-class digital manufacturing platform, MISUMI Americas empowers engineers and procurement teams to accelerate innovation across the entire product lifecycle. With operations in the San Francisco Bay Area and Chic",
-    "match_terms": [
-      "SAP"
     ]
   },
   {
@@ -7418,6 +7296,40 @@
     ]
   },
   {
+    "id": "daea034919d0ac55",
+    "source": "remotefirst",
+    "title": "Vendor Integrations Manager",
+    "company": "Kojo",
+    "url": "https://remotefirstjobs.com/companies/kojo/jobs/vendor-integrations-manager-912143",
+    "posted_at": null,
+    "locations": [
+      "United States",
+      "Canada"
+    ],
+    "primary_location": "United States",
+    "remote": true,
+    "salary_status": "Not disclosed",
+    "salary_min": null,
+    "salary_max": null,
+    "salary_currency": null,
+    "salary_period": null,
+    "sap_focus": "SAP module/technical requirement",
+    "role_family": "Technical / Development",
+    "seniority": "Lead / Manager",
+    "modules": [
+      "MM / Procurement",
+      "EWM / WM / Logistics"
+    ],
+    "skills": [
+      "Ariba"
+    ],
+    "description_excerpt": "About Kojo It’s time to build. Whether it’s creating more housing, upgrading our infrastructure, or adapting to climate change, one thing is clear: the construction industry is at the center of solving our biggest problems. We’re making buildings cheaper and easier to build by transforming the way commercial construction companies buy their materials. Join us. Founded in 2018, Kojo is now one of the fastest-growing c",
+    "match_terms": [
+      "SAP",
+      "Ariba"
+    ]
+  },
+  {
     "id": "8dc35c039cbd7146",
     "source": "remotefirst",
     "title": "FP&A Analyst",
@@ -7508,6 +7420,95 @@
     ]
   },
   {
+    "id": "d57389183b46c6b7",
+    "source": "remotefirst",
+    "title": "Procurement & Operations Lead",
+    "company": "Lambda",
+    "url": "https://remotefirstjobs.com/companies/lambda/jobs/procurement-operations-lead-912222",
+    "posted_at": null,
+    "locations": [
+      "United States"
+    ],
+    "primary_location": "United States",
+    "remote": true,
+    "salary_status": "Not disclosed",
+    "salary_min": null,
+    "salary_max": null,
+    "salary_currency": null,
+    "salary_period": null,
+    "sap_focus": "SAP mentioned",
+    "role_family": "Data / Analytics",
+    "seniority": "Lead / Manager",
+    "modules": [
+      "Unspecified SAP"
+    ],
+    "skills": [],
+    "description_excerpt": "Lambda, The Superintelligence Cloud, is a leader in AI cloud infrastructure serving tens of thousands of customers. Our customers range from AI researchers to enterprises and hyperscalers. Lambda’s mission is to make compute as ubiquitous as electricity and give everyone the power of superintelligence. One person, one GPU. If you’d like to build the world’s best AI cloud, join us. *Note: This position requires presen",
+    "match_terms": [
+      "SAP"
+    ]
+  },
+  {
+    "id": "5fc801ef729a94ee",
+    "source": "remotefirst",
+    "title": "Senior Accountant - Fixed Assets",
+    "company": "Lambda",
+    "url": "https://remotefirstjobs.com/companies/lambda/jobs/senior-accountant-fixed-assets-912241",
+    "posted_at": null,
+    "locations": [
+      "Worldwide / Not specified"
+    ],
+    "primary_location": "Worldwide / Not specified",
+    "remote": true,
+    "salary_status": "Not disclosed",
+    "salary_min": null,
+    "salary_max": null,
+    "salary_currency": null,
+    "salary_period": null,
+    "sap_focus": "SAP mentioned",
+    "role_family": "Data / Analytics",
+    "seniority": "Senior",
+    "modules": [
+      "Unspecified SAP"
+    ],
+    "skills": [],
+    "description_excerpt": "Lambda, The Superintelligence Cloud, is a leader in AI cloud infrastructure serving tens of thousands of customers. Our customers range from AI researchers to enterprises and hyperscalers. Lambda’s mission is to make compute as ubiquitous as electricity and give everyone the power of superintelligence. One person, one GPU. If you’d like to build the world’s best AI cloud, join us. *Note: This position requires presen",
+    "match_terms": [
+      "SAP"
+    ]
+  },
+  {
+    "id": "b07d9f6f7ef39c18",
+    "source": "remotefirst",
+    "title": "Senior Cost Analyst",
+    "company": "Lambda",
+    "url": "https://remotefirstjobs.com/companies/lambda/jobs/senior-cost-analyst-912232",
+    "posted_at": null,
+    "locations": [
+      "United States"
+    ],
+    "primary_location": "United States",
+    "remote": true,
+    "salary_status": "Not disclosed",
+    "salary_min": null,
+    "salary_max": null,
+    "salary_currency": null,
+    "salary_period": null,
+    "sap_focus": "SAP module/technical requirement",
+    "role_family": "Technical / Development",
+    "seniority": "Lead / Manager",
+    "modules": [
+      "BTP / Integration"
+    ],
+    "skills": [
+      "CPI / Integration Suite"
+    ],
+    "description_excerpt": "Lambda, The Superintelligence Cloud, is a leader in AI cloud infrastructure serving tens of thousands of customers. Our customers range from AI researchers to enterprises and hyperscalers. Lambda’s mission is to make compute as ubiquitous as electricity and give everyone the power of superintelligence. One person, one GPU. If you’d like to build the world’s best AI cloud, join us. The Cost Analyst tracks, analyzes, a",
+    "match_terms": [
+      "SAP"
+    ]
+  },
+  {
     "id": "0cc45b901389ccfb",
     "source": "remotefirst",
     "title": "Senior Integration Engineer",
@@ -7542,35 +7543,6 @@
     "match_terms": [
       "SAP",
       "BTP"
-    ]
-  },
-  {
-    "id": "dd6dca4c6a40d2bf",
-    "source": "remotefirst",
-    "title": "Softeon WMS Implementation Lead",
-    "company": "Longbow Advantage",
-    "url": "https://remotefirstjobs.com/companies/longbow-advantage/jobs/softeon-wms-implementation-lead-890197",
-    "posted_at": null,
-    "locations": [
-      "Worldwide / Not specified"
-    ],
-    "primary_location": "Worldwide / Not specified",
-    "remote": true,
-    "salary_status": "Not disclosed",
-    "salary_min": null,
-    "salary_max": null,
-    "salary_currency": null,
-    "salary_period": null,
-    "sap_focus": "SAP mentioned",
-    "role_family": "Technical / Development",
-    "seniority": "Lead / Manager",
-    "modules": [
-      "Unspecified SAP"
-    ],
-    "skills": [],
-    "description_excerpt": "Longbow is seeking an experienced WMS Implementation Lead to join our Consulting Delivery team. This functional role is focused on delivering end-to-end Softeon WMS implementations from requirements definition through go-live. The preferred candidate brings strong Softeon warehouse operations knowledge, hands-on Softeon WMS implementation experience, and a passion for designing efficient, scalable distribution soluti",
-    "match_terms": [
-      "SAP"
     ]
   },
   {
@@ -7795,6 +7767,35 @@
     ]
   },
   {
+    "id": "c41f435a6755053e",
+    "source": "remotefirst",
+    "title": "General Accounting - Specialist",
+    "company": "METRO AG",
+    "url": "https://remotefirstjobs.com/companies/metro-ag/jobs/general-accounting-specialist-912013",
+    "posted_at": null,
+    "locations": [
+      "India"
+    ],
+    "primary_location": "India",
+    "remote": true,
+    "salary_status": "Not disclosed",
+    "salary_min": null,
+    "salary_max": null,
+    "salary_currency": null,
+    "salary_period": null,
+    "sap_focus": "SAP mentioned",
+    "role_family": "Data / Analytics",
+    "seniority": "Senior",
+    "modules": [
+      "Unspecified SAP"
+    ],
+    "skills": [],
+    "description_excerpt": "Company Description Metro Global Solution Center (MGSC) is internal solution partner for METRO, a €29.8 Billion international wholesaler with operations in 31 countries through 661 stores & a team of 93,000 people globally. Metro operates in a further 10 countries with its Food Service Distribution (FSD) business and it is thus active in a total of 34 countries. MGSC, location wise is present in Pune (India), Düsseld",
+    "match_terms": [
+      "SAP"
+    ]
+  },
+  {
     "id": "aafe4ee9784cbf37",
     "source": "remotefirst",
     "title": "Senior Expert Transformation Management & Steering (all genders)",
@@ -7867,6 +7868,626 @@
       "SAP",
       "S/4HANA",
       "Ariba"
+    ]
+  },
+  {
+    "id": "d068316a0a3fe2e6",
+    "source": "remotefirst",
+    "title": "Head of Channel, EMEA",
+    "company": "MaintainX",
+    "url": "https://remotefirstjobs.com/companies/maintainx/jobs/head-of-channel-emea-912033",
+    "posted_at": null,
+    "locations": [
+      "United Kingdom"
+    ],
+    "primary_location": "United Kingdom",
+    "remote": true,
+    "salary_status": "Not disclosed",
+    "salary_min": null,
+    "salary_max": null,
+    "salary_currency": null,
+    "salary_period": null,
+    "sap_focus": "SAP mentioned",
+    "role_family": "Support / Operations",
+    "seniority": "Lead / Manager",
+    "modules": [
+      "Unspecified SAP"
+    ],
+    "skills": [
+      "English",
+      "German"
+    ],
+    "description_excerpt": "MaintainX is a leading mobile-first work execution platform for industrial and frontline teams. More than 15,000 customers , including McDonalds, Michaels, Cintas, Redimix, and U.S. LBM, use MaintainX to cut unplanned downtime and run better operations, across 16 million managed assets and 92 million completed work orders. In August 2026 MaintainX became part of Autodesk, joining Autodesk Operations Solutions, the or",
+    "match_terms": [
+      "SAP"
+    ]
+  },
+  {
+    "id": "98edf5080323c1ad",
+    "source": "remotefirst",
+    "title": "Integrations Consultant",
+    "company": "MaintainX",
+    "url": "https://remotefirstjobs.com/companies/maintainx/jobs/integrations-consultant-912131",
+    "posted_at": null,
+    "locations": [
+      "Canada"
+    ],
+    "primary_location": "Canada",
+    "remote": true,
+    "salary_status": "Not disclosed",
+    "salary_min": null,
+    "salary_max": null,
+    "salary_currency": null,
+    "salary_period": null,
+    "sap_focus": "SAP mentioned",
+    "role_family": "Technical / Development",
+    "seniority": "Lead / Manager",
+    "modules": [
+      "Unspecified SAP"
+    ],
+    "skills": [
+      "English"
+    ],
+    "description_excerpt": "MaintainX is a leading mobile-first work execution platform for industrial and frontline teams. More than 15,000 customers , including McDonalds, Michaels, Cintas, Redimix, and U.S. LBM, use MaintainX to cut unplanned downtime and run better operations, across 16 million managed assets and 92 million completed work orders. In August 2026 MaintainX became part of Autodesk, joining Autodesk Operations Solutions, the or",
+    "match_terms": [
+      "SAP"
+    ]
+  },
+  {
+    "id": "ecd075493d6cb1d1",
+    "source": "remotefirst",
+    "title": "Integrations Consultant",
+    "company": "MaintainX",
+    "url": "https://remotefirstjobs.com/companies/maintainx/jobs/integrations-consultant-912058",
+    "posted_at": null,
+    "locations": [
+      "United States"
+    ],
+    "primary_location": "United States",
+    "remote": true,
+    "salary_status": "Not disclosed",
+    "salary_min": null,
+    "salary_max": null,
+    "salary_currency": null,
+    "salary_period": null,
+    "sap_focus": "SAP mentioned",
+    "role_family": "Technical / Development",
+    "seniority": "Lead / Manager",
+    "modules": [
+      "Unspecified SAP"
+    ],
+    "skills": [],
+    "description_excerpt": "MaintainX is a leading mobile-first work execution platform for industrial and frontline teams. More than 15,000 customers , including McDonalds, Michaels, Cintas, Redimix, and U.S. LBM, use MaintainX to cut unplanned downtime and run better operations, across 16 million managed assets and 92 million completed work orders. In August 2026 MaintainX became part of Autodesk, joining Autodesk Operations Solutions, the or",
+    "match_terms": [
+      "SAP"
+    ]
+  },
+  {
+    "id": "1e608427eb4cdc29",
+    "source": "remotefirst",
+    "title": "Integrations Consultant",
+    "company": "MaintainX",
+    "url": "https://remotefirstjobs.com/companies/maintainx/jobs/integrations-consultant-912053",
+    "posted_at": null,
+    "locations": [
+      "Canada"
+    ],
+    "primary_location": "Canada",
+    "remote": true,
+    "salary_status": "Not disclosed",
+    "salary_min": null,
+    "salary_max": null,
+    "salary_currency": null,
+    "salary_period": null,
+    "sap_focus": "SAP mentioned",
+    "role_family": "Technical / Development",
+    "seniority": "Lead / Manager",
+    "modules": [
+      "Unspecified SAP"
+    ],
+    "skills": [],
+    "description_excerpt": "MaintainX is a leading mobile-first work execution platform for industrial and frontline teams. More than 15,000 customers , including McDonalds, Michaels, Cintas, Redimix, and U.S. LBM, use MaintainX to cut unplanned downtime and run better operations, across 16 million managed assets and 92 million completed work orders. In August 2026 MaintainX became part of Autodesk, joining Autodesk Operations Solutions, the or",
+    "match_terms": [
+      "SAP"
+    ]
+  },
+  {
+    "id": "5d99b9439ace8ce2",
+    "source": "remotefirst",
+    "title": "Integrations Developer",
+    "company": "MaintainX",
+    "url": "https://remotefirstjobs.com/companies/maintainx/jobs/integrations-developer-912114",
+    "posted_at": null,
+    "locations": [
+      "Canada"
+    ],
+    "primary_location": "Canada",
+    "remote": true,
+    "salary_status": "Not disclosed",
+    "salary_min": null,
+    "salary_max": null,
+    "salary_currency": null,
+    "salary_period": null,
+    "sap_focus": "SAP mentioned",
+    "role_family": "Technical / Development",
+    "seniority": "Mid / Unspecified",
+    "modules": [
+      "Unspecified SAP"
+    ],
+    "skills": [],
+    "description_excerpt": "MaintainX is a leading mobile-first work execution platform for industrial and frontline teams. More than 15,000 customers , including McDonalds, Michaels, Cintas, Redimix, and U.S. LBM, use MaintainX to cut unplanned downtime and run better operations, across 16 million managed assets and 92 million completed work orders. In August 2026 MaintainX became part of Autodesk, joining Autodesk Operations Solutions, the or",
+    "match_terms": [
+      "SAP"
+    ]
+  },
+  {
+    "id": "09040438fbd0201a",
+    "source": "remotefirst",
+    "title": "Integrations Developer",
+    "company": "MaintainX",
+    "url": "https://remotefirstjobs.com/companies/maintainx/jobs/integrations-developer-912108",
+    "posted_at": null,
+    "locations": [
+      "Canada"
+    ],
+    "primary_location": "Canada",
+    "remote": true,
+    "salary_status": "Not disclosed",
+    "salary_min": null,
+    "salary_max": null,
+    "salary_currency": null,
+    "salary_period": null,
+    "sap_focus": "SAP mentioned",
+    "role_family": "Technical / Development",
+    "seniority": "Mid / Unspecified",
+    "modules": [
+      "Unspecified SAP"
+    ],
+    "skills": [],
+    "description_excerpt": "MaintainX is a leading mobile-first work execution platform for industrial and frontline teams. More than 15,000 customers , including McDonalds, Michaels, Cintas, Redimix, and U.S. LBM, use MaintainX to cut unplanned downtime and run better operations, across 16 million managed assets and 92 million completed work orders. In August 2026 MaintainX became part of Autodesk, joining Autodesk Operations Solutions, the or",
+    "match_terms": [
+      "SAP"
+    ]
+  },
+  {
+    "id": "f30a8accf8136c53",
+    "source": "remotefirst",
+    "title": "Integrations Developer",
+    "company": "MaintainX",
+    "url": "https://remotefirstjobs.com/companies/maintainx/jobs/integrations-developer-912064",
+    "posted_at": null,
+    "locations": [
+      "United States"
+    ],
+    "primary_location": "United States",
+    "remote": true,
+    "salary_status": "Not disclosed",
+    "salary_min": null,
+    "salary_max": null,
+    "salary_currency": null,
+    "salary_period": null,
+    "sap_focus": "SAP mentioned",
+    "role_family": "Technical / Development",
+    "seniority": "Mid / Unspecified",
+    "modules": [
+      "Unspecified SAP"
+    ],
+    "skills": [],
+    "description_excerpt": "MaintainX is a leading mobile-first work execution platform for industrial and frontline teams. More than 15,000 customers , including McDonalds, Michaels, Cintas, Redimix, and U.S. LBM, use MaintainX to cut unplanned downtime and run better operations, across 16 million managed assets and 92 million completed work orders. In August 2026 MaintainX became part of Autodesk, joining Autodesk Operations Solutions, the or",
+    "match_terms": [
+      "SAP"
+    ]
+  },
+  {
+    "id": "a523ce9b2a77fd36",
+    "source": "remotefirst",
+    "title": "Manager, Integration Delivery - Professional Services",
+    "company": "MaintainX",
+    "url": "https://remotefirstjobs.com/companies/maintainx/jobs/manager-integration-delivery-professional-services-912122",
+    "posted_at": null,
+    "locations": [
+      "United States"
+    ],
+    "primary_location": "United States",
+    "remote": true,
+    "salary_status": "Not disclosed",
+    "salary_min": null,
+    "salary_max": null,
+    "salary_currency": null,
+    "salary_period": null,
+    "sap_focus": "SAP mentioned",
+    "role_family": "Technical / Development",
+    "seniority": "Lead / Manager",
+    "modules": [
+      "Unspecified SAP"
+    ],
+    "skills": [],
+    "description_excerpt": "MaintainX is a leading mobile-first work execution platform for industrial and frontline teams. More than 15,000 customers , including McDonalds, Michaels, Cintas, Redimix, and U.S. LBM, use MaintainX to cut unplanned downtime and run better operations, across 16 million managed assets and 92 million completed work orders. In August 2026 MaintainX became part of Autodesk, joining Autodesk Operations Solutions, the or",
+    "match_terms": [
+      "SAP"
+    ]
+  },
+  {
+    "id": "3819d5e25331fd46",
+    "source": "remotefirst",
+    "title": "Manager, Integration Delivery - Professional Services",
+    "company": "MaintainX",
+    "url": "https://remotefirstjobs.com/companies/maintainx/jobs/manager-integration-delivery-professional-services-912087",
+    "posted_at": null,
+    "locations": [
+      "United States"
+    ],
+    "primary_location": "United States",
+    "remote": true,
+    "salary_status": "Not disclosed",
+    "salary_min": null,
+    "salary_max": null,
+    "salary_currency": null,
+    "salary_period": null,
+    "sap_focus": "SAP mentioned",
+    "role_family": "Technical / Development",
+    "seniority": "Lead / Manager",
+    "modules": [
+      "Unspecified SAP"
+    ],
+    "skills": [],
+    "description_excerpt": "MaintainX is a leading mobile-first work execution platform for industrial and frontline teams. More than 15,000 customers , including McDonalds, Michaels, Cintas, Redimix, and U.S. LBM, use MaintainX to cut unplanned downtime and run better operations, across 16 million managed assets and 92 million completed work orders. In August 2026 MaintainX became part of Autodesk, joining Autodesk Operations Solutions, the or",
+    "match_terms": [
+      "SAP"
+    ]
+  },
+  {
+    "id": "5a9c75e67031486a",
+    "source": "remotefirst",
+    "title": "Manager, Integration Delivery - Professional Services",
+    "company": "MaintainX",
+    "url": "https://remotefirstjobs.com/companies/maintainx/jobs/manager-integration-delivery-professional-services-912071",
+    "posted_at": null,
+    "locations": [
+      "United States"
+    ],
+    "primary_location": "United States",
+    "remote": true,
+    "salary_status": "Not disclosed",
+    "salary_min": null,
+    "salary_max": null,
+    "salary_currency": null,
+    "salary_period": null,
+    "sap_focus": "SAP mentioned",
+    "role_family": "Technical / Development",
+    "seniority": "Lead / Manager",
+    "modules": [
+      "Unspecified SAP"
+    ],
+    "skills": [],
+    "description_excerpt": "MaintainX is a leading mobile-first work execution platform for industrial and frontline teams. More than 15,000 customers , including McDonalds, Michaels, Cintas, Redimix, and U.S. LBM, use MaintainX to cut unplanned downtime and run better operations, across 16 million managed assets and 92 million completed work orders. In August 2026 MaintainX became part of Autodesk, joining Autodesk Operations Solutions, the or",
+    "match_terms": [
+      "SAP"
+    ]
+  },
+  {
+    "id": "b3bc4a91786c30c7",
+    "source": "remotefirst",
+    "title": "Manager, Integration Delivery - Professional Services",
+    "company": "MaintainX",
+    "url": "https://remotefirstjobs.com/companies/maintainx/jobs/manager-integration-delivery-professional-services-912031",
+    "posted_at": null,
+    "locations": [
+      "United States"
+    ],
+    "primary_location": "United States",
+    "remote": true,
+    "salary_status": "Not disclosed",
+    "salary_min": null,
+    "salary_max": null,
+    "salary_currency": null,
+    "salary_period": null,
+    "sap_focus": "SAP mentioned",
+    "role_family": "Technical / Development",
+    "seniority": "Lead / Manager",
+    "modules": [
+      "Unspecified SAP"
+    ],
+    "skills": [],
+    "description_excerpt": "MaintainX is a leading mobile-first work execution platform for industrial and frontline teams. More than 15,000 customers , including McDonalds, Michaels, Cintas, Redimix, and U.S. LBM, use MaintainX to cut unplanned downtime and run better operations, across 16 million managed assets and 92 million completed work orders. In August 2026 MaintainX became part of Autodesk, joining Autodesk Operations Solutions, the or",
+    "match_terms": [
+      "SAP"
+    ]
+  },
+  {
+    "id": "462a4ac83bfcecfd",
+    "source": "remotefirst",
+    "title": "Manager, Integration Delivery - Professional Services",
+    "company": "MaintainX",
+    "url": "https://remotefirstjobs.com/companies/maintainx/jobs/manager-integration-delivery-professional-services-911994",
+    "posted_at": null,
+    "locations": [
+      "United States"
+    ],
+    "primary_location": "United States",
+    "remote": true,
+    "salary_status": "Not disclosed",
+    "salary_min": null,
+    "salary_max": null,
+    "salary_currency": null,
+    "salary_period": null,
+    "sap_focus": "SAP mentioned",
+    "role_family": "Technical / Development",
+    "seniority": "Lead / Manager",
+    "modules": [
+      "Unspecified SAP"
+    ],
+    "skills": [],
+    "description_excerpt": "MaintainX is a leading mobile-first work execution platform for industrial and frontline teams. More than 15,000 customers , including McDonalds, Michaels, Cintas, Redimix, and U.S. LBM, use MaintainX to cut unplanned downtime and run better operations, across 16 million managed assets and 92 million completed work orders. In August 2026 MaintainX became part of Autodesk, joining Autodesk Operations Solutions, the or",
+    "match_terms": [
+      "SAP"
+    ]
+  },
+  {
+    "id": "82c304ecf6834f07",
+    "source": "remotefirst",
+    "title": "Principal Product Manager, Enterprise Data Model",
+    "company": "MaintainX",
+    "url": "https://remotefirstjobs.com/companies/maintainx/jobs/principal-product-manager-enterprise-data-model-912076",
+    "posted_at": null,
+    "locations": [
+      "Canada"
+    ],
+    "primary_location": "Canada",
+    "remote": true,
+    "salary_status": "Not disclosed",
+    "salary_min": null,
+    "salary_max": null,
+    "salary_currency": null,
+    "salary_period": null,
+    "sap_focus": "SAP module/technical requirement",
+    "role_family": "Data / Analytics",
+    "seniority": "Lead / Manager",
+    "modules": [
+      "PM / Asset Management"
+    ],
+    "skills": [],
+    "description_excerpt": "MaintainX is a leading mobile-first work execution platform for industrial and frontline teams. More than 15,000 customers , including McDonalds, Michaels, Cintas, Redimix, and U.S. LBM, use MaintainX to cut unplanned downtime and run better operations, across 16 million managed assets and 92 million completed work orders. In August 2026 MaintainX became part of Autodesk, joining Autodesk Operations Solutions, the or",
+    "match_terms": [
+      "SAP"
+    ]
+  },
+  {
+    "id": "3892da003af9e694",
+    "source": "remotefirst",
+    "title": "Principal Product Manager, Enterprise Data Model",
+    "company": "MaintainX",
+    "url": "https://remotefirstjobs.com/companies/maintainx/jobs/principal-product-manager-enterprise-data-model-912034",
+    "posted_at": null,
+    "locations": [
+      "United States"
+    ],
+    "primary_location": "United States",
+    "remote": true,
+    "salary_status": "Not disclosed",
+    "salary_min": null,
+    "salary_max": null,
+    "salary_currency": null,
+    "salary_period": null,
+    "sap_focus": "SAP module/technical requirement",
+    "role_family": "Data / Analytics",
+    "seniority": "Lead / Manager",
+    "modules": [
+      "PM / Asset Management"
+    ],
+    "skills": [],
+    "description_excerpt": "MaintainX is a leading mobile-first work execution platform for industrial and frontline teams. More than 15,000 customers , including McDonalds, Michaels, Cintas, Redimix, and U.S. LBM, use MaintainX to cut unplanned downtime and run better operations, across 16 million managed assets and 92 million completed work orders. In August 2026 MaintainX became part of Autodesk, joining Autodesk Operations Solutions, the or",
+    "match_terms": [
+      "SAP"
+    ]
+  },
+  {
+    "id": "408173d3cf75a296",
+    "source": "remotefirst",
+    "title": "Senior Integrations Consultant",
+    "company": "MaintainX",
+    "url": "https://remotefirstjobs.com/companies/maintainx/jobs/senior-integrations-consultant-912136",
+    "posted_at": null,
+    "locations": [
+      "Canada"
+    ],
+    "primary_location": "Canada",
+    "remote": true,
+    "salary_status": "Not disclosed",
+    "salary_min": null,
+    "salary_max": null,
+    "salary_currency": null,
+    "salary_period": null,
+    "sap_focus": "SAP mentioned",
+    "role_family": "Technical / Development",
+    "seniority": "Lead / Manager",
+    "modules": [
+      "Unspecified SAP"
+    ],
+    "skills": [
+      "English"
+    ],
+    "description_excerpt": "MaintainX is a leading mobile-first work execution platform for industrial and frontline teams. More than 15,000 customers , including McDonalds, Michaels, Cintas, Redimix, and U.S. LBM, use MaintainX to cut unplanned downtime and run better operations, across 16 million managed assets and 92 million completed work orders. In August 2026 MaintainX became part of Autodesk, joining Autodesk Operations Solutions, the or",
+    "match_terms": [
+      "SAP"
+    ]
+  },
+  {
+    "id": "e2baf92af18cc915",
+    "source": "remotefirst",
+    "title": "Senior Integrations Consultant",
+    "company": "MaintainX",
+    "url": "https://remotefirstjobs.com/companies/maintainx/jobs/senior-integrations-consultant-912035",
+    "posted_at": null,
+    "locations": [
+      "Canada"
+    ],
+    "primary_location": "Canada",
+    "remote": true,
+    "salary_status": "Not disclosed",
+    "salary_min": null,
+    "salary_max": null,
+    "salary_currency": null,
+    "salary_period": null,
+    "sap_focus": "SAP mentioned",
+    "role_family": "Technical / Development",
+    "seniority": "Lead / Manager",
+    "modules": [
+      "Unspecified SAP"
+    ],
+    "skills": [],
+    "description_excerpt": "MaintainX is a leading mobile-first work execution platform for industrial and frontline teams. More than 15,000 customers , including McDonalds, Michaels, Cintas, Redimix, and U.S. LBM, use MaintainX to cut unplanned downtime and run better operations, across 16 million managed assets and 92 million completed work orders. In August 2026 MaintainX became part of Autodesk, joining Autodesk Operations Solutions, the or",
+    "match_terms": [
+      "SAP"
+    ]
+  },
+  {
+    "id": "8255a48f7dd88e5a",
+    "source": "remotefirst",
+    "title": "Solutions Architect, Integrations",
+    "company": "MaintainX",
+    "url": "https://remotefirstjobs.com/companies/maintainx/jobs/solutions-architect-integrations-912149",
+    "posted_at": null,
+    "locations": [
+      "Canada"
+    ],
+    "primary_location": "Canada",
+    "remote": true,
+    "salary_status": "Not disclosed",
+    "salary_min": null,
+    "salary_max": null,
+    "salary_currency": null,
+    "salary_period": null,
+    "sap_focus": "SAP mentioned",
+    "role_family": "Architecture",
+    "seniority": "Mid / Unspecified",
+    "modules": [
+      "Unspecified SAP"
+    ],
+    "skills": [
+      "English"
+    ],
+    "description_excerpt": "MaintainX is a leading mobile-first work execution platform for industrial and frontline teams. More than 15,000 customers , including McDonalds, Michaels, Cintas, Redimix, and U.S. LBM, use MaintainX to cut unplanned downtime and run better operations, across 16 million managed assets and 92 million completed work orders. In August 2026 MaintainX became part of Autodesk, joining Autodesk Operations Solutions, the or",
+    "match_terms": [
+      "SAP"
+    ]
+  },
+  {
+    "id": "b655f2eb797a4aed",
+    "source": "remotefirst",
+    "title": "Solutions Architect, Integrations",
+    "company": "MaintainX",
+    "url": "https://remotefirstjobs.com/companies/maintainx/jobs/solutions-architect-integrations-912050",
+    "posted_at": null,
+    "locations": [
+      "United States"
+    ],
+    "primary_location": "United States",
+    "remote": true,
+    "salary_status": "Not disclosed",
+    "salary_min": null,
+    "salary_max": null,
+    "salary_currency": null,
+    "salary_period": null,
+    "sap_focus": "SAP mentioned",
+    "role_family": "Architecture",
+    "seniority": "Mid / Unspecified",
+    "modules": [
+      "Unspecified SAP"
+    ],
+    "skills": [],
+    "description_excerpt": "MaintainX is a leading mobile-first work execution platform for industrial and frontline teams. More than 15,000 customers , including McDonalds, Michaels, Cintas, Redimix, and U.S. LBM, use MaintainX to cut unplanned downtime and run better operations, across 16 million managed assets and 92 million completed work orders. In August 2026 MaintainX became part of Autodesk, joining Autodesk Operations Solutions, the or",
+    "match_terms": [
+      "SAP"
+    ]
+  },
+  {
+    "id": "9632c40621163bf5",
+    "source": "remotefirst",
+    "title": "Solutions Architect, Integrations",
+    "company": "MaintainX",
+    "url": "https://remotefirstjobs.com/companies/maintainx/jobs/solutions-architect-integrations-912049",
+    "posted_at": null,
+    "locations": [
+      "United States"
+    ],
+    "primary_location": "United States",
+    "remote": true,
+    "salary_status": "Not disclosed",
+    "salary_min": null,
+    "salary_max": null,
+    "salary_currency": null,
+    "salary_period": null,
+    "sap_focus": "SAP mentioned",
+    "role_family": "Architecture",
+    "seniority": "Mid / Unspecified",
+    "modules": [
+      "Unspecified SAP"
+    ],
+    "skills": [],
+    "description_excerpt": "MaintainX is a leading mobile-first work execution platform for industrial and frontline teams. More than 15,000 customers , including McDonalds, Michaels, Cintas, Redimix, and U.S. LBM, use MaintainX to cut unplanned downtime and run better operations, across 16 million managed assets and 92 million completed work orders. In August 2026 MaintainX became part of Autodesk, joining Autodesk Operations Solutions, the or",
+    "match_terms": [
+      "SAP"
+    ]
+  },
+  {
+    "id": "e04d6b89ea11f9a1",
+    "source": "remotefirst",
+    "title": "Solutions Architect, Integrations",
+    "company": "MaintainX",
+    "url": "https://remotefirstjobs.com/companies/maintainx/jobs/solutions-architect-integrations-911997",
+    "posted_at": null,
+    "locations": [
+      "United States"
+    ],
+    "primary_location": "United States",
+    "remote": true,
+    "salary_status": "Not disclosed",
+    "salary_min": null,
+    "salary_max": null,
+    "salary_currency": null,
+    "salary_period": null,
+    "sap_focus": "SAP mentioned",
+    "role_family": "Architecture",
+    "seniority": "Mid / Unspecified",
+    "modules": [
+      "Unspecified SAP"
+    ],
+    "skills": [],
+    "description_excerpt": "MaintainX is a leading mobile-first work execution platform for industrial and frontline teams. More than 15,000 customers , including McDonalds, Michaels, Cintas, Redimix, and U.S. LBM, use MaintainX to cut unplanned downtime and run better operations, across 16 million managed assets and 92 million completed work orders. In August 2026 MaintainX became part of Autodesk, joining Autodesk Operations Solutions, the or",
+    "match_terms": [
+      "SAP"
+    ]
+  },
+  {
+    "id": "c86010ccc4c435e9",
+    "source": "remotefirst",
+    "title": "Solutions Consultant, Operational Technology",
+    "company": "MaintainX",
+    "url": "https://remotefirstjobs.com/companies/maintainx/jobs/solutions-consultant-operational-technology-912084",
+    "posted_at": null,
+    "locations": [
+      "United States"
+    ],
+    "primary_location": "United States",
+    "remote": true,
+    "salary_status": "Not disclosed",
+    "salary_min": null,
+    "salary_max": null,
+    "salary_currency": null,
+    "salary_period": null,
+    "sap_focus": "SAP mentioned",
+    "role_family": "Technical / Development",
+    "seniority": "Mid / Unspecified",
+    "modules": [
+      "Unspecified SAP"
+    ],
+    "skills": [
+      "English"
+    ],
+    "description_excerpt": "MaintainX is a leading mobile-first work execution platform for industrial and frontline teams. More than 15,000 customers , including McDonalds, Michaels, Cintas, Redimix, and U.S. LBM, use MaintainX to cut unplanned downtime and run better operations, across 16 million managed assets and 92 million completed work orders. In August 2026 MaintainX became part of Autodesk, joining Autodesk Operations Solutions, the or",
+    "match_terms": [
+      "SAP"
     ]
   },
   {
@@ -8792,68 +9413,6 @@
     ]
   },
   {
-    "id": "ce4f48db5158399c",
-    "source": "remotefirst",
-    "title": "Associate Principal Consultant - SAP FICO Consultant",
-    "company": "Nagarro",
-    "url": "https://remotefirstjobs.com/companies/nagarro/jobs/associate-principal-consultant-sap-fico-consultant-891129",
-    "posted_at": null,
-    "locations": [
-      "United States"
-    ],
-    "primary_location": "United States",
-    "remote": true,
-    "salary_status": "Not disclosed",
-    "salary_min": null,
-    "salary_max": null,
-    "salary_currency": null,
-    "salary_period": null,
-    "sap_focus": "Core SAP delivery role",
-    "role_family": "Technical / Development",
-    "seniority": "Junior",
-    "modules": [
-      "FI / CO / FICO"
-    ],
-    "skills": [
-      "FICO"
-    ],
-    "description_excerpt": "Company Description We are a Digital Product Engineering company that is scaling in a big way! We build products, services, and experiences that inspire, excite, and delight. We work on a scale across all devices and digital mediums, and our people exist everywhere in the world (18000 plus experts across 40 countries, to be exact). Our work culture is dynamic and non-hierarchical. We are looking for great new colleag",
-    "match_terms": [
-      "SAP"
-    ]
-  },
-  {
-    "id": "03262d75fbd4a1be",
-    "source": "remotefirst",
-    "title": "Associate Principal Engineer - SAP FICO Consultant",
-    "company": "Nagarro",
-    "url": "https://remotefirstjobs.com/companies/nagarro/jobs/associate-principal-engineer-sap-fico-consultant-891127",
-    "posted_at": null,
-    "locations": [
-      "Canada"
-    ],
-    "primary_location": "Canada",
-    "remote": true,
-    "salary_status": "Not disclosed",
-    "salary_min": null,
-    "salary_max": null,
-    "salary_currency": null,
-    "salary_period": null,
-    "sap_focus": "Core SAP delivery role",
-    "role_family": "Technical / Development",
-    "seniority": "Junior",
-    "modules": [
-      "FI / CO / FICO"
-    ],
-    "skills": [
-      "FICO"
-    ],
-    "description_excerpt": "Company Description We are a Digital Product Engineering company that is scaling in a big way! We build products, services, and experiences that inspire, excite, and delight. We work on a scale across all devices and digital mediums, and our people exist everywhere in the world (18000 plus experts across 40 countries, to be exact). Our work culture is dynamic and non-hierarchical. We are looking for great new colleag",
-    "match_terms": [
-      "SAP"
-    ]
-  },
-  {
     "id": "9f6735c3ed9111e9",
     "source": "remotefirst",
     "title": "Associate Staff Engineer, Hybris",
@@ -9074,70 +9633,6 @@
       "HANA",
       "BW/4HANA",
       "SAP Analytics Cloud"
-    ]
-  },
-  {
-    "id": "0c797be6e72f9cd4",
-    "source": "remotefirst",
-    "title": "Principal Consultant - SAP Service Delivery Manager",
-    "company": "Nagarro",
-    "url": "https://remotefirstjobs.com/companies/nagarro/jobs/principal-consultant-sap-service-delivery-manager-890423",
-    "posted_at": null,
-    "locations": [
-      "United States"
-    ],
-    "primary_location": "United States",
-    "remote": true,
-    "salary_status": "Not disclosed",
-    "salary_min": null,
-    "salary_max": null,
-    "salary_currency": null,
-    "salary_period": null,
-    "sap_focus": "Core SAP delivery role",
-    "role_family": "Project / Program",
-    "seniority": "Lead / Manager",
-    "modules": [
-      "FI / CO / FICO"
-    ],
-    "skills": [
-      "FICO",
-      "Agile / Scrum"
-    ],
-    "description_excerpt": "Company Description We are a Digital Product Engineering company that is scaling in a big way! We build products, services, and experiences that inspire, excite, and delight. We work on a scale across all devices and digital mediums, and our people exist everywhere in the world (18000 plus experts across 40 countries, to be exact). Our work culture is dynamic and non-hierarchical. We are looking for great new colleag",
-    "match_terms": [
-      "SAP"
-    ]
-  },
-  {
-    "id": "63609dee18d8a429",
-    "source": "remotefirst",
-    "title": "Principal Consultant - SAP Service Delivery Manager",
-    "company": "Nagarro",
-    "url": "https://remotefirstjobs.com/companies/nagarro/jobs/principal-consultant-sap-service-delivery-manager-890422",
-    "posted_at": null,
-    "locations": [
-      "Canada"
-    ],
-    "primary_location": "Canada",
-    "remote": true,
-    "salary_status": "Not disclosed",
-    "salary_min": null,
-    "salary_max": null,
-    "salary_currency": null,
-    "salary_period": null,
-    "sap_focus": "Core SAP delivery role",
-    "role_family": "Project / Program",
-    "seniority": "Lead / Manager",
-    "modules": [
-      "FI / CO / FICO"
-    ],
-    "skills": [
-      "FICO",
-      "Agile / Scrum"
-    ],
-    "description_excerpt": "Company Description We are a Digital Product Engineering company that is scaling in a big way! We build products, services, and experiences that inspire, excite, and delight. We work on a scale across all devices and digital mediums, and our people exist everywhere in the world (18000 plus experts across 40 countries, to be exact). Our work culture is dynamic and non-hierarchical. We are looking for great new colleag",
-    "match_terms": [
-      "SAP"
     ]
   },
   {
@@ -11461,35 +11956,6 @@
     ]
   },
   {
-    "id": "86ae40739ea3043f",
-    "source": "remotefirst",
-    "title": "Senior TAX Specialist",
-    "company": "O-I",
-    "url": "https://remotefirstjobs.com/companies/o-i/jobs/senior-tax-specialist-889140",
-    "posted_at": null,
-    "locations": [
-      "Poland"
-    ],
-    "primary_location": "Poland",
-    "remote": true,
-    "salary_status": "Not disclosed",
-    "salary_min": null,
-    "salary_max": null,
-    "salary_currency": null,
-    "salary_period": null,
-    "sap_focus": "SAP module/technical requirement",
-    "role_family": "Data / Analytics",
-    "seniority": "Senior",
-    "modules": [
-      "FI / CO / FICO"
-    ],
-    "skills": [],
-    "description_excerpt": "Company Description To be the leading producer of glass bottles and jars worldwide you need passion, commitment and innovation baked into the very fabric of a business and its people. For more than 120 years, our glass makers have honed their craft—channeling their creativity into more than 1,800 patents held today. When you join O-I you become part of that story. O-I has more than a century of experience crafting pu",
-    "match_terms": [
-      "SAP"
-    ]
-  },
-  {
     "id": "8fe9b33f766d5850",
     "source": "remotefirst",
     "title": "Senior Technology Architect",
@@ -12502,38 +12968,6 @@
     ]
   },
   {
-    "id": "305c74ee171c72d9",
-    "source": "remotefirst",
-    "title": "Solution Consultant, Financial Consolidation - Germany",
-    "company": "Pigment",
-    "url": "https://remotefirstjobs.com/companies/pigment/jobs/solution-consultant-financial-consolidation-germany-890176",
-    "posted_at": null,
-    "locations": [
-      "Worldwide / Not specified"
-    ],
-    "primary_location": "Worldwide / Not specified",
-    "remote": true,
-    "salary_status": "Not disclosed",
-    "salary_min": null,
-    "salary_max": null,
-    "salary_currency": null,
-    "salary_period": null,
-    "sap_focus": "SAP mentioned",
-    "role_family": "Data / Analytics",
-    "seniority": "Mid / Unspecified",
-    "modules": [
-      "Unspecified SAP"
-    ],
-    "skills": [
-      "English",
-      "German"
-    ],
-    "description_excerpt": "Join Pigment: The AI Platform Redefining Business Planning Pigment is the AI-powered business planning and performance management platform built for agility and scale. We connect people, data, and processes in one intuitive platform, with AI agents that work alongside every team, from Finance to HR, to build, adapt, and align strategic plans in real time. Founded in 2019, Pigment is one of the fastest-growing SaaS co",
-    "match_terms": [
-      "SAP"
-    ]
-  },
-  {
     "id": "50b204c480739e27",
     "source": "remotefirst",
     "title": "Senior Manager, Data Management",
@@ -12560,35 +12994,6 @@
       "English"
     ],
     "description_excerpt": "Position Summary: The Senior Manager, Data Management manages the day-to-day activities of the Data Management function in accordance with Standard Operating Procedures (SOPs), regulatory directives; and study specific plans with an emphasis on effective resourcing and development of personnel. Provides oversight and leading activities for data management projects; coordinates inter-departmental and client communicat",
-    "match_terms": [
-      "SAP"
-    ]
-  },
-  {
-    "id": "d71ba68587ed6ee9",
-    "source": "remotefirst",
-    "title": "Python Developer (Integrations)",
-    "company": "Precor",
-    "url": "https://remotefirstjobs.com/companies/precor/jobs/python-developer-integrations-890501",
-    "posted_at": null,
-    "locations": [
-      "Worldwide / Not specified"
-    ],
-    "primary_location": "Worldwide / Not specified",
-    "remote": true,
-    "salary_status": "Not disclosed",
-    "salary_min": null,
-    "salary_max": null,
-    "salary_currency": null,
-    "salary_period": null,
-    "sap_focus": "SAP mentioned",
-    "role_family": "Technical / Development",
-    "seniority": "Mid / Unspecified",
-    "modules": [
-      "Unspecified SAP"
-    ],
-    "skills": [],
-    "description_excerpt": "Description Precoro — українська продуктова компанія, яка вже 10 років розвиває власний продукт у фінтех напрямку. Ми допомагаємо компаніям оптимізувати та автоматизувати закупівлі, позбутися ручної роботи та контролювати закупівельну діяльність у всіх підрозділах. Понад 1000 клієнтів у більш ніж 80 країнах вже переконалися в здатності Precoro створювати реальну бізнес-цінність і забезпечувати суттєву економію коштів",
     "match_terms": [
       "SAP"
     ]
@@ -12975,37 +13380,6 @@
       "English"
     ],
     "description_excerpt": "Company Description We Elevate. Digitally. SQLI , a European leader in customer experience and digital transformation, helps major international brands create value through technology and digital innovation. From strategy to the deployment of our clients technological assets, we design and build robust, high-performance architectures and engaging experiences by combining cutting-edge technologies, proven methodologie",
-    "match_terms": [
-      "SAP"
-    ]
-  },
-  {
-    "id": "e583a5c7dd28343a",
-    "source": "remotefirst",
-    "title": "IT Solution Architect",
-    "company": "Salomon",
-    "url": "https://remotefirstjobs.com/companies/salomon/jobs/it-solution-architect-889793",
-    "posted_at": null,
-    "locations": [
-      "France"
-    ],
-    "primary_location": "France",
-    "remote": true,
-    "salary_status": "Not disclosed",
-    "salary_min": null,
-    "salary_max": null,
-    "salary_currency": null,
-    "salary_period": null,
-    "sap_focus": "SAP mentioned",
-    "role_family": "Architecture",
-    "seniority": "Mid / Unspecified",
-    "modules": [
-      "Unspecified SAP"
-    ],
-    "skills": [
-      "English"
-    ],
-    "description_excerpt": "Description de l’entreprise Amer Sports is a sporting goods company with internationally recognized brands including Salomon, Arc’teryx, Peak Performance, Atomic and Wilson. “The Mountain Sport Company”, Salomon was born in 1947 in the heart of the French Alps and the birthplace of modern alpinism. Salomon’s commitment to innovative design and passion for mountain sports created a vast range of revolutionary new conc",
     "match_terms": [
       "SAP"
     ]
@@ -13861,47 +14235,6 @@
     ]
   },
   {
-    "id": "eb4ec53fe18ebcbf",
-    "source": "remotefirst",
-    "title": "Consultor/a SAP BW con inglés alto",
-    "company": "Sopra Steria",
-    "url": "https://remotefirstjobs.com/companies/sopra-steria/jobs/consultora-sap-bw-con-ingls-alto-908788",
-    "posted_at": null,
-    "locations": [
-      "Spain"
-    ],
-    "primary_location": "Spain",
-    "remote": true,
-    "salary_status": "Not disclosed",
-    "salary_min": null,
-    "salary_max": null,
-    "salary_currency": null,
-    "salary_period": null,
-    "sap_focus": "SAP-titled role",
-    "role_family": "Technical / Development",
-    "seniority": "Mid / Unspecified",
-    "modules": [
-      "S/4HANA",
-      "ABAP / Development",
-      "HANA / Data"
-    ],
-    "skills": [
-      "ABAP",
-      "S/4HANA",
-      "SAP HANA",
-      "CDS Views",
-      "SAP BW / BI"
-    ],
-    "description_excerpt": "Descripción de la empresa Porque trabajar en Sopra Steria, también es sentir Sopra Steria . Somos un reconocido líder europeo en consultoría, servicios digitales y desarrollo de software, con cerca de 56.000 empleados en casi 30 países y más de 4.000 en España. Nos enfocamos en las personas, en su formación y desarrollo profesional, lo que nos impulsa a crecer y mejorar constantemente. Tenemos pasión por lo digital y",
-    "match_terms": [
-      "SAP",
-      "S/4HANA",
-      "ABAP",
-      "HANA",
-      "BW/4HANA"
-    ]
-  },
-  {
     "id": "147bd942b653c47f",
     "source": "remotefirst",
     "title": "Consultor/a SAP MM-WM",
@@ -14680,6 +15013,44 @@
       "Ariba",
       "Concur",
       "BTP"
+    ]
+  },
+  {
+    "id": "3845f5df1230553c",
+    "source": "remotefirst",
+    "title": "SAP MM Functional Consultant",
+    "company": "Sopra Steria",
+    "url": "https://remotefirstjobs.com/companies/sopra-steria/jobs/sap-mm-functional-consultant-911223",
+    "posted_at": null,
+    "locations": [
+      "India"
+    ],
+    "primary_location": "India",
+    "remote": true,
+    "salary_status": "Not disclosed",
+    "salary_min": null,
+    "salary_max": null,
+    "salary_currency": null,
+    "salary_period": null,
+    "sap_focus": "Core SAP delivery role",
+    "role_family": "Data / Analytics",
+    "seniority": "Mid / Unspecified",
+    "modules": [
+      "S/4HANA",
+      "HANA / Data",
+      "MM / Procurement"
+    ],
+    "skills": [
+      "S/4HANA",
+      "SAP HANA",
+      "SAP MM",
+      "Agile / Scrum"
+    ],
+    "description_excerpt": "Company Description About Sopra Steria Sopra Steria, a major Tech player in Europe with 51,000 employees in nearly 30 countries, is recognised for its consulting, digital services and solutions. It helps its clients drive their digital transformation and obtain tangible and sustainable benefits. The Group provides end-to-end solutions to make large companies and organisations more competitive by combining in-depth kn",
+    "match_terms": [
+      "SAP",
+      "S/4HANA",
+      "HANA"
     ]
   },
   {
@@ -16190,38 +16561,6 @@
     ]
   },
   {
-    "id": "4009b72cff8db5b8",
-    "source": "remotefirst",
-    "title": "Cloud & DevOps Engineer",
-    "company": "Talan",
-    "url": "https://remotefirstjobs.com/companies/talan/jobs/cloud-devops-engineer-890303",
-    "posted_at": null,
-    "locations": [
-      "Spain"
-    ],
-    "primary_location": "Spain",
-    "remote": true,
-    "salary_status": "Not disclosed",
-    "salary_min": null,
-    "salary_max": null,
-    "salary_currency": null,
-    "salary_period": null,
-    "sap_focus": "SAP mentioned",
-    "role_family": "Technical / Development",
-    "seniority": "Mid / Unspecified",
-    "modules": [
-      "Unspecified SAP"
-    ],
-    "skills": [
-      "Agile / Scrum",
-      "English"
-    ],
-    "description_excerpt": "Company Description Company Description Talan – Positive Innovation Talan is an international consulting group specializing in innovation and business transformation through technology. With over 7,200 consultants in 21 countries and a turnover of €850M, we are committed to delivering impactful, future-ready solutions. Talan at a Glance Headquartered in Paris and operating globally, Talan combines technology, innovat",
-    "match_terms": [
-      "SAP"
-    ]
-  },
-  {
     "id": "81215b7e1aeccad8",
     "source": "remotefirst",
     "title": "Consultant SAP Logistique H/F",
@@ -16433,78 +16772,6 @@
       "Portugal"
     ],
     "primary_location": "Portugal",
-    "remote": true,
-    "salary_status": "Not disclosed",
-    "salary_min": null,
-    "salary_max": null,
-    "salary_currency": null,
-    "salary_period": null,
-    "sap_focus": "Core SAP delivery role",
-    "role_family": "Technical / Development",
-    "seniority": "Mid / Unspecified",
-    "modules": [
-      "S/4HANA",
-      "EWM / WM / Logistics"
-    ],
-    "skills": [
-      "S/4HANA",
-      "SAP EWM",
-      "Agile / Scrum",
-      "English"
-    ],
-    "description_excerpt": "Company Description Company Description Talan – Positive Innovation Talan is an international consulting group specializing in innovation and business transformation through technology. With over 7,200 consultants in 21 countries and a turnover of €850M, we are committed to delivering impactful, future-ready solutions. Talan at a Glance Headquartered in Paris and operating globally, Talan combines technology, innovat",
-    "match_terms": [
-      "SAP",
-      "S/4HANA"
-    ]
-  },
-  {
-    "id": "3a4968a47147c4f4",
-    "source": "remotefirst",
-    "title": "SAP EWM Consultant",
-    "company": "Talan",
-    "url": "https://remotefirstjobs.com/companies/talan/jobs/sap-ewm-consultant-891204",
-    "posted_at": null,
-    "locations": [
-      "Turkey"
-    ],
-    "primary_location": "Turkey",
-    "remote": true,
-    "salary_status": "Not disclosed",
-    "salary_min": null,
-    "salary_max": null,
-    "salary_currency": null,
-    "salary_period": null,
-    "sap_focus": "Core SAP delivery role",
-    "role_family": "Technical / Development",
-    "seniority": "Mid / Unspecified",
-    "modules": [
-      "S/4HANA",
-      "EWM / WM / Logistics"
-    ],
-    "skills": [
-      "S/4HANA",
-      "SAP EWM",
-      "Agile / Scrum",
-      "English"
-    ],
-    "description_excerpt": "Company Description Company Description Talan – Positive Innovation Talan is an international consulting group specializing in innovation and business transformation through technology. With over 7,200 consultants in 21 countries and a turnover of €850M, we are committed to delivering impactful, future-ready solutions. Talan at a Glance Headquartered in Paris and operating globally, Talan combines technology, innovat",
-    "match_terms": [
-      "SAP",
-      "S/4HANA"
-    ]
-  },
-  {
-    "id": "450c908dbf2aa436",
-    "source": "remotefirst",
-    "title": "SAP EWM Consultant",
-    "company": "Talan",
-    "url": "https://remotefirstjobs.com/companies/talan/jobs/sap-ewm-consultant-890632",
-    "posted_at": null,
-    "locations": [
-      "Spain"
-    ],
-    "primary_location": "Spain",
     "remote": true,
     "salary_status": "Not disclosed",
     "salary_min": null,
@@ -16793,35 +17060,6 @@
       "RAP / CAP"
     ],
     "description_excerpt": "Company Description The Wonderful Company is committed to providing high-quality, healthy, and iconic brands, including FIJI Water, POM Wonderful, Wonderful Pistachios, Wonderful Halos and helping improve the lives of the people who live and work in the places where we operate. Ranked No. 1 on the 2025 PEOPLE® Companies That Care list and one of Fortune® magazine’s “100 Best Companies to Work For” in the U.S., The Wo",
-    "match_terms": [
-      "SAP"
-    ]
-  },
-  {
-    "id": "0cf51656b2f3c19f",
-    "source": "remotefirst",
-    "title": "Account Executive - French Speaking",
-    "company": "Tines",
-    "url": "https://remotefirstjobs.com/companies/tines/jobs/account-executive-french-speaking-890310",
-    "posted_at": null,
-    "locations": [
-      "Ireland"
-    ],
-    "primary_location": "Ireland",
-    "remote": true,
-    "salary_status": "Not disclosed",
-    "salary_min": null,
-    "salary_max": null,
-    "salary_currency": null,
-    "salary_period": null,
-    "sap_focus": "SAP mentioned",
-    "role_family": "Support / Operations",
-    "seniority": "Mid / Unspecified",
-    "modules": [
-      "Unspecified SAP"
-    ],
-    "skills": [],
-    "description_excerpt": "Tines is the complete environment for enterprise AI, trusted by organizations like Reddit, SAP, Mars, Fin, and Headspace. Tines gives all teams a safe, scalable way to turn their expertise into software, whatever their technical background. Since its founding in 2018, Tines has enabled over 600 enterprise customers to run their most important work, where reliability and security aren’t optional. From IT and business ",
     "match_terms": [
       "SAP"
     ]
@@ -17283,38 +17521,6 @@
     ]
   },
   {
-    "id": "7941299f87c8117d",
-    "source": "remotefirst",
-    "title": "Lead Software Engineer (.NET), iCPQ",
-    "company": "Vendavo",
-    "url": "https://remotefirstjobs.com/companies/vendavo/jobs/lead-software-engineer-net-icpq-889953",
-    "posted_at": null,
-    "locations": [
-      "United States"
-    ],
-    "primary_location": "United States",
-    "remote": true,
-    "salary_status": "Not disclosed",
-    "salary_min": null,
-    "salary_max": null,
-    "salary_currency": null,
-    "salary_period": null,
-    "sap_focus": "SAP mentioned",
-    "role_family": "Technical / Development",
-    "seniority": "Lead / Manager",
-    "modules": [
-      "Unspecified SAP"
-    ],
-    "skills": [
-      "Agile / Scrum",
-      "English"
-    ],
-    "description_excerpt": "Vendavo powers the shift to digital business for the world’s most demanding B2B companies, unlocking value, growing margin and accelerating revenue. Companies in chemicals, distribution, high-tech and manufacturing use Vendavo to build customer insight and pricing strategies that maximize margin and improve sales effectiveness. Vendavo Intelligent CPQ (iCPQ) is our configure-price-quote product, built on C#/.NET. It ",
-    "match_terms": [
-      "SAP"
-    ]
-  },
-  {
     "id": "ef9000bdd7ed616d",
     "source": "remotefirst",
     "title": "Senior Financial Operations Accountant",
@@ -17589,35 +17795,6 @@
       "Agile / Scrum"
     ],
     "description_excerpt": "About the job The world’s most critical–and at risk–business applications have been neglected for far too long. Onapsis eliminates this blind spot by providing cybersecurity solutions dedicated to business-critical applications. Whether running on premises, in the cloud, or in a hybrid environment, Onapsis helps nearly 30% of the Forbes Global 100 understand the threats and risks across their SAP and Oracle landscape",
-    "match_terms": [
-      "SAP"
-    ]
-  },
-  {
-    "id": "a596c6bca6b2ecd8",
-    "source": "remotefirst",
-    "title": "Technical Account Manager",
-    "company": "Virtual Forge (Acquired by Onapsis Inc)",
-    "url": "https://remotefirstjobs.com/companies/onapsis/jobs/technical-account-manager-889948",
-    "posted_at": null,
-    "locations": [
-      "United States"
-    ],
-    "primary_location": "United States",
-    "remote": true,
-    "salary_status": "Not disclosed",
-    "salary_min": null,
-    "salary_max": null,
-    "salary_currency": null,
-    "salary_period": null,
-    "sap_focus": "SAP mentioned",
-    "role_family": "Technical / Development",
-    "seniority": "Lead / Manager",
-    "modules": [
-      "Unspecified SAP"
-    ],
-    "skills": [],
-    "description_excerpt": "About Onapsis: Onapsis is the market leader in protecting the business-critical applications that power your organization. We provide the actionable intelligence, automated governance, and continuous monitoring capabilities needed to secure your SAP and Oracle E-Business Suite (EBS) environments. Our solutions enable customers to modernize, embrace the cloud, and innovate while staying protected and compliant. Headqu",
     "match_terms": [
       "SAP"
     ]
@@ -18560,6 +18737,37 @@
     ]
   },
   {
+    "id": "01711d9f83d6b607",
+    "source": "remotefirst",
+    "title": "Assistant Manager, Order Processing",
+    "company": "Zscaler",
+    "url": "https://remotefirstjobs.com/companies/zscaler/jobs/assistant-manager-order-processing-911461",
+    "posted_at": null,
+    "locations": [
+      "India"
+    ],
+    "primary_location": "India",
+    "remote": true,
+    "salary_status": "Not disclosed",
+    "salary_min": null,
+    "salary_max": null,
+    "salary_currency": null,
+    "salary_period": null,
+    "sap_focus": "SAP mentioned",
+    "role_family": "Data / Analytics",
+    "seniority": "Lead / Manager",
+    "modules": [
+      "Unspecified SAP"
+    ],
+    "skills": [
+      "Agile / Scrum"
+    ],
+    "description_excerpt": "Zscaler (NASDAQ: ZS) accelerates digital transformation so customers can be more agile, efficient, resilient, and secure. The Zscaler Zero Trust Exchange platform protects thousands of customers from cyberattacks and data loss by securely connecting users, devices, and applications in any location. Distributed across 200+ public data centers globally and thousands of private sites at the edge, the SASE-based Zero Tru",
+    "match_terms": [
+      "SAP"
+    ]
+  },
+  {
     "id": "3a277593ecf4707f",
     "source": "remotefirst",
     "title": "Business Process Analyst, Finance Transformation",
@@ -18610,6 +18818,37 @@
     "sap_focus": "SAP mentioned",
     "role_family": "Data / Analytics",
     "seniority": "Lead / Manager",
+    "modules": [
+      "Unspecified SAP"
+    ],
+    "skills": [
+      "Agile / Scrum"
+    ],
+    "description_excerpt": "Zscaler (NASDAQ: ZS) accelerates digital transformation so customers can be more agile, efficient, resilient, and secure. The Zscaler Zero Trust Exchange platform protects thousands of customers from cyberattacks and data loss by securely connecting users, devices, and applications in any location. Distributed across 200+ public data centers globally and thousands of private sites at the edge, the SASE-based Zero Tru",
+    "match_terms": [
+      "SAP"
+    ]
+  },
+  {
+    "id": "208666ab89dca23d",
+    "source": "remotefirst",
+    "title": "Senior Financial Representative, Order Processing",
+    "company": "Zscaler",
+    "url": "https://remotefirstjobs.com/companies/zscaler/jobs/senior-financial-representative-order-processing-911475",
+    "posted_at": null,
+    "locations": [
+      "India"
+    ],
+    "primary_location": "India",
+    "remote": true,
+    "salary_status": "Not disclosed",
+    "salary_min": null,
+    "salary_max": null,
+    "salary_currency": null,
+    "salary_period": null,
+    "sap_focus": "SAP mentioned",
+    "role_family": "Data / Analytics",
+    "seniority": "Senior",
     "modules": [
       "Unspecified SAP"
     ],
@@ -18682,50 +18921,6 @@
     "match_terms": [
       "SAP",
       "S/4HANA"
-    ]
-  },
-  {
-    "id": "ab994c95b9ab57c2",
-    "source": "remotefirst",
-    "title": "Sr. SAP ABAP Consultant – ECC 6.0 to S/4HANA Conversion Specialist",
-    "company": "apiphani",
-    "url": "https://remotefirstjobs.com/companies/apiphani/jobs/sr-sap-abap-consultant-ecc-60-to-s4hana-conversion-specialist-906147",
-    "posted_at": null,
-    "locations": [
-      "Worldwide / Not specified"
-    ],
-    "primary_location": "Worldwide / Not specified",
-    "remote": true,
-    "salary_status": "Not disclosed",
-    "salary_min": null,
-    "salary_max": null,
-    "salary_currency": null,
-    "salary_period": null,
-    "sap_focus": "Core SAP delivery role",
-    "role_family": "Basis / Security",
-    "seniority": "Senior",
-    "modules": [
-      "S/4HANA",
-      "ABAP / Development",
-      "BTP / Integration",
-      "Fiori / UI5",
-      "Basis / Security"
-    ],
-    "skills": [
-      "ABAP",
-      "S/4HANA",
-      "SAP BTP",
-      "SAP Fiori",
-      "OData",
-      "GRC / Security"
-    ],
-    "description_excerpt": "Apiphani is a technology-enabled managed services company dedicated to redefining what it means to support mission-critical enterprise workloads. We’re a small but rapidly growing company, which means there’s lots of room for growth and learning opportunities abound! Apiphani is dedicated to creating a diverse and inclusive work environment for all as a fundamental component of our business. Diversity and inclusion a",
-    "match_terms": [
-      "SAP",
-      "S/4HANA",
-      "ABAP",
-      "Fiori",
-      "BTP"
     ]
   },
   {
@@ -18821,40 +19016,6 @@
     "description_excerpt": "Be One Solutions is a global ERP partner specializing in worldwide blueprints, implementations, and support. Headquartered in Switzerland, we have a team of local experts across 30+ countries, helping businesses of all sizes elevate their ERP implementations to the next level. At Be One Solutions, we believe in achieving new heights and celebrating success together. Our culture is built on care and collaboration, ens",
     "match_terms": [
       "SAP"
-    ]
-  },
-  {
-    "id": "a598afa458a5463a",
-    "source": "remotefirst",
-    "title": "SAP Business One Support Consultant (Philippines)",
-    "company": "be one solutions",
-    "url": "https://remotefirstjobs.com/companies/be-one-solutions/jobs/sap-business-one-support-consultant-philippines-892199",
-    "posted_at": null,
-    "locations": [
-      "Worldwide / Not specified"
-    ],
-    "primary_location": "Worldwide / Not specified",
-    "remote": true,
-    "salary_status": "Not disclosed",
-    "salary_min": null,
-    "salary_max": null,
-    "salary_currency": null,
-    "salary_period": null,
-    "sap_focus": "Core SAP delivery role",
-    "role_family": "Technical / Development",
-    "seniority": "Mid / Unspecified",
-    "modules": [
-      "HANA / Data"
-    ],
-    "skills": [
-      "SAP HANA",
-      "English"
-    ],
-    "description_excerpt": "Be One Solutions is a global ERP partner specializing in worldwide blueprints, implementations, and support. Headquartered in Switzerland, we have a team of local experts across 30+ countries, helping businesses of all sizes elevate their ERP implementations to the next level. At Be One Solutions, we believe in achieving new heights and celebrating success together. Our culture is built on care and collaboration, ens",
-    "match_terms": [
-      "SAP",
-      "HANA",
-      "Business One"
     ]
   },
   {
@@ -18989,6 +19150,35 @@
     "match_terms": [
       "SAP",
       "S/4HANA"
+    ]
+  },
+  {
+    "id": "84287bd04ad809a8",
+    "source": "remoteok",
+    "title": "Senior COBOL Programmer, zOS Mainframe",
+    "company": "Unisys",
+    "url": "https://remoteOK.com/remote-jobs/remote-senior-cobol-programmer-zos-mainframe-unisys-1139594",
+    "posted_at": "2026-12-30T15:15:03+00:00",
+    "locations": [
+      "US Only"
+    ],
+    "primary_location": "US Only",
+    "remote": true,
+    "salary_status": "Not disclosed",
+    "salary_min": null,
+    "salary_max": null,
+    "salary_currency": null,
+    "salary_period": null,
+    "sap_focus": "SAP mentioned",
+    "role_family": "Technical / Development",
+    "seniority": "Lead / Manager",
+    "modules": [
+      "Unspecified SAP"
+    ],
+    "skills": [],
+    "description_excerpt": "What success looks like in this role: Senior COBOL developer supporting legacy manufacturing applications (AMAPS and MSS, including MSS Aftermarket) on IBM z/OS. The role is the most experienced technical voice on the Unisys team: it absorbs knowledge from long-tenured subject matter experts, captures it in code-level documentation, and supports and maintains the applications. Responsibilities Lead knowledge transfer",
+    "match_terms": [
+      "SAP"
     ]
   },
   {

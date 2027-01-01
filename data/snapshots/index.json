@@ -3612,7 +3612,7 @@
   },
   {
     "date": "2026-12-31",
-    "generated_at": "2026-12-31T07:03:06",
+    "generated_at": "2026-12-31T06:16:25",
     "sap_jobs_after_filter": 569,
     "linkedin_global_count": 371000,
     "linkedin_global_count_text": "371,000+",
@@ -3636,7 +3636,35 @@
       "Worldwide / Not specified": 68,
       "Canada": 28,
       "Poland": 26
+    }
+  },
+  {
+    "date": "2027-01-01",
+    "generated_at": "2027-01-01T07:05:13",
+    "sap_jobs_after_filter": 577,
+    "linkedin_global_count": 371000,
+    "linkedin_global_count_text": "371,000+",
+    "linkedin_jobs_collected": 581319,
+    "linkedin_guest_searches": 13109,
+    "salary_disclosure": {
+      "Not disclosed": 451,
+      "Disclosed": 125,
+      "Mentioned in text": 1
     },
-    "company_career_jobs_collected": 5284
+    "top_modules": {
+      "Unspecified SAP": 255,
+      "S/4HANA": 175,
+      "BTP / Integration": 75,
+      "HANA / Data": 60,
+      "Basis / Security": 59
+    },
+    "top_locations": {
+      "United States": 152,
+      "Germany": 70,
+      "Worldwide / Not specified": 63,
+      "Canada": 33,
+      "Poland": 25
+    },
+    "company_career_jobs_collected": 5288
   }
 ]
